@@ -1,0 +1,262 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+02/04/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,7400,6600,7191,Karnataka,LD-327
+22/04/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,7900,6600,7460,Karnataka,LD-327
+16/07/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,8900,7600,8575,Karnataka,N-44
+23/09/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9700,8300,9534,Karnataka,N-44
+24/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,11000,9000,10051,Karnataka,DCH-32(Unginned)
+09/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,13000,9800,12550,Karnataka,DCH-32(Unginned)
+20/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,12500,9600,10846,Karnataka,DCH-32(Unginned)
+01/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9450,8600,9194,Karnataka,N-44
+15/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9900,7500,8956,Karnataka,N-44
+01/05/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,7800,6800,7600,Karnataka,LD-327
+12/05/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,3900,3500,3694,Karnataka,LD-327
+15/09/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9250,8560,9159,Karnataka,N-44
+31/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,12500,9000,11475,Karnataka,DCH-32(Unginned)
+21/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,13000,9800,12750,Karnataka,DCH-32(Unginned)
+08/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9200,7950,8814,Karnataka,N-44
+02/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9450,8660,9139,Karnataka,N-44
+09/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,8800,7600,8309,Karnataka,N-44
+16/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,11932,8600,11800,Karnataka,N-44
+27/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9000,7700,8314,Karnataka,N-44
+07/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9000,7600,8272,Karnataka,N-44
+10/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9509,9409,9500,Karnataka,N-44
+11/09/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9200,8600,9072,Karnataka,DCH-32(Unginned)
+22/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9000,7800,8350,Karnataka,N-44
+26/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9000,7600,8259,Karnataka,N-44
+28/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,11500,9000,10429,Karnataka,DCH-32(Unginned)
+02/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,12400,9300,10500,Karnataka,DCH-32(Unginned)
+06/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,12400,9600,10746,Karnataka,DCH-32(Unginned)
+23/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,13200,9800,10657,Karnataka,DCH-32(Unginned)
+19/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,12000,8000,9997,Karnataka,DCH-32(Unginned)
+13/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,12500,9200,10388,Karnataka,DCH-32(Unginned)
+17/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,12400,9800,10029,Karnataka,DCH-32(Unginned)
+18/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,12500,9900,11250,Karnataka,DCH-32(Unginned)
+12/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9200,7950,9079,Karnataka,N-44
+17/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,10500,8800,9748,Karnataka,N-44
+08/07/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9000,7600,8897,Karnataka,N-44
+15/07/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,8950,7800,8478,Karnataka,N-44
+12/09/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9400,8680,9260,Karnataka,DCH-32(Unginned)
+26/09/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9600,8540,9462,Karnataka,N-44
+16/09/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9700,8600,9523,Karnataka,N-44
+29/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,10300,8000,9323,Karnataka,DCH-32(Unginned)
+30/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,8500,8000,8252,Karnataka,DCH-32(Unginned)
+16/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,12500,9500,10222,Karnataka,DCH-32(Unginned)
+13/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,8800,7850,8298,Karnataka,N-44
+20/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,11000,8600,10154,Karnataka,N-44
+23/10/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,12500,9000,12207,Karnataka,N-44
+05/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9900,7680,9752,Karnataka,N-44
+12/11/2026,Cotton,15,Belagavi,Local,Bailahongal APMC,9500,7800,9054,Karnataka,N-44
+01/05/2026,Cotton,15,Belagavi,Local,Gokak APMC,6000,5000,5000,Karnataka,GCH
+12/04/2026,Cotton,15,Belagavi,Local,Gokak APMC,2275,2275,2275,Karnataka,GCH
+24/04/2026,Cotton,15,Belagavi,Local,Gokak APMC,8517,8100,8100,Karnataka,GCH
+28/04/2026,Cotton,15,Belagavi,Local,Gokak APMC,8700,8700,8700,Karnataka,GCH
+11/08/2026,Cotton,15,Belagavi,Local,Gokak APMC,9527,9527,9527,Karnataka,DCH-32(Unginned)
+24/08/2026,Cotton,15,Belagavi,Local,Gokak APMC,9000,9000,9000,Karnataka,DCH-32(Unginned)
+14/11/2026,Cotton,15,Belagavi,Local,Gokak APMC,9800,9505,9703,Karnataka,DCH-32(Unginned)
+12/10/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,8800,8700,8800,Karnataka,Narma BT Cotton
+04/04/2026,Cotton,15,Belagavi,Local,Gokak APMC,7500,7200,7300,Karnataka,GCH
+21/04/2026,Cotton,15,Belagavi,Local,Gokak APMC,5000,5000,5000,Karnataka,GCH
+03/05/2026,Cotton,15,Belagavi,Local,Gokak APMC,6500,6500,6500,Karnataka,GCH
+28/08/2026,Cotton,15,Belagavi,Local,Gokak APMC,9000,9000,9000,Karnataka,DCH-32(Unginned)
+03/08/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,9025,8080,8550,Karnataka,Narma BT Cotton
+16/10/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,9100,9000,9100,Karnataka,Narma BT Cotton
+01/04/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,7500,7200,7300,Karnataka,GCH
+02/04/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,7500,7226,7400,Karnataka,GCH
+16/04/2026,Cotton,15,Belagavi,Local,Gokak APMC,7500,7500,7500,Karnataka,GCH
+18/08/2026,Cotton,15,Belagavi,Local,Gokak APMC,9425,9425,9425,Karnataka,Narma BT Cotton
+05/10/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,8170,7980,8070,Karnataka,Narma BT Cotton
+09/10/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,8700,8500,8700,Karnataka,Narma BT Cotton
+23/10/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,9100,9100,9100,Karnataka,Narma BT Cotton
+03/11/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,9650,9650,9650,Karnataka,Narma BT Cotton
+11/10/2026,Cotton,15,Belagavi,Local,Gokak APMC,8950,8950,8950,Karnataka,DCH-32(Unginned)
+13/11/2026,Cotton,15,Belagavi,Local,Gokak APMC,9703,9202,9506,Karnataka,DCH-32(Unginned)
+10/04/2026,Cotton,15,Belagavi,Local,Gokak APMC,5000,5000,5000,Karnataka,GCH
+27/04/2026,Cotton,15,Belagavi,Local,Gokak APMC,6172,6172,6172,Karnataka,GCH
+14/05/2026,Cotton,15,Belagavi,Local,Gokak APMC,8000,5000,5000,Karnataka,GCH
+14/08/2026,Cotton,15,Belagavi,Local,Gokak APMC,9387,9387,9387,Karnataka,DCH-32(Unginned)
+22/09/2026,Cotton,15,Belagavi,Local,Gokak APMC,9149,9054,9054,Karnataka,Narma BT Cotton
+25/09/2026,Cotton,15,Belagavi,Local,Gokak APMC,8898,8898,8898,Karnataka,Narma BT Cotton
+09/11/2026,Cotton,15,Belagavi,Local,Gokak APMC,9803,9467,9494,Karnataka,DCH-32(Unginned)
+10/10/2026,Cotton,15,Belagavi,Local,Gokak APMC,8500,8500,8500,Karnataka,Narma BT Cotton
+14/10/2026,Cotton,15,Belagavi,Non-FAQ,Gokak APMC,9000,9000,9000,Karnataka,Narma BT Cotton
+17/10/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,9100,8843,9100,Karnataka,Narma BT Cotton
+07/04/2026,Cotton,15,Belagavi,Local,Gokak APMC,7600,7450,7500,Karnataka,GCH
+14/04/2026,Cotton,15,Belagavi,Local,Gokak APMC,5000,4998,4998,Karnataka,GCH
+23/04/2026,Cotton,15,Belagavi,Local,Gokak APMC,5000,4999,4999,Karnataka,GCH
+07/09/2026,Cotton,15,Belagavi,Local,Gokak APMC,9632,9632,9632,Karnataka,DCH-32(Unginned)
+02/09/2026,Cotton,15,Belagavi,Local,Gokak APMC,9000,9000,9000,Karnataka,Narma BT Cotton
+11/09/2026,Cotton,15,Belagavi,Local,Gokak APMC,9650,9650,9650,Karnataka,Narma BT Cotton
+07/10/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,8700,8700,8700,Karnataka,Narma BT Cotton
+26/10/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,9000,9000,9000,Karnataka,Narma BT Cotton
+27/10/2026,Cotton,15,Belagavi,Non-FAQ,Gokak APMC,9523,9305,9388,Karnataka,Narma BT Cotton
+30/10/2026,Cotton,15,Belagavi,FAQ,Gokak APMC,8800,8800,8800,Karnataka,Narma BT Cotton
+20/11/2026,Cotton,15,Belagavi,Local,Gokak APMC,9100,8800,9056,Karnataka,170-CO2 (Unginned)
+13/10/2026,Cotton,15,Belagavi,Local,Kudchi APMC,8600,8400,8500,Karnataka,DCH-32(Unginned)
+12/10/2026,Cotton,15,Belagavi,Local,Kudchi APMC,8600,8400,8500,Karnataka,DCH-32(Unginned)
+24/08/2026,Cotton,15,Belagavi,FAQ,Ramdurga APMC,9500,9450,9474,Karnataka,Narma BT Cotton
+27/08/2026,Cotton,15,Belagavi,FAQ,Ramdurga APMC,9500,9398,9460,Karnataka,Narma BT Cotton
+31/08/2026,Cotton,15,Belagavi,FAQ,Ramdurga APMC,9380,9000,9200,Karnataka,Narma BT Cotton
+02/08/2026,Cotton,15,Belagavi,FAQ,Ramdurga APMC,9503,9300,9400,Karnataka,Narma BT Cotton
+22/07/2026,Cotton,15,Belagavi,FAQ,Ramdurga APMC,9000,8900,8950,Karnataka,Narma BT Cotton
+31/07/2026,Cotton,15,Belagavi,FAQ,Ramdurga APMC,9313,9150,9200,Karnataka,Narma BT Cotton
+10/08/2026,Cotton,15,Belagavi,FAQ,Ramdurga APMC,9770,9456,9510,Karnataka,Other
+02/09/2026,Cotton,15,Belagavi,FAQ,Ramdurga APMC,9398,9300,9372,Karnataka,Narma BT Cotton
+06/08/2026,Cotton,15,Belagavi,FAQ,Ramdurga APMC,9200,9200,9200,Karnataka,Narma BT Cotton
+27/07/2026,Cotton,15,Belagavi,FAQ,Ramdurga APMC,9200,9100,9150,Karnataka,Narma BT Cotton
+03/10/2026,Cotton,15,Belagavi,Local,Sankeshwar APMC,8300,8300,8300,Karnataka,Other
+19/11/2026,Cotton,15,Belagavi,Local,Sankeshwar APMC,9000,9000,9000,Karnataka,Other
+24/11/2026,Cotton,15,Belagavi,Local,Sankeshwar APMC,9300,9300,9300,Karnataka,Other
+12/05/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8900,7400,7800,Karnataka,GCH
+11/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,7500,6800,7200,Karnataka,GCH
+17/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8300,7400,7700,Karnataka,GCH
+14/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8300,7000,7500,Karnataka,GCH
+21/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8300,7000,7400,Karnataka,GCH
+23/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8000,7000,7500,Karnataka,GCH
+28/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8500,7500,7800,Karnataka,GCH
+08/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,7800,6900,7350,Karnataka,GCH
+03/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9000,9300,Karnataka,Narma BT Cotton
+06/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9600,9600,Karnataka,Narma BT Cotton
+10/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9200,9500,Karnataka,Narma BT Cotton
+16/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9500,9000,9300,Karnataka,Narma BT Cotton
+21/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9850,9300,9600,Karnataka,Narma BT Cotton
+29/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9300,8800,9000,Karnataka,Narma BT Cotton
+30/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9000,9400,Karnataka,Narma BT Cotton
+27/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9000,9000,9000,Karnataka,Narma BT Cotton
+08/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8900,8500,8800,Karnataka,Narma BT Cotton
+19/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9050,8800,9000,Karnataka,Narma BT Cotton
+22/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8800,8800,8800,Karnataka,Narma BT Cotton
+24/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9200,8300,8800,Karnataka,Narma BT Cotton
+31/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9400,8800,9000,Karnataka,Narma BT Cotton
+27/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,9500,9500,9500,Karnataka,Narma BT Cotton
+07/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,8800,9300,Karnataka,Narma BT Cotton
+15/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9600,9600,Karnataka,Narma BT Cotton
+18/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,8900,9400,Karnataka,Narma BT Cotton
+21/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,8800,9400,Karnataka,Narma BT Cotton
+23/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9650,9000,9300,Karnataka,Narma BT Cotton
+01/10/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9400,9100,9200,Karnataka,Narma BT Cotton
+03/10/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9300,8800,9100,Karnataka,Narma BT Cotton
+08/10/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,10100,9000,9500,Karnataka,Narma BT Cotton
+16/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,10600,9000,10000,Karnataka,Narma BT Cotton
+19/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,10950,9000,9700,Karnataka,Narma BT Cotton
+30/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,9700,8800,9500,Karnataka,Narma BT Cotton
+03/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9450,8000,9300,Karnataka,Narma BT Cotton
+10/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9311,9100,9200,Karnataka,Narma BT Cotton
+22/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9400,9400,9400,Karnataka,Narma BT Cotton
+03/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,7300,7000,7200,Karnataka,GCH
+15/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8500,7500,8000,Karnataka,GCH
+24/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8200,7200,7500,Karnataka,GCH
+18/05/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9500,7700,8100,Karnataka,GCH
+01/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9510,9000,9200,Karnataka,Narma BT Cotton
+02/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9500,9000,9300,Karnataka,Narma BT Cotton
+13/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9500,9000,9300,Karnataka,Narma BT Cotton
+18/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9650,9200,9350,Karnataka,Narma BT Cotton
+20/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9000,9400,Karnataka,Narma BT Cotton
+22/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9800,9200,9500,Karnataka,Narma BT Cotton
+25/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9700,8400,9400,Karnataka,Narma BT Cotton
+26/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9000,9400,Karnataka,Narma BT Cotton
+28/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9200,9400,Karnataka,Narma BT Cotton
+07/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8800,8800,8800,Karnataka,Narma BT Cotton
+16/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8300,5500,7490,Karnataka,Narma BT Cotton
+20/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9225,8800,9000,Karnataka,Narma BT Cotton
+23/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9110,8800,9000,Karnataka,Narma BT Cotton
+28/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9450,8800,9200,Karnataka,Narma BT Cotton
+27/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9350,8900,9100,Karnataka,Narma BT Cotton
+01/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9000,9000,9000,Karnataka,Narma BT Cotton
+26/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9660,9500,9600,Karnataka,Narma BT Cotton
+04/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,8800,9300,Karnataka,Narma BT Cotton
+20/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9700,9100,9650,Karnataka,Narma BT Cotton
+12/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9000,9400,Karnataka,Narma BT Cotton
+04/10/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,8800,9200,Karnataka,Narma BT Cotton
+07/10/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9800,8800,9400,Karnataka,Narma BT Cotton
+09/10/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9700,8500,9400,Karnataka,Narma BT Cotton
+10/10/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,10450,8800,9500,Karnataka,Narma BT Cotton
+18/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,10000,9200,9700,Karnataka,Narma BT Cotton
+15/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,9700,8500,9450,Karnataka,Narma BT Cotton
+26/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,9600,9600,9600,Karnataka,Narma BT Cotton
+01/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,11800,9000,10500,Karnataka,Narma BT Cotton
+05/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9550,8100,9200,Karnataka,Narma BT Cotton
+06/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,12400,8200,10500,Karnataka,Narma BT Cotton
+15/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9500,9100,9300,Karnataka,Narma BT Cotton
+29/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,7723,7723,7723,Karnataka,GCH
+27/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,7600,7600,7600,Karnataka,GCH
+09/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,7500,7000,7300,Karnataka,GCH
+18/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8100,8100,8100,Karnataka,GCH
+03/05/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,7650,7600,7650,Karnataka,GCH
+20/05/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8400,8000,8400,Karnataka,GCH
+11/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8800,8800,8800,Karnataka,Narma BT Cotton
+17/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9000,8700,8800,Karnataka,Narma BT Cotton
+18/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9007,8800,9000,Karnataka,Narma BT Cotton
+25/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9200,8900,9000,Karnataka,Narma BT Cotton
+30/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9400,9000,9200,Karnataka,Narma BT Cotton
+07/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9100,9400,Karnataka,Narma BT Cotton
+08/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9200,9400,Karnataka,Narma BT Cotton
+14/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9000,9450,Karnataka,Narma BT Cotton
+23/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9800,9300,9550,Karnataka,Narma BT Cotton
+24/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9800,9200,9500,Karnataka,Narma BT Cotton
+28/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,10000,9200,9600,Karnataka,Narma BT Cotton
+02/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9500,9000,9200,Karnataka,Narma BT Cotton
+09/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9500,9000,9300,Karnataka,Narma BT Cotton
+16/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9700,8800,9300,Karnataka,Narma BT Cotton
+29/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,8100,9500,Karnataka,Narma BT Cotton
+27/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9200,9400,Karnataka,Narma BT Cotton
+02/10/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9410,8800,9300,Karnataka,Narma BT Cotton
+20/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,9700,9500,9600,Karnataka,Narma BT Cotton
+07/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9600,8100,9200,Karnataka,Narma BT Cotton
+17/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,11500,6500,9800,Karnataka,Narma BT Cotton
+20/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9700,8500,9500,Karnataka,Narma BT Cotton
+02/04/2026,Cotton,15,Belagavi,Local,Soundati APMC,7400,6900,7200,Karnataka,GCH
+07/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,7500,7000,7291,Karnataka,GCH
+05/05/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9550,6900,7600,Karnataka,GCH
+09/05/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,7700,7700,7700,Karnataka,GCH
+04/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9000,9400,Karnataka,Narma BT Cotton
+11/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9650,9200,9400,Karnataka,Narma BT Cotton
+15/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9400,9100,9250,Karnataka,Narma BT Cotton
+31/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9500,9000,9300,Karnataka,Narma BT Cotton
+03/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9000,9000,9000,Karnataka,Narma BT Cotton
+05/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9500,9000,9200,Karnataka,Narma BT Cotton
+17/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9000,9400,Karnataka,Narma BT Cotton
+22/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9700,9000,9300,Karnataka,Narma BT Cotton
+28/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9050,9375,Karnataka,Narma BT Cotton
+30/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9675,8500,9200,Karnataka,Narma BT Cotton
+06/10/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,8800,9300,Karnataka,Narma BT Cotton
+14/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,10500,9000,9500,Karnataka,Narma BT Cotton
+17/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,10550,9500,10000,Karnataka,Narma BT Cotton
+27/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,11510,9000,9650,Karnataka,Narma BT Cotton
+04/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,12350,8200,9500,Karnataka,Narma BT Cotton
+12/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9500,8100,9300,Karnataka,Narma BT Cotton
+13/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,11700,9000,10400,Karnataka,Narma BT Cotton
+19/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,11500,8500,9800,Karnataka,Narma BT Cotton
+21/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9800,8600,9500,Karnataka,Narma BT Cotton
+23/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,11400,8200,10000,Karnataka,Narma BT Cotton
+04/05/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,7700,7700,7700,Karnataka,GCH
+10/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8000,7000,7500,Karnataka,GCH
+22/04/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,7800,7500,7600,Karnataka,GCH
+05/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9000,9400,Karnataka,Narma BT Cotton
+12/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9200,9500,Karnataka,Narma BT Cotton
+17/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9100,9400,Karnataka,Narma BT Cotton
+19/08/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9200,8800,9000,Karnataka,Narma BT Cotton
+15/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,8680,8680,8680,Karnataka,Narma BT Cotton
+21/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9035,9035,9035,Karnataka,Narma BT Cotton
+29/07/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9400,8800,9200,Karnataka,Narma BT Cotton
+08/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9400,8800,9200,Karnataka,Narma BT Cotton
+25/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9660,9000,9500,Karnataka,Narma BT Cotton
+10/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9600,9000,9300,Karnataka,Narma BT Cotton
+11/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9500,8900,9300,Karnataka,Narma BT Cotton
+19/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9300,9300,9300,Karnataka,Narma BT Cotton
+24/09/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9650,9000,9600,Karnataka,Narma BT Cotton
+05/10/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9900,8900,9400,Karnataka,Narma BT Cotton
+12/10/2026,Cotton,15,Belagavi,FAQ,Soundati APMC,9600,8850,9400,Karnataka,Narma BT Cotton
+11/10/2026,Cotton,15,Belagavi,Non-FAQ,Soundati APMC,9800,8100,9350,Karnataka,Narma BT Cotton
+21/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,9750,9600,9650,Karnataka,Narma BT Cotton
+22/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,11250,9000,9650,Karnataka,Narma BT Cotton
+23/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,9700,8100,9600,Karnataka,Narma BT Cotton
+24/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,9700,9000,9550,Karnataka,Narma BT Cotton
+28/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,10000,8500,9600,Karnataka,Narma BT Cotton
+29/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,9700,8300,9500,Karnataka,Narma BT Cotton
+31/10/2026,Cotton,15,Belagavi,Local,Soundati APMC,9500,9000,9250,Karnataka,Narma BT Cotton
+02/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,11500,7000,10000,Karnataka,Narma BT Cotton
+08/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9500,8200,9200,Karnataka,Narma BT Cotton
+09/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9600,8100,9200,Karnataka,Narma BT Cotton
+11/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9200,8900,9200,Karnataka,Narma BT Cotton
+14/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,9500,9000,9250,Karnataka,Narma BT Cotton
+16/11/2026,Cotton,15,Belagavi,Local,Soundati APMC,11200,8100,10500,Karnataka,Narma BT Cotton

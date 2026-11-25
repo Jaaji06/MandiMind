@@ -1,0 +1,567 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+04/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+16/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+21/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+20/12/2016,Onion,23,Gadag,FAQ,Gadag,900,100,600,Karnataka,Onion
+24/12/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,350,Karnataka,Onion
+30/12/2016,Onion,23,Gadag,FAQ,Gadag,800,100,300,Karnataka,Onion
+31/12/2016,Onion,23,Gadag,FAQ,Gadag,800,100,400,Karnataka,Onion
+09/01/2017,Onion,23,Gadag,FAQ,Gadag,700,200,350,Karnataka,Onion
+11/01/2017,Onion,23,Gadag,FAQ,Gadag,600,100,350,Karnataka,Onion
+07/11/2017,Onion,23,Gadag,FAQ,Gadag,3000,500,2000,Karnataka,Onion
+08/11/2017,Onion,23,Gadag,FAQ,Gadag,3000,500,2000,Karnataka,Onion
+14/11/2017,Onion,23,Gadag,FAQ,Gadag,3800,100,2000,Karnataka,Onion
+24/11/2017,Onion,23,Gadag,FAQ,Gadag,4300,600,2600,Karnataka,Onion
+08/12/2017,Onion,23,Gadag,FAQ,Gadag,3500,1000,1600,Karnataka,Onion
+14/12/2017,Onion,23,Gadag,FAQ,Gadag,3700,1000,1600,Karnataka,Onion
+21/12/2017,Onion,23,Gadag,FAQ,Gadag,3200,1000,1400,Karnataka,Onion
+22/12/2017,Onion,23,Gadag,FAQ,Gadag,3500,500,1400,Karnataka,Onion
+30/12/2017,Onion,23,Gadag,FAQ,Gadag,3100,600,1400,Karnataka,Onion
+06/01/2020,Onion,23,Gadag,FAQ,Gadag,4000,1500,2000,Karnataka,Onion
+07/01/2020,Onion,23,Gadag,FAQ,Gadag,4500,500,2000,Karnataka,Onion
+02/04/2020,Onion,23,Gadag,FAQ,Gadag,2600,2200,2300,Karnataka,Onion
+17/04/2020,Onion,23,Gadag,FAQ,Gadag,3000,1200,2000,Karnataka,Onion
+03/07/2020,Onion,23,Gadag,FAQ,Gadag,1100,500,1000,Karnataka,Onion
+06/07/2020,Onion,23,Gadag,FAQ,Gadag,1100,800,1000,Karnataka,Onion
+23/10/2020,Onion,23,Gadag,FAQ,Gadag,6000,500,3800,Karnataka,Onion
+03/11/2020,Onion,23,Gadag,FAQ,Gadag,4500,500,3000,Karnataka,Onion
+04/11/2020,Onion,23,Gadag,FAQ,Gadag,5350,600,3100,Karnataka,Onion
+23/11/2020,Onion,23,Gadag,FAQ,Gadag,6200,500,3500,Karnataka,Onion
+24/11/2020,Onion,23,Gadag,FAQ,Gadag,5000,700,3000,Karnataka,Onion
+04/12/2020,Onion,23,Gadag,FAQ,Gadag,3000,500,2200,Karnataka,Onion
+05/12/2020,Onion,23,Gadag,FAQ,Gadag,3500,450,2600,Karnataka,Onion
+10/12/2020,Onion,23,Gadag,FAQ,Gadag,4000,850,2500,Karnataka,Onion
+16/12/2020,Onion,23,Gadag,FAQ,Gadag,3200,500,2400,Karnataka,Onion
+18/12/2020,Onion,23,Gadag,FAQ,Gadag,2600,500,2000,Karnataka,Onion
+24/12/2020,Onion,23,Gadag,FAQ,Gadag,2500,500,2000,Karnataka,Onion
+29/12/2020,Onion,23,Gadag,FAQ,Gadag,2600,500,2100,Karnataka,Onion
+09/06/2020,Onion,23,Gadag,FAQ,Gadag,1200,500,1000,Karnataka,Other
+10/07/2020,Onion,23,Gadag,FAQ,Gadag,1100,500,1000,Karnataka,Other
+02/06/2021,Onion,23,Gadag,FAQ,Gadag,1800,1200,1500,Karnataka,Onion
+12/10/2021,Onion,23,Gadag,FAQ,Gadag,2400,300,1000,Karnataka,Onion
+21/10/2021,Onion,23,Gadag,FAQ,Gadag,2800,200,1500,Karnataka,Onion
+22/10/2021,Onion,23,Gadag,FAQ,Gadag,2500,500,1300,Karnataka,Onion
+25/10/2021,Onion,23,Gadag,FAQ,Gadag,2500,500,1200,Karnataka,Onion
+12/11/2021,Onion,23,Gadag,FAQ,Gadag,3200,200,1800,Karnataka,Onion
+15/11/2021,Onion,23,Gadag,FAQ,Gadag,3000,500,1600,Karnataka,Onion
+26/11/2021,Onion,23,Gadag,FAQ,Gadag,2400,200,1400,Karnataka,Onion
+07/12/2021,Onion,23,Gadag,FAQ,Gadag,1800,200,1000,Karnataka,Onion
+02/11/2021,Onion,23,Gadag,FAQ,Gadag,2400,600,1100,Karnataka,Other
+12/11/2022,Onion,23,Gadag,FAQ,Gadag,2000,200,1000,Karnataka,Onion
+02/01/2018,Onion,23,Gadag,FAQ,Gadag,3000,500,1600,Karnataka,Onion
+05/01/2018,Onion,23,Gadag,FAQ,Gadag,3100,600,1400,Karnataka,Onion
+27/09/2018,Onion,23,Gadag,FAQ,Gadag,1000,200,500,Karnataka,Onion
+28/09/2018,Onion,23,Gadag,FAQ,Gadag,900,200,500,Karnataka,Onion
+03/10/2018,Onion,23,Gadag,FAQ,Gadag,900,200,500,Karnataka,Onion
+04/10/2018,Onion,23,Gadag,FAQ,Gadag,900,200,500,Karnataka,Onion
+10/10/2018,Onion,23,Gadag,FAQ,Gadag,1000,200,500,Karnataka,Onion
+29/10/2018,Onion,23,Gadag,FAQ,Gadag,1500,200,700,Karnataka,Onion
+31/10/2018,Onion,23,Gadag,FAQ,Gadag,1200,200,600,Karnataka,Onion
+09/11/2018,Onion,23,Gadag,FAQ,Gadag,1500,100,700,Karnataka,Onion
+10/11/2018,Onion,23,Gadag,FAQ,Gadag,1500,100,700,Karnataka,Onion
+13/11/2018,Onion,23,Gadag,FAQ,Gadag,1300,200,700,Karnataka,Onion
+15/11/2018,Onion,23,Gadag,FAQ,Gadag,1400,200,700,Karnataka,Onion
+30/11/2018,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+13/12/2018,Onion,23,Gadag,FAQ,Gadag,1211,100,600,Karnataka,Onion
+18/12/2018,Onion,23,Gadag,FAQ,Gadag,1100,100,300,Karnataka,Onion
+29/10/2024,Onion,23,Gadag,FAQ,Gadag,3100,500,1600,Karnataka,Other
+23/10/2024,Onion,23,Gadag,FAQ,Gadag,3900,600,2600,Karnataka,Other
+05/10/2024,Onion,23,Gadag,FAQ,Gadag,3500,1000,1800,Karnataka,Other
+06/12/2024,Onion,23,Gadag,FAQ,Gadag,5000,1000,3300,Karnataka,Onion
+02/10/2019,Onion,23,Gadag,FAQ,Gadag,2200,500,1400,Karnataka,Onion
+06/10/2019,Onion,23,Gadag,FAQ,Gadag,2800,500,1500,Karnataka,Onion
+08/10/2019,Onion,23,Gadag,FAQ,Gadag,2400,500,1550,Karnataka,Onion
+12/10/2019,Onion,23,Gadag,FAQ,Gadag,2300,300,1200,Karnataka,Onion
+16/10/2019,Onion,23,Gadag,FAQ,Gadag,2400,300,1400,Karnataka,Onion
+21/10/2019,Onion,23,Gadag,FAQ,Gadag,2400,300,1300,Karnataka,Onion
+08/11/2019,Onion,23,Gadag,FAQ,Gadag,3000,200,1200,Karnataka,Onion
+13/11/2019,Onion,23,Gadag,FAQ,Gadag,3500,200,1600,Karnataka,Onion
+14/11/2019,Onion,23,Gadag,FAQ,Gadag,4000,200,1800,Karnataka,Onion
+16/11/2019,Onion,23,Gadag,FAQ,Gadag,4000,200,1800,Karnataka,Onion
+30/11/2019,Onion,23,Gadag,FAQ,Gadag,4500,300,2000,Karnataka,Onion
+02/12/2019,Onion,23,Gadag,FAQ,Gadag,4500,1000,2500,Karnataka,Onion
+09/12/2019,Onion,23,Gadag,FAQ,Gadag,6000,1500,2500,Karnataka,Onion
+14/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,500,600,Karnataka,Other
+18/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,500,700,Karnataka,Other
+21/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,500,800,Karnataka,Other
+28/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,300,600,Karnataka,Other
+31/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,300,500,Karnataka,Other
+02/11/2023,Onion,23,Gadag,FAQ,Gadag,4600,2000,3500,Karnataka,Onion
+07/11/2023,Onion,23,Gadag,FAQ,Gadag,4000,1500,3200,Karnataka,Onion
+09/11/2023,Onion,23,Gadag,FAQ,Gadag,5000,1000,3000,Karnataka,Onion
+10/11/2023,Onion,23,Gadag,FAQ,Gadag,4500,800,2500,Karnataka,Onion
+17/11/2023,Onion,23,Gadag,FAQ,Gadag,4000,1000,3000,Karnataka,Onion
+06/12/2023,Onion,23,Gadag,FAQ,Gadag,4000,1000,2900,Karnataka,Onion
+08/12/2023,Onion,23,Gadag,FAQ,Gadag,3500,1000,2000,Karnataka,Onion
+19/12/2023,Onion,23,Gadag,FAQ,Gadag,2500,1000,1500,Karnataka,Onion
+21/12/2023,Onion,23,Gadag,FAQ,Gadag,2500,500,1400,Karnataka,Onion
+13/11/2024,Onion,23,Gadag,FAQ,Gadag,4000,1000,2950,Karnataka,Other
+19/11/2024,Onion,23,Gadag,FAQ,Gadag,4500,1000,2500,Karnataka,Other
+03/01/2018,Onion,23,Gadag,FAQ,Gadag,3000,1000,1500,Karnataka,Onion
+25/09/2018,Onion,23,Gadag,FAQ,Gadag,1100,200,700,Karnataka,Onion
+05/10/2018,Onion,23,Gadag,FAQ,Gadag,1000,200,600,Karnataka,Onion
+12/10/2018,Onion,23,Gadag,FAQ,Gadag,1200,200,600,Karnataka,Onion
+16/10/2018,Onion,23,Gadag,FAQ,Gadag,1600,500,800,Karnataka,Onion
+25/10/2018,Onion,23,Gadag,FAQ,Gadag,1750,200,800,Karnataka,Onion
+02/11/2018,Onion,23,Gadag,FAQ,Gadag,1400,100,600,Karnataka,Onion
+16/11/2018,Onion,23,Gadag,FAQ,Gadag,1400,100,800,Karnataka,Onion
+19/11/2018,Onion,23,Gadag,FAQ,Gadag,1000,100,600,Karnataka,Onion
+23/11/2018,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+24/11/2018,Onion,23,Gadag,FAQ,Gadag,1100,100,700,Karnataka,Onion
+29/11/2018,Onion,23,Gadag,FAQ,Gadag,1100,100,500,Karnataka,Onion
+24/12/2018,Onion,23,Gadag,FAQ,Gadag,700,50,350,Karnataka,Onion
+26/12/2018,Onion,23,Gadag,FAQ,Gadag,700,50,370,Karnataka,Onion
+15/06/2019,Onion,23,Gadag,FAQ,Gadag,2500,300,1200,Karnataka,Onion
+09/10/2019,Onion,23,Gadag,FAQ,Gadag,2200,500,1600,Karnataka,Onion
+25/10/2019,Onion,23,Gadag,FAQ,Gadag,2500,400,1500,Karnataka,Onion
+28/10/2019,Onion,23,Gadag,FAQ,Gadag,2200,300,1100,Karnataka,Onion
+01/11/2019,Onion,23,Gadag,FAQ,Gadag,2700,500,1700,Karnataka,Onion
+04/11/2019,Onion,23,Gadag,FAQ,Gadag,3500,500,1800,Karnataka,Onion
+05/11/2019,Onion,23,Gadag,FAQ,Gadag,2500,100,1200,Karnataka,Onion
+28/11/2019,Onion,23,Gadag,FAQ,Gadag,4200,250,1700,Karnataka,Onion
+04/12/2019,Onion,23,Gadag,FAQ,Gadag,6000,1500,3000,Karnataka,Onion
+05/12/2019,Onion,23,Gadag,FAQ,Gadag,7000,1500,3200,Karnataka,Onion
+14/12/2019,Onion,23,Gadag,FAQ,Gadag,6500,1500,2400,Karnataka,Onion
+16/12/2019,Onion,23,Gadag,FAQ,Gadag,7000,1500,2800,Karnataka,Onion
+17/12/2019,Onion,23,Gadag,FAQ,Gadag,6500,1500,2800,Karnataka,Onion
+06/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,500,700,Karnataka,Other
+10/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,500,600,Karnataka,Other
+02/11/2016,Onion,23,Gadag,FAQ,Gadag,800,100,450,Karnataka,Onion
+09/11/2016,Onion,23,Gadag,FAQ,Gadag,900,100,500,Karnataka,Onion
+15/11/2016,Onion,23,Gadag,FAQ,Gadag,1100,100,500,Karnataka,Onion
+22/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,450,Karnataka,Onion
+26/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+06/12/2016,Onion,23,Gadag,FAQ,Gadag,900,100,550,Karnataka,Onion
+14/12/2016,Onion,23,Gadag,FAQ,Gadag,1200,100,600,Karnataka,Onion
+22/12/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,400,Karnataka,Onion
+03/01/2017,Onion,23,Gadag,FAQ,Gadag,800,200,400,Karnataka,Onion
+06/01/2017,Onion,23,Gadag,FAQ,Gadag,800,100,450,Karnataka,Onion
+10/01/2017,Onion,23,Gadag,FAQ,Gadag,700,100,400,Karnataka,Onion
+17/01/2017,Onion,23,Gadag,FAQ,Gadag,500,100,350,Karnataka,Onion
+19/01/2017,Onion,23,Gadag,FAQ,Gadag,500,100,300,Karnataka,Onion
+17/11/2017,Onion,23,Gadag,FAQ,Gadag,3500,500,2500,Karnataka,Onion
+21/11/2017,Onion,23,Gadag,FAQ,Gadag,4000,500,2000,Karnataka,Onion
+25/11/2017,Onion,23,Gadag,FAQ,Gadag,4200,1000,2400,Karnataka,Onion
+04/12/2017,Onion,23,Gadag,FAQ,Gadag,3300,500,1900,Karnataka,Onion
+12/12/2017,Onion,23,Gadag,FAQ,Gadag,3700,800,1500,Karnataka,Onion
+29/12/2017,Onion,23,Gadag,FAQ,Gadag,3000,500,2400,Karnataka,Onion
+04/11/2024,Onion,23,Gadag,FAQ,Gadag,3500,800,1800,Karnataka,Other
+01/01/2021,Onion,23,Gadag,FAQ,Gadag,2700,500,2200,Karnataka,Onion
+02/01/2021,Onion,23,Gadag,FAQ,Gadag,3000,500,2300,Karnataka,Onion
+04/01/2021,Onion,23,Gadag,FAQ,Gadag,2600,500,2000,Karnataka,Onion
+05/01/2021,Onion,23,Gadag,FAQ,Gadag,2800,500,2300,Karnataka,Onion
+11/10/2021,Onion,23,Gadag,FAQ,Gadag,2800,400,1200,Karnataka,Onion
+23/10/2021,Onion,23,Gadag,FAQ,Gadag,2500,500,1200,Karnataka,Onion
+26/10/2021,Onion,23,Gadag,FAQ,Gadag,2600,400,1300,Karnataka,Onion
+30/11/2021,Onion,23,Gadag,FAQ,Gadag,1300,100,600,Karnataka,Onion
+13/10/2025,Onion,23,Gadag,FAQ,Gadag,1200,200,700,Karnataka,Onion
+01/01/2020,Onion,23,Gadag,FAQ,Gadag,5000,1500,2000,Karnataka,Onion
+03/06/2020,Onion,23,Gadag,FAQ,Gadag,1200,500,1000,Karnataka,Onion
+13/07/2020,Onion,23,Gadag,FAQ,Gadag,1100,500,1000,Karnataka,Onion
+22/10/2020,Onion,23,Gadag,FAQ,Gadag,4100,550,2500,Karnataka,Onion
+05/11/2020,Onion,23,Gadag,FAQ,Gadag,4500,500,2800,Karnataka,Onion
+06/11/2020,Onion,23,Gadag,FAQ,Gadag,4000,500,3000,Karnataka,Onion
+12/11/2020,Onion,23,Gadag,FAQ,Gadag,4500,450,2900,Karnataka,Onion
+19/11/2020,Onion,23,Gadag,FAQ,Gadag,6000,600,3300,Karnataka,Onion
+30/11/2020,Onion,23,Gadag,FAQ,Gadag,4600,800,3000,Karnataka,Onion
+02/12/2020,Onion,23,Gadag,FAQ,Gadag,3600,500,2500,Karnataka,Onion
+07/12/2020,Onion,23,Gadag,FAQ,Gadag,3300,400,2000,Karnataka,Onion
+02/01/2020,Onion,23,Gadag,FAQ,Gadag,1500,300,600,Karnataka,Other
+06/04/2020,Onion,23,Gadag,FAQ,Gadag,3000,2700,2800,Karnataka,Other
+12/04/2020,Onion,23,Gadag,FAQ,Gadag,2500,1000,1900,Karnataka,Other
+15/04/2020,Onion,23,Gadag,FAQ,Gadag,2500,1000,1900,Karnataka,Other
+21/04/2020,Onion,23,Gadag,FAQ,Gadag,1200,200,900,Karnataka,Other
+23/04/2020,Onion,23,Gadag,FAQ,Gadag,1200,200,1000,Karnataka,Other
+11/06/2020,Onion,23,Gadag,FAQ,Gadag,1100,500,1000,Karnataka,Other
+22/12/2023,Onion,23,Gadag,FAQ,Gadag,2500,1000,1600,Karnataka,Onion
+15/11/2022,Onion,23,Gadag,FAQ,Gadag,1800,300,900,Karnataka,Onion
+02/01/2020,Onion,23,Gadag,FAQ,Gadag,5000,1500,2000,Karnataka,Onion
+13/05/2020,Onion,23,Gadag,FAQ,Gadag,1200,1000,1100,Karnataka,Onion
+21/05/2020,Onion,23,Gadag,FAQ,Gadag,1000,500,900,Karnataka,Onion
+23/05/2020,Onion,23,Gadag,FAQ,Gadag,1000,500,800,Karnataka,Onion
+30/05/2020,Onion,23,Gadag,FAQ,Gadag,1000,200,800,Karnataka,Onion
+25/06/2020,Onion,23,Gadag,FAQ,Gadag,1800,500,1500,Karnataka,Onion
+29/06/2020,Onion,23,Gadag,FAQ,Gadag,1200,500,1100,Karnataka,Onion
+22/07/2020,Onion,23,Gadag,FAQ,Gadag,1500,500,1200,Karnataka,Onion
+24/07/2020,Onion,23,Gadag,FAQ,Gadag,1200,400,1100,Karnataka,Onion
+27/07/2020,Onion,23,Gadag,FAQ,Gadag,1500,400,1400,Karnataka,Onion
+29/07/2020,Onion,23,Gadag,FAQ,Gadag,1400,200,1200,Karnataka,Onion
+04/08/2020,Onion,23,Gadag,FAQ,Gadag,1100,700,1000,Karnataka,Onion
+21/10/2020,Onion,23,Gadag,FAQ,Gadag,5100,800,3100,Karnataka,Onion
+30/10/2020,Onion,23,Gadag,FAQ,Gadag,5200,500,3100,Karnataka,Onion
+07/11/2020,Onion,23,Gadag,FAQ,Gadag,5500,550,3500,Karnataka,Onion
+09/11/2020,Onion,23,Gadag,FAQ,Gadag,6200,800,3900,Karnataka,Onion
+25/11/2020,Onion,23,Gadag,FAQ,Gadag,5000,800,3100,Karnataka,Onion
+28/11/2020,Onion,23,Gadag,FAQ,Gadag,4000,500,2800,Karnataka,Onion
+03/12/2020,Onion,23,Gadag,FAQ,Gadag,3500,500,2400,Karnataka,Onion
+15/12/2020,Onion,23,Gadag,FAQ,Gadag,3500,500,2600,Karnataka,Onion
+21/12/2020,Onion,23,Gadag,FAQ,Gadag,2600,500,2000,Karnataka,Onion
+22/12/2020,Onion,23,Gadag,FAQ,Gadag,2500,500,2000,Karnataka,Onion
+23/12/2020,Onion,23,Gadag,FAQ,Gadag,2600,500,2100,Karnataka,Onion
+01/01/2020,Onion,23,Gadag,FAQ,Gadag,1500,300,600,Karnataka,Other
+19/04/2020,Onion,23,Gadag,FAQ,Gadag,1300,300,800,Karnataka,Other
+29/04/2020,Onion,23,Gadag,FAQ,Gadag,1200,200,1000,Karnataka,Other
+01/05/2020,Onion,23,Gadag,FAQ,Gadag,1200,200,1000,Karnataka,Other
+03/05/2020,Onion,23,Gadag,FAQ,Gadag,2500,800,1200,Karnataka,Other
+19/05/2020,Onion,23,Gadag,FAQ,Gadag,1000,300,800,Karnataka,Other
+13/06/2020,Onion,23,Gadag,FAQ,Gadag,1500,500,1200,Karnataka,Other
+21/06/2020,Onion,23,Gadag,FAQ,Gadag,1500,500,1200,Karnataka,Other
+26/12/2020,Onion,23,Gadag,FAQ,Gadag,2600,500,2100,Karnataka,Other
+09/10/2021,Onion,23,Gadag,FAQ,Gadag,2200,500,1200,Karnataka,Onion
+01/11/2021,Onion,23,Gadag,FAQ,Gadag,2600,500,1250,Karnataka,Onion
+10/11/2021,Onion,23,Gadag,FAQ,Gadag,3500,500,2500,Karnataka,Onion
+11/11/2021,Onion,23,Gadag,FAQ,Gadag,3600,500,1400,Karnataka,Onion
+25/11/2021,Onion,23,Gadag,FAQ,Gadag,2600,200,1400,Karnataka,Onion
+06/12/2021,Onion,23,Gadag,FAQ,Gadag,1800,200,1000,Karnataka,Onion
+03/11/2021,Onion,23,Gadag,FAQ,Gadag,2500,500,1100,Karnataka,Other
+11/11/2023,Onion,23,Gadag,FAQ,Gadag,4000,1500,3200,Karnataka,Onion
+18/11/2023,Onion,23,Gadag,FAQ,Gadag,4000,1000,3200,Karnataka,Onion
+21/11/2023,Onion,23,Gadag,FAQ,Gadag,3800,1000,3200,Karnataka,Onion
+23/11/2023,Onion,23,Gadag,FAQ,Gadag,3200,1000,2500,Karnataka,Onion
+28/11/2023,Onion,23,Gadag,FAQ,Gadag,4000,1000,3100,Karnataka,Onion
+13/12/2023,Onion,23,Gadag,FAQ,Gadag,3200,1000,2500,Karnataka,Onion
+15/12/2023,Onion,23,Gadag,FAQ,Gadag,2500,500,1500,Karnataka,Onion
+20/12/2023,Onion,23,Gadag,FAQ,Gadag,2500,1000,1800,Karnataka,Onion
+13/01/2017,Onion,23,Gadag,FAQ,Gadag,500,100,250,Karnataka,Onion
+16/01/2017,Onion,23,Gadag,FAQ,Gadag,500,100,300,Karnataka,Onion
+18/01/2017,Onion,23,Gadag,FAQ,Gadag,600,100,400,Karnataka,Onion
+24/01/2017,Onion,23,Gadag,FAQ,Gadag,500,100,300,Karnataka,Onion
+15/11/2017,Onion,23,Gadag,FAQ,Gadag,4000,100,2400,Karnataka,Onion
+16/11/2017,Onion,23,Gadag,FAQ,Gadag,4100,300,2500,Karnataka,Onion
+20/11/2017,Onion,23,Gadag,FAQ,Gadag,4000,1000,2500,Karnataka,Onion
+01/12/2017,Onion,23,Gadag,FAQ,Gadag,3500,500,1800,Karnataka,Onion
+20/12/2017,Onion,23,Gadag,FAQ,Gadag,3200,500,1500,Karnataka,Onion
+30/10/2024,Onion,23,Gadag,FAQ,Gadag,2500,500,1500,Karnataka,Other
+05/10/2019,Onion,23,Gadag,FAQ,Gadag,2500,500,1600,Karnataka,Onion
+18/10/2019,Onion,23,Gadag,FAQ,Gadag,2400,300,1200,Karnataka,Onion
+22/10/2019,Onion,23,Gadag,FAQ,Gadag,2400,300,1200,Karnataka,Onion
+24/10/2019,Onion,23,Gadag,FAQ,Gadag,2200,300,1100,Karnataka,Onion
+26/10/2019,Onion,23,Gadag,FAQ,Gadag,2500,400,1600,Karnataka,Onion
+30/10/2019,Onion,23,Gadag,FAQ,Gadag,2500,400,1600,Karnataka,Onion
+03/11/2019,Onion,23,Gadag,FAQ,Gadag,2100,400,1600,Karnataka,Onion
+12/11/2019,Onion,23,Gadag,FAQ,Gadag,3200,200,1500,Karnataka,Onion
+18/11/2019,Onion,23,Gadag,FAQ,Gadag,4000,200,1800,Karnataka,Onion
+19/11/2019,Onion,23,Gadag,FAQ,Gadag,4000,250,1700,Karnataka,Onion
+25/11/2019,Onion,23,Gadag,FAQ,Gadag,4200,200,1800,Karnataka,Onion
+27/11/2019,Onion,23,Gadag,FAQ,Gadag,4500,200,1600,Karnataka,Onion
+30/12/2019,Onion,23,Gadag,FAQ,Gadag,5500,1500,2000,Karnataka,Onion
+07/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,500,800,Karnataka,Other
+03/11/2016,Onion,23,Gadag,FAQ,Gadag,800,100,500,Karnataka,Onion
+24/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,120,400,Karnataka,Onion
+01/12/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,530,Karnataka,Onion
+02/12/2016,Onion,23,Gadag,FAQ,Gadag,900,110,450,Karnataka,Onion
+08/12/2016,Onion,23,Gadag,FAQ,Gadag,900,150,550,Karnataka,Onion
+10/12/2016,Onion,23,Gadag,FAQ,Gadag,900,100,600,Karnataka,Onion
+27/12/2016,Onion,23,Gadag,FAQ,Gadag,800,100,400,Karnataka,Onion
+01/01/2018,Onion,23,Gadag,FAQ,Gadag,3500,600,1500,Karnataka,Onion
+06/01/2018,Onion,23,Gadag,FAQ,Gadag,3100,800,2500,Karnataka,Onion
+24/09/2018,Onion,23,Gadag,FAQ,Gadag,1200,200,600,Karnataka,Onion
+13/10/2018,Onion,23,Gadag,FAQ,Gadag,1250,100,650,Karnataka,Onion
+15/10/2018,Onion,23,Gadag,FAQ,Gadag,1520,100,700,Karnataka,Onion
+22/10/2018,Onion,23,Gadag,FAQ,Gadag,1500,200,600,Karnataka,Onion
+23/10/2018,Onion,23,Gadag,FAQ,Gadag,1500,300,800,Karnataka,Onion
+27/11/2018,Onion,23,Gadag,FAQ,Gadag,1100,100,600,Karnataka,Onion
+28/11/2018,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+04/12/2018,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+12/12/2018,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+15/12/2018,Onion,23,Gadag,FAQ,Gadag,1000,50,500,Karnataka,Onion
+19/12/2018,Onion,23,Gadag,FAQ,Gadag,1050,100,450,Karnataka,Onion
+20/12/2018,Onion,23,Gadag,FAQ,Gadag,800,50,400,Karnataka,Onion
+21/12/2018,Onion,23,Gadag,FAQ,Gadag,700,50,350,Karnataka,Onion
+22/12/2018,Onion,23,Gadag,FAQ,Gadag,900,50,450,Karnataka,Onion
+27/12/2018,Onion,23,Gadag,FAQ,Gadag,700,50,360,Karnataka,Onion
+31/12/2018,Onion,23,Gadag,FAQ,Gadag,920,50,450,Karnataka,Onion
+07/11/2024,Onion,23,Gadag,FAQ,Gadag,4000,1000,2900,Karnataka,Other
+12/11/2024,Onion,23,Gadag,FAQ,Gadag,4000,800,2200,Karnataka,Other
+10/12/2024,Onion,23,Gadag,FAQ,Gadag,5300,1000,2700,Karnataka,Onion
+04/01/2017,Onion,23,Gadag,FAQ,Gadag,800,100,350,Karnataka,Onion
+05/01/2017,Onion,23,Gadag,FAQ,Gadag,800,100,400,Karnataka,Onion
+03/11/2017,Onion,23,Gadag,FAQ,Gadag,3150,500,2500,Karnataka,Onion
+04/11/2017,Onion,23,Gadag,FAQ,Gadag,2800,500,2100,Karnataka,Onion
+09/11/2017,Onion,23,Gadag,FAQ,Gadag,3000,600,2200,Karnataka,Onion
+22/11/2017,Onion,23,Gadag,FAQ,Gadag,4200,500,2700,Karnataka,Onion
+27/11/2017,Onion,23,Gadag,FAQ,Gadag,4100,400,2200,Karnataka,Onion
+28/11/2017,Onion,23,Gadag,FAQ,Gadag,4200,600,2400,Karnataka,Onion
+30/11/2017,Onion,23,Gadag,FAQ,Gadag,4000,400,1500,Karnataka,Onion
+05/12/2017,Onion,23,Gadag,FAQ,Gadag,3000,500,1400,Karnataka,Onion
+06/12/2017,Onion,23,Gadag,FAQ,Gadag,3200,700,1600,Karnataka,Onion
+07/12/2017,Onion,23,Gadag,FAQ,Gadag,3300,800,1600,Karnataka,Onion
+09/12/2017,Onion,23,Gadag,FAQ,Gadag,3700,500,1800,Karnataka,Onion
+13/12/2017,Onion,23,Gadag,FAQ,Gadag,4000,600,1700,Karnataka,Onion
+15/12/2017,Onion,23,Gadag,FAQ,Gadag,3500,600,1400,Karnataka,Onion
+19/12/2017,Onion,23,Gadag,FAQ,Gadag,3000,1000,1400,Karnataka,Onion
+23/12/2017,Onion,23,Gadag,FAQ,Gadag,3000,600,1300,Karnataka,Onion
+26/12/2017,Onion,23,Gadag,FAQ,Gadag,2700,500,1600,Karnataka,Onion
+28/12/2017,Onion,23,Gadag,FAQ,Gadag,3000,500,1500,Karnataka,Onion
+01/10/2018,Onion,23,Gadag,FAQ,Gadag,800,200,400,Karnataka,Onion
+11/10/2018,Onion,23,Gadag,FAQ,Gadag,1100,200,600,Karnataka,Onion
+17/10/2018,Onion,23,Gadag,FAQ,Gadag,1600,600,800,Karnataka,Onion
+26/10/2018,Onion,23,Gadag,FAQ,Gadag,1500,300,700,Karnataka,Onion
+05/11/2018,Onion,23,Gadag,FAQ,Gadag,1100,100,500,Karnataka,Onion
+14/11/2018,Onion,23,Gadag,FAQ,Gadag,1400,300,600,Karnataka,Onion
+22/11/2018,Onion,23,Gadag,FAQ,Gadag,1100,100,600,Karnataka,Onion
+03/12/2018,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+05/12/2018,Onion,23,Gadag,FAQ,Gadag,900,100,400,Karnataka,Onion
+06/12/2018,Onion,23,Gadag,FAQ,Gadag,800,100,400,Karnataka,Onion
+08/12/2018,Onion,23,Gadag,FAQ,Gadag,1000,100,450,Karnataka,Onion
+11/12/2018,Onion,23,Gadag,FAQ,Gadag,900,100,450,Karnataka,Onion
+14/12/2018,Onion,23,Gadag,FAQ,Gadag,900,100,450,Karnataka,Onion
+17/12/2018,Onion,23,Gadag,FAQ,Gadag,1000,50,500,Karnataka,Onion
+28/12/2018,Onion,23,Gadag,FAQ,Gadag,700,50,350,Karnataka,Onion
+29/12/2018,Onion,23,Gadag,FAQ,Gadag,920,50,430,Karnataka,Onion
+01/04/2020,Onion,23,Gadag,FAQ,Gadag,2500,2100,2200,Karnataka,Onion
+15/05/2020,Onion,23,Gadag,FAQ,Gadag,1300,500,1200,Karnataka,Onion
+01/06/2020,Onion,23,Gadag,FAQ,Gadag,1000,200,800,Karnataka,Onion
+23/06/2020,Onion,23,Gadag,FAQ,Gadag,1500,400,1300,Karnataka,Onion
+27/06/2020,Onion,23,Gadag,FAQ,Gadag,1200,500,1100,Karnataka,Onion
+01/07/2020,Onion,23,Gadag,FAQ,Gadag,1300,500,1200,Karnataka,Onion
+15/07/2020,Onion,23,Gadag,FAQ,Gadag,1100,200,1000,Karnataka,Onion
+17/07/2020,Onion,23,Gadag,FAQ,Gadag,1200,400,1100,Karnataka,Onion
+02/11/2020,Onion,23,Gadag,FAQ,Gadag,5000,500,2900,Karnataka,Onion
+10/11/2020,Onion,23,Gadag,FAQ,Gadag,6500,500,3200,Karnataka,Onion
+11/11/2020,Onion,23,Gadag,FAQ,Gadag,5000,500,3000,Karnataka,Onion
+17/11/2020,Onion,23,Gadag,FAQ,Gadag,5400,600,3100,Karnataka,Onion
+18/11/2020,Onion,23,Gadag,FAQ,Gadag,5500,800,3200,Karnataka,Onion
+27/11/2020,Onion,23,Gadag,FAQ,Gadag,4100,500,2900,Karnataka,Onion
+01/12/2020,Onion,23,Gadag,FAQ,Gadag,4500,1000,3000,Karnataka,Onion
+11/12/2020,Onion,23,Gadag,FAQ,Gadag,3600,600,2600,Karnataka,Onion
+12/12/2020,Onion,23,Gadag,FAQ,Gadag,4000,500,2900,Karnataka,Onion
+17/12/2020,Onion,23,Gadag,FAQ,Gadag,3000,500,2300,Karnataka,Onion
+28/12/2020,Onion,23,Gadag,FAQ,Gadag,2600,500,2100,Karnataka,Onion
+31/12/2020,Onion,23,Gadag,FAQ,Gadag,3000,500,2200,Karnataka,Onion
+07/02/2020,Onion,23,Gadag,FAQ,Gadag,8512,8439,8488,Karnataka,Other
+27/04/2020,Onion,23,Gadag,FAQ,Gadag,2500,1500,1800,Karnataka,Other
+05/06/2020,Onion,23,Gadag,FAQ,Gadag,2000,500,1800,Karnataka,Other
+25/12/2020,Onion,23,Gadag,FAQ,Gadag,2700,500,2200,Karnataka,Other
+05/11/2016,Onion,23,Gadag,FAQ,Gadag,1200,100,500,Karnataka,Onion
+07/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,600,Karnataka,Onion
+08/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,600,Karnataka,Onion
+23/11/2016,Onion,23,Gadag,FAQ,Gadag,1100,100,600,Karnataka,Onion
+28/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,150,550,Karnataka,Onion
+29/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,460,Karnataka,Onion
+12/12/2016,Onion,23,Gadag,FAQ,Gadag,800,100,400,Karnataka,Onion
+15/12/2016,Onion,23,Gadag,FAQ,Gadag,1100,100,450,Karnataka,Onion
+16/12/2016,Onion,23,Gadag,FAQ,Gadag,1200,100,500,Karnataka,Onion
+17/12/2016,Onion,23,Gadag,FAQ,Gadag,1100,160,500,Karnataka,Onion
+23/12/2016,Onion,23,Gadag,FAQ,Gadag,800,100,400,Karnataka,Onion
+01/10/2024,Onion,23,Gadag,FAQ,Gadag,3200,1200,2500,Karnataka,Other
+20/11/2024,Onion,23,Gadag,FAQ,Gadag,4500,1000,2500,Karnataka,Other
+03/06/2021,Onion,23,Gadag,FAQ,Gadag,1800,1200,1500,Karnataka,Onion
+04/06/2021,Onion,23,Gadag,FAQ,Gadag,1800,800,1300,Karnataka,Onion
+16/10/2021,Onion,23,Gadag,FAQ,Gadag,2500,300,1200,Karnataka,Onion
+19/10/2021,Onion,23,Gadag,FAQ,Gadag,2800,300,1400,Karnataka,Onion
+06/11/2021,Onion,23,Gadag,FAQ,Gadag,3500,500,1400,Karnataka,Onion
+09/11/2021,Onion,23,Gadag,FAQ,Gadag,3400,500,2500,Karnataka,Onion
+16/11/2021,Onion,23,Gadag,FAQ,Gadag,2600,200,1500,Karnataka,Onion
+17/11/2021,Onion,23,Gadag,FAQ,Gadag,2500,150,1600,Karnataka,Onion
+18/11/2021,Onion,23,Gadag,FAQ,Gadag,2500,250,1400,Karnataka,Onion
+22/11/2021,Onion,23,Gadag,FAQ,Gadag,2500,200,1200,Karnataka,Onion
+23/11/2021,Onion,23,Gadag,FAQ,Gadag,2500,200,1600,Karnataka,Onion
+01/12/2021,Onion,23,Gadag,FAQ,Gadag,1500,100,700,Karnataka,Onion
+02/12/2021,Onion,23,Gadag,FAQ,Gadag,2000,100,800,Karnataka,Onion
+22/07/2023,Onion,23,Gadag,FAQ,Gadag,1800,800,1200,Karnataka,Onion
+24/07/2023,Onion,23,Gadag,FAQ,Gadag,1800,1500,1700,Karnataka,Onion
+08/11/2023,Onion,23,Gadag,FAQ,Gadag,4000,1800,3500,Karnataka,Onion
+16/11/2023,Onion,23,Gadag,FAQ,Gadag,4000,1000,3200,Karnataka,Onion
+20/11/2023,Onion,23,Gadag,FAQ,Gadag,4250,1500,3500,Karnataka,Onion
+22/11/2023,Onion,23,Gadag,FAQ,Gadag,3600,1000,2800,Karnataka,Onion
+25/11/2023,Onion,23,Gadag,FAQ,Gadag,3400,1000,2500,Karnataka,Onion
+05/12/2023,Onion,23,Gadag,FAQ,Gadag,4000,1000,3000,Karnataka,Onion
+14/12/2023,Onion,23,Gadag,FAQ,Gadag,3000,1000,2500,Karnataka,Onion
+18/12/2023,Onion,23,Gadag,FAQ,Gadag,2500,500,1000,Karnataka,Onion
+28/12/2023,Onion,23,Gadag,FAQ,Gadag,2000,500,1600,Karnataka,Onion
+28/10/2024,Onion,23,Gadag,FAQ,Gadag,3000,500,2000,Karnataka,Other
+03/10/2024,Onion,23,Gadag,FAQ,Gadag,3100,1000,2600,Karnataka,Other
+26/10/2024,Onion,23,Gadag,FAQ,Gadag,3700,600,2600,Karnataka,Other
+21/10/2024,Onion,23,Gadag,FAQ,Gadag,3500,1000,2500,Karnataka,Other
+01/01/2019,Onion,23,Gadag,FAQ,Gadag,800,50,400,Karnataka,Onion
+02/01/2019,Onion,23,Gadag,FAQ,Gadag,900,100,450,Karnataka,Onion
+01/10/2019,Onion,23,Gadag,FAQ,Gadag,2000,500,1500,Karnataka,Onion
+03/10/2019,Onion,23,Gadag,FAQ,Gadag,2500,500,1500,Karnataka,Onion
+04/10/2019,Onion,23,Gadag,FAQ,Gadag,2200,500,1600,Karnataka,Onion
+07/10/2019,Onion,23,Gadag,FAQ,Gadag,2500,500,1600,Karnataka,Onion
+10/10/2019,Onion,23,Gadag,FAQ,Gadag,2200,400,1500,Karnataka,Onion
+11/10/2019,Onion,23,Gadag,FAQ,Gadag,2400,300,1400,Karnataka,Onion
+14/10/2019,Onion,23,Gadag,FAQ,Gadag,2400,300,1300,Karnataka,Onion
+17/10/2019,Onion,23,Gadag,FAQ,Gadag,2400,300,1400,Karnataka,Onion
+23/10/2019,Onion,23,Gadag,FAQ,Gadag,2400,400,1200,Karnataka,Onion
+31/10/2019,Onion,23,Gadag,FAQ,Gadag,2600,500,1700,Karnataka,Onion
+09/11/2019,Onion,23,Gadag,FAQ,Gadag,3500,200,1300,Karnataka,Onion
+29/11/2019,Onion,23,Gadag,FAQ,Gadag,4400,200,1800,Karnataka,Onion
+03/12/2019,Onion,23,Gadag,FAQ,Gadag,5000,1000,2600,Karnataka,Onion
+07/12/2019,Onion,23,Gadag,FAQ,Gadag,7000,1500,3200,Karnataka,Onion
+28/12/2019,Onion,23,Gadag,FAQ,Gadag,6000,1500,2200,Karnataka,Onion
+09/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,500,600,Karnataka,Other
+30/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,300,500,Karnataka,Other
+14/11/2022,Onion,23,Gadag,FAQ,Gadag,1800,300,1400,Karnataka,Onion
+16/11/2022,Onion,23,Gadag,FAQ,Gadag,1800,300,900,Karnataka,Onion
+24/10/2024,Onion,23,Gadag,FAQ,Gadag,3800,500,2400,Karnataka,Other
+09/06/2021,Onion,23,Gadag,FAQ,Gadag,2300,1200,1750,Karnataka,Onion
+13/10/2021,Onion,23,Gadag,FAQ,Gadag,2500,300,1300,Karnataka,Onion
+18/10/2021,Onion,23,Gadag,FAQ,Gadag,2800,500,1500,Karnataka,Onion
+20/10/2021,Onion,23,Gadag,FAQ,Gadag,2800,200,1600,Karnataka,Onion
+30/10/2021,Onion,23,Gadag,FAQ,Gadag,2500,400,1200,Karnataka,Onion
+08/11/2021,Onion,23,Gadag,FAQ,Gadag,3500,600,1500,Karnataka,Onion
+13/11/2021,Onion,23,Gadag,FAQ,Gadag,2700,150,1600,Karnataka,Onion
+20/11/2021,Onion,23,Gadag,FAQ,Gadag,2200,200,1200,Karnataka,Onion
+27/11/2021,Onion,23,Gadag,FAQ,Gadag,2300,200,1400,Karnataka,Onion
+29/11/2021,Onion,23,Gadag,FAQ,Gadag,1700,100,800,Karnataka,Onion
+03/12/2021,Onion,23,Gadag,FAQ,Gadag,1800,100,700,Karnataka,Onion
+24/11/2021,Onion,23,Gadag,FAQ,Gadag,2500,200,1400,Karnataka,Other
+07/01/2017,Onion,23,Gadag,FAQ,Gadag,800,100,400,Karnataka,Onion
+12/01/2017,Onion,23,Gadag,FAQ,Gadag,500,100,300,Karnataka,Onion
+10/11/2017,Onion,23,Gadag,FAQ,Gadag,3000,500,1800,Karnataka,Onion
+11/11/2017,Onion,23,Gadag,FAQ,Gadag,3100,500,1800,Karnataka,Onion
+13/11/2017,Onion,23,Gadag,FAQ,Gadag,3000,500,2000,Karnataka,Onion
+23/11/2017,Onion,23,Gadag,FAQ,Gadag,4200,800,2800,Karnataka,Onion
+29/11/2017,Onion,23,Gadag,FAQ,Gadag,4000,300,2000,Karnataka,Onion
+02/12/2017,Onion,23,Gadag,FAQ,Gadag,3500,300,1200,Karnataka,Onion
+11/12/2017,Onion,23,Gadag,FAQ,Gadag,3300,500,1400,Karnataka,Onion
+16/12/2017,Onion,23,Gadag,FAQ,Gadag,3500,1000,1500,Karnataka,Onion
+20/07/2023,Onion,23,Gadag,FAQ,Gadag,1800,500,1200,Karnataka,Onion
+06/11/2023,Onion,23,Gadag,FAQ,Gadag,4000,1000,3200,Karnataka,Onion
+24/11/2023,Onion,23,Gadag,FAQ,Gadag,3100,1000,2500,Karnataka,Onion
+11/12/2023,Onion,23,Gadag,FAQ,Gadag,3200,800,2000,Karnataka,Onion
+16/12/2023,Onion,23,Gadag,FAQ,Gadag,2500,500,1500,Karnataka,Onion
+04/01/2018,Onion,23,Gadag,FAQ,Gadag,3000,800,1300,Karnataka,Onion
+26/09/2018,Onion,23,Gadag,FAQ,Gadag,1000,200,600,Karnataka,Onion
+29/09/2018,Onion,23,Gadag,FAQ,Gadag,900,200,400,Karnataka,Onion
+06/10/2018,Onion,23,Gadag,FAQ,Gadag,1100,200,700,Karnataka,Onion
+09/10/2018,Onion,23,Gadag,FAQ,Gadag,1000,200,500,Karnataka,Onion
+27/10/2018,Onion,23,Gadag,FAQ,Gadag,1500,200,800,Karnataka,Onion
+30/10/2018,Onion,23,Gadag,FAQ,Gadag,1300,200,700,Karnataka,Onion
+03/11/2018,Onion,23,Gadag,FAQ,Gadag,1300,100,700,Karnataka,Onion
+17/11/2018,Onion,23,Gadag,FAQ,Gadag,1100,300,700,Karnataka,Onion
+20/11/2018,Onion,23,Gadag,FAQ,Gadag,1000,100,600,Karnataka,Onion
+01/12/2018,Onion,23,Gadag,FAQ,Gadag,1100,100,600,Karnataka,Onion
+10/12/2018,Onion,23,Gadag,FAQ,Gadag,1000,100,400,Karnataka,Onion
+10/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+14/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+18/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+19/11/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+25/11/2016,Onion,23,Gadag,FAQ,Gadag,950,150,400,Karnataka,Onion
+30/11/2016,Onion,23,Gadag,FAQ,Gadag,900,100,600,Karnataka,Onion
+03/12/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,400,Karnataka,Onion
+05/12/2016,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Onion
+09/12/2016,Onion,23,Gadag,FAQ,Gadag,900,100,600,Karnataka,Onion
+19/12/2016,Onion,23,Gadag,FAQ,Gadag,900,100,600,Karnataka,Onion
+21/12/2016,Onion,23,Gadag,FAQ,Gadag,1100,100,400,Karnataka,Onion
+28/12/2016,Onion,23,Gadag,FAQ,Gadag,700,100,450,Karnataka,Onion
+19/10/2019,Onion,23,Gadag,FAQ,Gadag,2500,300,1200,Karnataka,Onion
+29/10/2019,Onion,23,Gadag,FAQ,Gadag,2300,400,1200,Karnataka,Onion
+02/11/2019,Onion,23,Gadag,FAQ,Gadag,2800,500,1700,Karnataka,Onion
+11/11/2019,Onion,23,Gadag,FAQ,Gadag,3500,200,1600,Karnataka,Onion
+20/11/2019,Onion,23,Gadag,FAQ,Gadag,4000,200,1800,Karnataka,Onion
+22/11/2019,Onion,23,Gadag,FAQ,Gadag,4500,300,2000,Karnataka,Onion
+23/11/2019,Onion,23,Gadag,FAQ,Gadag,5000,200,2000,Karnataka,Onion
+06/12/2019,Onion,23,Gadag,FAQ,Gadag,7000,1500,3000,Karnataka,Onion
+10/12/2019,Onion,23,Gadag,FAQ,Gadag,6000,1500,2400,Karnataka,Onion
+18/12/2019,Onion,23,Gadag,FAQ,Gadag,6000,1500,2500,Karnataka,Onion
+21/12/2019,Onion,23,Gadag,FAQ,Gadag,7000,1500,2500,Karnataka,Onion
+31/12/2019,Onion,23,Gadag,FAQ,Gadag,5000,1500,2000,Karnataka,Onion
+02/12/2019,Onion,23,Gadag,FAQ,Gadag,1000,100,500,Karnataka,Other
+03/12/2019,Onion,23,Gadag,FAQ,Gadag,1000,200,600,Karnataka,Other
+04/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,500,1000,Karnataka,Other
+05/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,500,800,Karnataka,Other
+16/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,500,800,Karnataka,Other
+17/12/2019,Onion,23,Gadag,FAQ,Gadag,1500,400,600,Karnataka,Other
+04/04/2020,Onion,23,Gadag,FAQ,Gadag,3000,2500,2500,Karnataka,Onion
+05/05/2020,Onion,23,Gadag,FAQ,Gadag,1200,200,1000,Karnataka,Onion
+09/05/2020,Onion,23,Gadag,FAQ,Gadag,1200,200,1000,Karnataka,Onion
+11/05/2020,Onion,23,Gadag,FAQ,Gadag,1000,200,800,Karnataka,Onion
+26/05/2020,Onion,23,Gadag,FAQ,Gadag,1200,500,1000,Karnataka,Onion
+08/07/2020,Onion,23,Gadag,FAQ,Gadag,1200,800,1100,Karnataka,Onion
+31/07/2020,Onion,23,Gadag,FAQ,Gadag,1200,400,1100,Karnataka,Onion
+20/10/2020,Onion,23,Gadag,FAQ,Gadag,6850,500,3840,Karnataka,Onion
+24/10/2020,Onion,23,Gadag,FAQ,Gadag,5001,500,2400,Karnataka,Onion
+27/10/2020,Onion,23,Gadag,FAQ,Gadag,4600,500,2300,Karnataka,Onion
+28/10/2020,Onion,23,Gadag,FAQ,Gadag,5000,550,3800,Karnataka,Onion
+29/10/2020,Onion,23,Gadag,FAQ,Gadag,5100,500,2900,Karnataka,Onion
+31/10/2020,Onion,23,Gadag,FAQ,Gadag,5350,500,2700,Karnataka,Onion
+13/11/2020,Onion,23,Gadag,FAQ,Gadag,4500,500,2900,Karnataka,Onion
+14/11/2020,Onion,23,Gadag,FAQ,Gadag,4500,500,2800,Karnataka,Onion
+20/11/2020,Onion,23,Gadag,FAQ,Gadag,5800,500,3100,Karnataka,Onion
+21/11/2020,Onion,23,Gadag,FAQ,Gadag,6000,600,3300,Karnataka,Onion
+26/11/2020,Onion,23,Gadag,FAQ,Gadag,5000,600,3000,Karnataka,Onion
+09/12/2020,Onion,23,Gadag,FAQ,Gadag,3050,500,2200,Karnataka,Onion
+19/12/2020,Onion,23,Gadag,FAQ,Gadag,2800,500,2200,Karnataka,Onion
+06/01/2020,Onion,23,Gadag,FAQ,Gadag,1500,300,500,Karnataka,Other
+05/04/2020,Onion,23,Gadag,FAQ,Gadag,2800,2500,2600,Karnataka,Other
+08/04/2020,Onion,23,Gadag,FAQ,Gadag,1800,800,1500,Karnataka,Other
+25/04/2020,Onion,23,Gadag,FAQ,Gadag,2000,200,1500,Karnataka,Other
+07/05/2020,Onion,23,Gadag,FAQ,Gadag,1200,200,1100,Karnataka,Other
+17/05/2020,Onion,23,Gadag,FAQ,Gadag,1000,300,900,Karnataka,Other
+28/05/2020,Onion,23,Gadag,FAQ,Gadag,800,500,700,Karnataka,Other
+17/06/2020,Onion,23,Gadag,FAQ,Gadag,1100,800,1000,Karnataka,Other
+19/06/2020,Onion,23,Gadag,FAQ,Gadag,1200,800,1100,Karnataka,Other
+06/11/2024,Onion,23,Gadag,FAQ,Gadag,4100,1500,3000,Karnataka,Other
+10/12/2025,Onion,23,Gadag,Small,Gadag APMC,2200,300,800,Karnataka,Onion
+08/12/2025,Onion,23,Gadag,Small,Gadag APMC,1800,200,600,Karnataka,Onion
+05/01/2026,Onion,23,Gadag,Small,Gadag APMC,1600,200,550,Karnataka,Onion
+12/11/2025,Onion,23,Gadag,Small,Gadag APMC,1200,200,500,Karnataka,Onion
+06/11/2025,Onion,23,Gadag,Small,Gadag APMC,1500,200,500,Karnataka,Onion
+07/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4000,800,2700,Karnataka,Onion
+20/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4000,800,2800,Karnataka,Onion
+16/10/2026,Onion,23,Gadag,Medium,Gadag APMC,4100,1000,2500,Karnataka,Onion
+23/10/2026,Onion,23,Gadag,Medium,Gadag APMC,5000,1000,2500,Karnataka,Onion
+27/10/2026,Onion,23,Gadag,Medium,Gadag APMC,5500,1000,3500,Karnataka,Onion
+04/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4000,1000,2600,Karnataka,Onion
+08/01/2026,Onion,23,Gadag,Small,Gadag APMC,1500,200,500,Karnataka,Onion
+10/01/2026,Onion,23,Gadag,Small,Gadag APMC,1500,200,500,Karnataka,Onion
+13/01/2026,Onion,23,Gadag,Small,Gadag APMC,1500,200,550,Karnataka,Onion
+22/12/2025,Onion,23,Gadag,Small,Gadag APMC,2200,200,1000,Karnataka,Onion
+10/11/2025,Onion,23,Gadag,Small,Gadag APMC,1200,200,600,Karnataka,Onion
+07/11/2025,Onion,23,Gadag,Small,Gadag APMC,1100,100,500,Karnataka,Onion
+17/11/2025,Onion,23,Gadag,Small,Gadag APMC,1600,200,700,Karnataka,Onion
+21/11/2025,Onion,23,Gadag,Small,Gadag APMC,1700,200,500,Karnataka,Onion
+19/11/2025,Onion,23,Gadag,Small,Gadag APMC,1800,200,750,Karnataka,Onion
+22/11/2025,Onion,23,Gadag,Small,Gadag APMC,1800,200,750,Karnataka,Onion
+01/12/2025,Onion,23,Gadag,Small,Gadag APMC,1600,200,500,Karnataka,Onion
+24/12/2025,Onion,23,Gadag,Small,Gadag APMC,1800,200,700,Karnataka,Onion
+01/01/2026,Onion,23,Gadag,Small,Gadag APMC,2000,200,600,Karnataka,Onion
+17/10/2026,Onion,23,Gadag,Medium,Gadag APMC,4000,1000,2500,Karnataka,Onion
+06/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4000,800,2500,Karnataka,Onion
+13/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4600,1000,3500,Karnataka,Onion
+16/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4500,1000,3250,Karnataka,Onion
+21/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4000,600,2500,Karnataka,Onion
+05/12/2025,Onion,23,Gadag,Small,Gadag APMC,1800,200,700,Karnataka,Onion
+06/12/2025,Onion,23,Gadag,Small,Gadag APMC,1700,200,600,Karnataka,Onion
+20/12/2025,Onion,23,Gadag,Small,Gadag APMC,2000,200,800,Karnataka,Onion
+06/01/2026,Onion,23,Gadag,Small,Gadag APMC,1800,200,500,Karnataka,Onion
+30/12/2025,Onion,23,Gadag,Small,Gadag APMC,2000,200,600,Karnataka,Onion
+02/01/2026,Onion,23,Gadag,Small,Gadag APMC,1800,200,600,Karnataka,Onion
+09/01/2026,Onion,23,Gadag,Small,Gadag APMC,1600,200,550,Karnataka,Onion
+15/11/2025,Onion,23,Gadag,Small,Gadag APMC,1500,200,700,Karnataka,Onion
+25/11/2025,Onion,23,Gadag,Small,Gadag APMC,1700,200,700,Karnataka,Onion
+16/10/2026,Onion,23,Gadag,Medium,Gadag APMC,4500,1000,2100,Karnataka,Onion
+19/10/2026,Onion,23,Gadag,Medium,Gadag APMC,4600,1000,2500,Karnataka,Onion
+22/10/2026,Onion,23,Gadag,Medium,Gadag APMC,5000,1000,3000,Karnataka,Onion
+24/10/2026,Onion,23,Gadag,Medium,Gadag APMC,5500,1000,3500,Karnataka,Onion
+29/10/2026,Onion,23,Gadag,Medium,Gadag APMC,5000,1000,3000,Karnataka,Onion
+11/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4500,950,3000,Karnataka,Onion
+13/12/2025,Onion,23,Gadag,Small,Gadag APMC,2000,200,500,Karnataka,Onion
+27/12/2025,Onion,23,Gadag,Small,Gadag APMC,1800,200,500,Karnataka,Onion
+23/12/2025,Onion,23,Gadag,Small,Gadag APMC,2200,200,900,Karnataka,Onion
+16/12/2025,Onion,23,Gadag,Small,Gadag APMC,2000,200,1000,Karnataka,Onion
+14/11/2025,Onion,23,Gadag,Small,Gadag APMC,1300,200,600,Karnataka,Onion
+26/11/2025,Onion,23,Gadag,Small,Gadag APMC,1800,200,500,Karnataka,Onion
+28/11/2025,Onion,23,Gadag,Small,Gadag APMC,1600,200,500,Karnataka,Onion
+18/11/2025,Onion,23,Gadag,Small,Gadag APMC,1500,200,700,Karnataka,Onion
+22/10/2026,Onion,23,Gadag,Medium,Gadag APMC,4500,1000,3050,Karnataka,Onion
+31/10/2026,Onion,23,Gadag,Medium,Gadag APMC,4500,1000,2500,Karnataka,Onion
+30/10/2026,Onion,23,Gadag,Medium,Gadag APMC,4000,1000,3500,Karnataka,Onion
+12/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4550,1100,3500,Karnataka,Onion
+14/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4600,1000,3500,Karnataka,Onion
+18/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4500,1000,3000,Karnataka,Onion
+07/01/2026,Onion,23,Gadag,Small,Gadag APMC,1500,200,550,Karnataka,Onion
+12/01/2026,Onion,23,Gadag,Small,Gadag APMC,1400,200,500,Karnataka,Onion
+14/01/2026,Onion,23,Gadag,Small,Gadag APMC,1550,200,500,Karnataka,Onion
+29/11/2025,Onion,23,Gadag,Small,Gadag APMC,1700,200,600,Karnataka,Onion
+09/12/2025,Onion,23,Gadag,Small,Gadag APMC,2000,200,600,Karnataka,Onion
+11/12/2025,Onion,23,Gadag,Small,Gadag APMC,2200,200,700,Karnataka,Onion
+18/12/2025,Onion,23,Gadag,Small,Gadag APMC,2500,200,900,Karnataka,Onion
+15/10/2026,Onion,23,Gadag,Medium,Gadag APMC,4000,1500,2000,Karnataka,Onion
+28/10/2026,Onion,23,Gadag,Medium,Gadag APMC,5000,1000,3500,Karnataka,Onion
+03/11/2026,Onion,23,Gadag,Medium,Gadag APMC,3800,1000,2800,Karnataka,Onion
+05/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4000,1000,2750,Karnataka,Onion
+17/11/2026,Onion,23,Gadag,Medium,Gadag APMC,4300,1000,3000,Karnataka,Onion

@@ -1,0 +1,2295 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+06/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+09/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+11/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+18/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+24/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+31/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+10/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+16/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1400,1550,Karnataka,Hybrid/Local
+09/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+13/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+14/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+17/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+20/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+24/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+25/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+27/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+28/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+30/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+01/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+12/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1600,1625,Karnataka,Hybrid/Local
+15/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1600,1625,Karnataka,Hybrid/Local
+17/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1600,1625,Karnataka,Hybrid/Local
+21/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1600,1625,Karnataka,Hybrid/Local
+03/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+05/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+08/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+11/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+26/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+27/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+30/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+06/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+17/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+19/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+20/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+27/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+20/07/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+27/07/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+03/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+09/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+14/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+21/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+23/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+26/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+28/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+30/08/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1500,1550,Karnataka,Hybrid/Local
+31/08/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1500,1550,Karnataka,Hybrid/Local
+07/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+08/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+13/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+31/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+07/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+09/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+10/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+01/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+18/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+28/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+02/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2100,2150,Karnataka,Hybrid/Local
+09/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+19/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+22/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+24/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+02/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1700,1850,Karnataka,Hybrid/Local
+12/12/2016,Maize,4,Bangalore,FAQ,Bangalore,1850,1750,1800,Karnataka,Hybrid/Local
+20/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+22/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+28/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+01/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+02/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+03/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+22/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+23/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+25/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+29/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+01/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+07/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+17/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+28/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+13/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+24/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+26/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+27/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+14/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+27/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+29/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+03/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+09/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+10/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+11/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+18/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+23/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+25/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+06/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+15/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+13/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+16/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+18/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+19/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+25/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+27/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+28/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+30/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+02/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+04/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+10/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+11/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+15/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+20/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+02/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+13/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+24/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+25/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+28/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2800,2300,2550,Karnataka,Hybrid/Local
+06/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+11/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+19/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+21/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+15/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+22/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+30/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+01/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+17/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+20/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+26/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+27/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+11/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+12/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+21/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+28/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+29/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+13/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+15/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+06/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+22/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+24/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+29/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+02/02/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+27/02/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+02/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+11/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+02/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+06/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+07/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+21/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+25/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+30/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+26/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+01/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+06/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+12/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+22/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+25/03/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+09/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+27/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+28/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+05/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+11/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+17/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+27/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+07/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+11/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+15/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+28/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1950,1975,Karnataka,Hybrid/Local
+08/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+12/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+14/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+16/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+27/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+29/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+07/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+13/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+27/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+01/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+02/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+03/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+06/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+17/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+21/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+29/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+08/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+17/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+25/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+07/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+23/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+27/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+07/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+17/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+22/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+23/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+29/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+04/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+10/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+11/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+15/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+09/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+07/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+15/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+20/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+11/03/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,1900,2100,Karnataka,Hybrid/Local
+12/03/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+17/03/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+18/03/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+07/04/2020,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+08/04/2020,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+09/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+10/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+15/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+16/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+25/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+26/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+30/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+03/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+06/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+07/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+08/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+20/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+18/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+21/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+01/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+02/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+08/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+21/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+28/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+07/10/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+06/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+07/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+10/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2200,2500,Karnataka,Hybrid/Local
+18/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+19/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+21/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+03/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+16/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+21/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+22/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+02/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+08/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+15/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+01/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+11/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+20/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+22/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+26/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+05/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+10/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+03/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+04/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+06/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+11/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+19/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+22/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+26/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+04/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+06/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+25/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2600,2700,Karnataka,Hybrid/Local
+02/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+05/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+11/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+13/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+17/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+19/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+21/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+25/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+04/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+14/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+25/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+01/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+08/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+09/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+13/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+21/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+29/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+04/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+08/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+09/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+10/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+11/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+17/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+25/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+03/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+06/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+07/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+05/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+07/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+19/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+03/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+05/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+07/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+09/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+15/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+02/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+11/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+14/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+22/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+23/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+25/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+27/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+02/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+09/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+16/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+30/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+04/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+08/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+14/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+21/08/2018,Maize,4,Bangalore,FAQ,Bangalore,2500,1900,2200,Karnataka,Hybrid/Local
+25/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+27/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+03/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+15/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+27/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+28/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+05/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+06/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+09/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+10/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+20/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+29/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+03/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+09/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+14/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+19/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+30/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+13/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+19/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+21/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+22/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+24/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+27/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+28/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+14/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+03/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+24/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+30/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+11/02/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+19/02/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+03/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+13/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+21/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+27/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+30/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+06/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+14/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+06/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+08/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+14/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+18/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+18/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+25/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+05/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+15/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+17/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+20/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+30/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+03/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+12/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+13/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+19/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+20/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+23/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+01/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+03/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+17/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+18/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+21/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+24/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+26/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+01/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+03/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+04/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+07/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+29/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+30/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+02/09/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+21/09/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+04/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+07/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+09/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+17/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+27/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+04/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+07/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+05/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+21/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+19/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+17/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1400,1550,Karnataka,Hybrid/Local
+28/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1400,1500,Karnataka,Hybrid/Local
+08/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+15/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+21/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+03/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+04/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+07/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+28/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+02/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+19/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+22/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+09/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+13/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+14/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+28/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+03/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+12/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1850,1750,1800,Karnataka,Hybrid/Local
+21/07/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+22/07/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+08/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+10/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+16/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+29/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+06/09/2017,Maize,4,Bangalore,FAQ,Bangalore,2800,2000,2400,Karnataka,Hybrid/Local
+12/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+26/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+27/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+16/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+23/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+24/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+26/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+28/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+03/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+04/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+08/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+13/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+14/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+20/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+25/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+29/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+30/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+05/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+06/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+07/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+12/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+16/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+22/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+06/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+12/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+23/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+29/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+31/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+05/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+12/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+16/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+24/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+09/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+13/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+15/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+04/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+10/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+13/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+16/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+08/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+17/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+23/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+26/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+31/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+06/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+08/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+18/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+21/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+30/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+06/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+11/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+12/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+27/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+31/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+09/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+10/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+13/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+16/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+04/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+11/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+12/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+14/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+18/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+24/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+29/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+04/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+23/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+27/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+20/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+27/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+03/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+06/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+12/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+31/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+01/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+04/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+05/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+27/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+29/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+05/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+08/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+09/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+17/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+04/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+07/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+10/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+14/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+24/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+19/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+25/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+04/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+12/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+16/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+18/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+24/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+26/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+30/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+31/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+06/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+16/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+24/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+07/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+21/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+03/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+05/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+10/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+12/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+29/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2600,2700,Karnataka,Hybrid/Local
+13/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+14/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+15/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+19/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+03/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+07/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+15/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+18/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+02/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+07/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+10/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+16/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+17/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+19/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+24/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+28/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+19/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+22/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+27/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+04/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2100,2150,Karnataka,Hybrid/Local
+10/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+15/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+07/12/2016,Maize,4,Bangalore,FAQ,Bangalore,1850,1750,1800,Karnataka,Hybrid/Local
+03/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+10/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+15/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+28/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+30/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+31/01/2025,Maize,4,Bangalore,Ref grade-1,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+02/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+04/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+07/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+08/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+04/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+16/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+23/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+05/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+08/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+12/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+21/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+12/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+22/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+30/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+14/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+15/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+23/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+29/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+01/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+13/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+18/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+24/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+25/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+17/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+18/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+24/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+26/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+03/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+07/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+09/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+13/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+16/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+03/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+09/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+11/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+23/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+25/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+14/02/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+15/02/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+02/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+03/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+10/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+18/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+20/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+03/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+11/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+13/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+18/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+19/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+25/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+28/02/2020,Maize,4,Bangalore,FAQ,Bangalore,3000,2500,2750,Karnataka,Hybrid/Local
+09/03/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,1900,2100,Karnataka,Hybrid/Local
+10/03/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,1900,2100,Karnataka,Hybrid/Local
+16/03/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+20/03/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+16/04/2020,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+05/05/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+22/05/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1400,1600,Karnataka,Hybrid/Local
+26/05/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+28/05/2020,Maize,4,Bangalore,FAQ,Bangalore,2500,2000,2250,Karnataka,Hybrid/Local
+18/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+01/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+02/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+10/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+17/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+23/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+03/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+04/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+07/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+12/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+14/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+26/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+27/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+31/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+05/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+24/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+25/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+29/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+12/10/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+16/10/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+29/10/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+03/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+04/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+09/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+17/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+21/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+23/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+24/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+07/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+09/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+14/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+17/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+07/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+08/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+18/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+30/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+10/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+03/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+13/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+06/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+19/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+23/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+31/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+19/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+25/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+30/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+04/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+20/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+30/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+07/02/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+21/02/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+14/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+26/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+05/04/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+19/04/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+23/04/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+08/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+18/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+20/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+29/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+01/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+05/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+09/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+10/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+18/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+19/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+23/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+02/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+04/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+19/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+20/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+23/03/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+31/03/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+03/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+06/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+07/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+17/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+06/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+15/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+26/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+05/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+06/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+09/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+23/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+26/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+30/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+02/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+04/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+11/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+16/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+07/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+18/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+28/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+30/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+04/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+26/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+27/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+02/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+08/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+10/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+15/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+20/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+30/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+02/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+10/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+18/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+21/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+24/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+04/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+06/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+10/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+11/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+12/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+18/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+20/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+23/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+24/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+08/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+15/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+20/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+21/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+27/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+03/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+10/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+17/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+31/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+03/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+05/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+12/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+20/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+06/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+08/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+11/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+06/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+07/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+26/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+27/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+07/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+10/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+17/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+31/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+01/09/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+11/09/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+03/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+20/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+25/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+06/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+08/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+22/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+28/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+06/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+08/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+13/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+29/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+30/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+14/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+16/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+20/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+28/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+31/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+07/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2100,2150,Karnataka,Hybrid/Local
+16/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+21/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+23/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+28/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1700,1850,Karnataka,Hybrid/Local
+29/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1700,1850,Karnataka,Hybrid/Local
+05/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1700,1850,Karnataka,Hybrid/Local
+09/12/2016,Maize,4,Bangalore,FAQ,Bangalore,1850,1750,1800,Karnataka,Hybrid/Local
+16/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+27/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+29/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+31/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+03/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+05/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+22/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+27/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+09/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+15/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+17/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+20/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+21/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+27/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+28/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1700,Karnataka,Hybrid/Local
+06/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+08/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+14/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+17/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+20/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+21/03/2018,Maize,4,Bangalore,FAQ,Bangalore,2500,1900,2200,Karnataka,Hybrid/Local
+22/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+24/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+26/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+12/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+28/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+02/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+18/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+29/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+04/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+05/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+19/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+20/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+28/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+04/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+05/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+13/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+19/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+23/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+24/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+01/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+02/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+23/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+31/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+25/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+01/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+03/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+12/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+15/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+22/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+31/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+07/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+13/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+16/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+22/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1950,1600,1775,Karnataka,Hybrid/Local
+24/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+04/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+10/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+20/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+11/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+13/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+15/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+16/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+19/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+22/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+12/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+15/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+17/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+22/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+03/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+15/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+16/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+17/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+18/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+26/03/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+29/03/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+05/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+08/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+15/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+19/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+21/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+04/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+07/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+20/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+21/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+03/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+05/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+09/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+22/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+03/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1950,1975,Karnataka,Hybrid/Local
+13/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+17/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+31/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+12/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+24/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+31/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+04/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+20/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+22/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+01/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+05/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+12/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+18/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+28/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+06/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+16/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+06/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+08/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+15/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+17/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+20/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+22/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+28/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+29/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+21/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+03/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+09/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+19/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+01/02/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+17/02/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+29/02/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+05/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+15/04/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+17/04/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+18/04/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+22/04/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+03/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+13/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+28/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+02/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+04/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+15/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+19/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+25/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+28/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+05/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+09/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+19/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+25/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+28/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+29/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+31/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+04/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+13/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+16/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+18/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,250,2550,Karnataka,Hybrid/Local
+04/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+17/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+18/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+25/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+30/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+01/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+12/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+20/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+08/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+09/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+21/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+22/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+06/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+12/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+28/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+25/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+31/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+04/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+09/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+22/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+02/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+16/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+24/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+27/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+21/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+28/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+04/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+19/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+22/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+01/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+02/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+08/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+16/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+22/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+06/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+13/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+14/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+19/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+05/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+16/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+09/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+27/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+29/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+02/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+04/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+15/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+21/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+04/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+15/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+24/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+26/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+02/01/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+03/01/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+04/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+05/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+12/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+16/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+17/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+30/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+01/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+02/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+09/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+21/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1400,1550,Karnataka,Hybrid/Local
+23/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1400,1550,Karnataka,Hybrid/Local
+27/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1400,1500,Karnataka,Hybrid/Local
+01/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1400,1500,Karnataka,Hybrid/Local
+02/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1400,1500,Karnataka,Hybrid/Local
+18/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+06/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+13/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1600,1625,Karnataka,Hybrid/Local
+25/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+27/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+09/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+10/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+16/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+17/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+18/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+01/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+02/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+05/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+12/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+06/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+07/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1850,1750,1800,Karnataka,Hybrid/Local
+15/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+18/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+24/07/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+25/07/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+26/07/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+28/07/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+02/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+04/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+07/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+18/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+01/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1500,1550,Karnataka,Hybrid/Local
+05/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+14/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+15/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+18/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+20/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+03/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+06/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+19/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+21/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+02/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+15/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+17/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+21/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+27/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+28/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+08/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+11/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+13/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+20/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+29/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+29/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+01/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+12/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+13/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+21/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+25/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+27/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+11/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+26/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+29/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+06/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+09/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2800,2300,2550,Karnataka,Hybrid/Local
+16/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+20/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+27/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+30/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+31/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+03/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+07/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+10/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+20/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+31/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+05/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+09/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+30/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+18/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+19/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+20/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+23/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+27/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+15/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+18/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+19/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+21/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+04/11/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+07/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+21/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+01/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+06/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+24/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+04/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+08/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+14/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+17/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+21/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+24/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+29/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+02/03/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+03/03/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+04/03/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,1900,2100,Karnataka,Hybrid/Local
+13/03/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+03/04/2020,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+13/04/2020,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+18/04/2020,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+21/05/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+03/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+08/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+22/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+23/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+24/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+13/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+22/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1400,1600,Karnataka,Hybrid/Local
+30/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+05/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+28/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+07/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+23/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+15/10/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+02/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+06/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+07/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+11/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+13/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+19/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+25/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+27/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+02/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+23/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+29/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+31/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+06/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+08/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+12/08/2024,Maize,4,Bangalore,FAQ,Bangalore,27400,2400,2550,Karnataka,Hybrid/Local
+17/02/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+04/02/2025,Maize,4,Bangalore,Ref grade-1,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+09/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+11/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+20/04/2017,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+24/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1600,1625,Karnataka,Hybrid/Local
+12/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+15/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+23/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+31/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+03/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+15/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+21/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+23/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+29/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+05/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+10/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1850,1750,1800,Karnataka,Hybrid/Local
+19/07/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+29/07/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+31/07/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+05/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+11/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+11/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+16/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+25/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+28/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+07/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+10/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+13/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+17/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+30/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+16/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+23/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+24/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+04/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+14/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+15/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+21/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+23/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+27/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+30/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+25/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+27/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+03/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+04/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+14/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+22/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1400,1550,Karnataka,Hybrid/Local
+03/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1400,1500,Karnataka,Hybrid/Local
+06/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1400,1500,Karnataka,Hybrid/Local
+22/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+03/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+17/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+20/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+26/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+28/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+12/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+15/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+26/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+03/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+10/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+21/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+25/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+03/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+18/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+24/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+29/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+06/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+10/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+17/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+26/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+02/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+05/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+17/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+29/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+01/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+07/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+17/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+26/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+01/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+02/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+20/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+30/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+01/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+02/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+14/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+22/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1500,1750,Karnataka,Hybrid/Local
+23/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+01/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+12/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+16/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+23/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+31/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+06/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+19/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+26/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+30/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+10/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+11/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+21/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+22/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+24/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+05/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+12/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+18/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+20/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+19/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+21/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+30/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+06/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+07/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+22/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,2000,2150,Karnataka,Hybrid/Local
+23/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,2000,2150,Karnataka,Hybrid/Local
+24/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,2000,2150,Karnataka,Hybrid/Local
+28/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,2000,2150,Karnataka,Hybrid/Local
+29/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+30/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+01/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+04/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+05/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+06/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+10/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+12/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+07/03/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,1900,2100,Karnataka,Hybrid/Local
+21/04/2020,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+23/04/2020,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+30/04/2020,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+02/05/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+12/05/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+30/05/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+05/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+12/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+17/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+19/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+09/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+16/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+21/07/2020,Maize,4,Bangalore,FAQ,Bangalore,3000,2500,2750,Karnataka,Hybrid/Local
+27/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+28/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+06/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+17/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+20/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+09/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+16/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+19/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+09/10/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+13/10/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+14/10/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+17/10/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+28/10/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+03/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2100,2150,Karnataka,Hybrid/Local
+18/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+25/11/2016,Maize,4,Bangalore,FAQ,Bangalore,3000,2400,2650,Karnataka,Hybrid/Local
+06/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1700,1850,Karnataka,Hybrid/Local
+14/12/2016,Maize,4,Bangalore,FAQ,Bangalore,1850,1750,1800,Karnataka,Hybrid/Local
+19/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+21/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+23/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+24/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+10/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+03/02/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+14/02/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+19/02/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+04/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+12/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+15/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+21/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+25/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+27/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+28/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+30/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+25/04/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+30/04/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+05/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+06/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+20/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+23/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+29/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+29/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+01/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+25/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+12/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+19/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+04/11/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+10/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+12/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+18/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+20/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+21/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+21/02/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+14/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+20/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+31/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+01/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+10/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+11/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+18/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+23/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+03/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+11/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+16/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+18/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+21/03/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+21/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+07/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+11/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+13/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+19/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+20/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+25/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+02/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+07/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+10/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+22/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+23/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+28/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+08/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+12/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+18/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+20/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+28/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+29/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+02/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+08/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+16/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+03/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+27/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+28/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+29/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+30/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+01/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+10/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+03/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+15/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+23/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+29/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+03/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+15/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+17/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+23/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+31/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+10/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+16/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+19/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+01/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+07/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+13/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+07/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+13/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+15/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+23/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+10/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+11/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+17/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+24/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+03/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+18/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+23/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+14/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+15/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+28/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+05/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+12/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+20/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+28/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+02/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+05/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+08/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+09/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+11/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+23/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+04/09/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+06/09/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+15/09/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+16/09/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+19/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+21/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+30/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+03/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+15/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+18/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+20/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+23/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+20/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+22/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+26/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+27/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+28/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+16/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+18/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+20/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+21/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+25/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+09/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+11/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+18/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+23/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+24/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+26/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+29/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+03/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+14/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+16/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+30/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+31/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+01/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+04/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+05/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+12/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+27/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+28/01/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+06/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+24/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+25/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+09/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+24/03/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+30/03/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+01/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+22/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+23/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+30/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+10/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+12/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+18/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+24/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+01/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+08/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+14/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+16/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+21/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+23/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+24/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+25/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+02/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,195,1975,Karnataka,Hybrid/Local
+15/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+22/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+28/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+18/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+19/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+25/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+26/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+09/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+15/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+23/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+13/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+22/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+05/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+17/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+19/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+21/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+24/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+28/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+31/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+05/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+08/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+11/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+14/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+19/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+20/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+26/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+28/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+01/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+07/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+14/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+15/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+20/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+05/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+24/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+26/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+27/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+08/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+10/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+18/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+22/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+14/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+17/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+19/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+20/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+06/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+07/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+13/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+14/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+16/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+19/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+21/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+22/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+23/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+29/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+03/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+05/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+06/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+17/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+01/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+10/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+14/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+17/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+05/11/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+13/12/2019,Maize,4,Bangalore,FAQ,Bangalore,4000,3600,3800,Karnataka,Hybrid/Local
+07/11/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+08/11/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+02/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+04/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+09/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+27/01/2025,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+09/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+24/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+01/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+14/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+16/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+30/01/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+02/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+07/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+18/02/2019,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+02/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+06/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+22/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+23/03/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+03/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+09/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+16/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+23/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+29/04/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+03/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+04/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+17/05/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+04/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+12/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+15/06/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+16/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+23/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+25/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+29/07/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+02/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+08/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+28/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+31/08/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+24/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+25/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+26/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+30/09/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+04/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+05/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2700,2600,2650,Karnataka,Hybrid/Local
+16/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+22/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+24/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+30/10/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+02/11/2019,Maize,4,Bangalore,FAQ,Bangalore,2900,2700,2800,Karnataka,Hybrid/Local
+04/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+08/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+11/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+20/02/2021,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+05/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+08/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+10/03/2021,Maize,4,Bangalore,FAQ,Bangalore,1900,1700,1800,Karnataka,Hybrid/Local
+12/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+20/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+29/04/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+03/05/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+02/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+10/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+17/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+19/06/2021,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+07/07/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+03/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+06/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+10/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+17/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+30/08/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+08/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+13/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+14/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+16/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+27/09/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+07/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+11/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+16/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+21/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+29/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+30/10/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+04/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+12/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2400,2000,2200,Karnataka,Hybrid/Local
+19/11/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+01/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+04/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+09/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+13/12/2021,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+10/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+26/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+30/11/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+01/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+05/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+08/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+16/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+18/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+22/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+24/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+28/12/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+13/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+16/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+27/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,2000,2150,Karnataka,Hybrid/Local
+31/01/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+14/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+17/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+26/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+27/02/2020,Maize,4,Bangalore,FAQ,Bangalore,2200,1800,2000,Karnataka,Hybrid/Local
+05/03/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,1900,2100,Karnataka,Hybrid/Local
+06/03/2020,Maize,4,Bangalore,FAQ,Bangalore,2300,1900,2100,Karnataka,Hybrid/Local
+19/03/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+21/03/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+23/03/2020,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+28/04/2020,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+07/05/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+14/05/2020,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+02/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+29/06/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+04/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+15/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+24/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+29/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+31/07/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+10/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+11/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+13/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+19/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+29/08/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+04/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+18/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+22/09/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+08/10/2020,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+03/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+11/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+06/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+07/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+23/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+24/05/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+18/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+24/06/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+02/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+05/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+25/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+18/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+16/04/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+01/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+23/01/2024,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+01/03/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+29/04/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+05/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2100,2150,Karnataka,Hybrid/Local
+08/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+11/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+14/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2200,2000,2100,Karnataka,Hybrid/Local
+26/11/2016,Maize,4,Bangalore,FAQ,Bangalore,3000,2400,2650,Karnataka,Hybrid/Local
+30/11/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1700,1850,Karnataka,Hybrid/Local
+01/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1700,1850,Karnataka,Hybrid/Local
+03/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1700,1850,Karnataka,Hybrid/Local
+08/12/2016,Maize,4,Bangalore,FAQ,Bangalore,1850,1750,1800,Karnataka,Hybrid/Local
+15/12/2016,Maize,4,Bangalore,FAQ,Bangalore,1850,1750,1800,Karnataka,Hybrid/Local
+17/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+26/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+30/12/2016,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+16/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+18/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+19/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+24/01/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+08/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+19/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+26/02/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+02/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+03/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+27/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+28/03/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+02/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+09/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+11/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+17/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+27/04/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+03/05/2018,Maize,4,Bangalore,FAQ,Bangalore,2500,1900,2200,Karnataka,Hybrid/Local
+04/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+05/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+07/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+16/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+19/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+25/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+30/05/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+01/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+07/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+29/06/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+07/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+17/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+18/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+20/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+28/07/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+06/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+07/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+20/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+28/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+30/08/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+01/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+05/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+07/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+17/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+19/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+20/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+22/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+26/09/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+11/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+16/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+25/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+30/10/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+15/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+23/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1950,1600,1775,Karnataka,Hybrid/Local
+28/11/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+05/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+11/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+14/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+15/12/2018,Maize,4,Bangalore,FAQ,Bangalore,1900,1600,1750,Karnataka,Hybrid/Local
+18/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+29/12/2018,Maize,4,Bangalore,FAQ,Bangalore,2000,1600,1800,Karnataka,Hybrid/Local
+07/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+10/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1500,1650,Karnataka,Hybrid/Local
+13/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+28/01/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+06/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+07/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+08/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+13/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+15/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+18/02/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1400,1550,Karnataka,Hybrid/Local
+04/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1400,1500,Karnataka,Hybrid/Local
+07/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+10/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+16/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+23/03/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1500,1600,Karnataka,Hybrid/Local
+05/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+10/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+11/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+18/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1600,1625,Karnataka,Hybrid/Local
+22/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1650,1600,1625,Karnataka,Hybrid/Local
+26/04/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+04/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+06/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+20/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+29/05/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+07/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+16/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+24/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+30/06/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+01/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+04/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1800,1600,1700,Karnataka,Hybrid/Local
+14/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+17/07/2017,Maize,4,Bangalore,FAQ,Bangalore,1900,1800,1850,Karnataka,Hybrid/Local
+01/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+17/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+19/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+22/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+24/08/2017,Maize,4,Bangalore,FAQ,Bangalore,2000,1800,1900,Karnataka,Hybrid/Local
+04/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1500,1550,Karnataka,Hybrid/Local
+21/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+22/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+23/09/2017,Maize,4,Bangalore,FAQ,Bangalore,1700,1600,1650,Karnataka,Hybrid/Local
+04/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+09/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+11/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+12/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+25/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+27/10/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+18/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+22/11/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1400,1500,Karnataka,Hybrid/Local
+19/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1400,1300,1350,Karnataka,Hybrid/Local
+26/12/2017,Maize,4,Bangalore,FAQ,Bangalore,1600,1300,1450,Karnataka,Hybrid/Local
+16/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+15/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+28/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+19/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+22/10/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+04/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+16/12/2024,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+09/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+10/07/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+02/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+09/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+16/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+27/08/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+11/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+12/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+17/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+24/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+25/01/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+07/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2300,2100,2200,Karnataka,Hybrid/Local
+14/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+24/02/2022,Maize,4,Bangalore,FAQ,Bangalore,2400,2100,2250,Karnataka,Hybrid/Local
+08/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+12/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+28/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+29/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+30/04/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+09/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+21/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+23/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+27/05/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+09/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+13/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+14/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+15/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+20/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+21/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+27/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+29/06/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+05/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+13/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+14/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+15/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+16/07/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+01/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+30/08/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2600,2700,Karnataka,Hybrid/Local
+06/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+07/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+08/09/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2500,2550,Karnataka,Hybrid/Local
+06/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+12/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+14/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2800,2500,2650,Karnataka,Hybrid/Local
+27/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+28/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+29/10/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+05/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+18/11/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+02/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+07/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+14/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+16/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+20/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2500,2200,2350,Karnataka,Hybrid/Local
+26/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+30/12/2022,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+17/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+23/09/2024,Maize,4,Bangalore,FAQ,Bangalore,2700,2400,2550,Karnataka,Hybrid/Local
+02/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+04/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+05/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2300,2450,Karnataka,Hybrid/Local
+06/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+07/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+09/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+17/01/2023,Maize,4,Bangalore,FAQ,Bangalore,2500,2300,2400,Karnataka,Hybrid/Local
+02/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+03/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+10/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+17/02/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+04/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+09/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+28/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+29/03/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+15/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+26/04/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+02/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+09/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+16/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+29/05/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+09/06/2023,Maize,4,Bangalore,FAQ,Bangalore,2800,2400,2600,Karnataka,Hybrid/Local
+04/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+25/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+31/07/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2200,2400,Karnataka,Hybrid/Local
+25/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+28/08/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+19/09/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+06/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2600,2400,2500,Karnataka,Hybrid/Local
+26/10/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+02/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+17/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+21/11/2023,Maize,4,Bangalore,FAQ,Bangalore,2700,2500,2600,Karnataka,Hybrid/Local
+01/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+11/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+12/12/2023,Maize,4,Bangalore,FAQ,Bangalore,2400,2200,2300,Karnataka,Hybrid/Local
+14/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,3800,3500,3650,Karnataka,Pro Agro 4212
+24/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,3800,3500,3650,Karnataka,Pro Agro 4212
+27/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,3800,3500,3650,Karnataka,Pro Agro 4212
+16/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+26/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+27/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+30/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+11/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+16/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+15/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+24/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+15/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2500,2300,2400,Karnataka,Hybrid/Local
+23/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2500,2300,2400,Karnataka,Hybrid/Local
+22/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2500,2300,2400,Karnataka,Hybrid/Local
+04/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,4000,3800,3900,Karnataka,Pro Agro 4212
+30/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,6000,4000,5000,Karnataka,Pro Agro 4212
+09/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,6000,4000,5000,Karnataka,Pro Agro 4212
+23/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,6000,4000,5000,Karnataka,Pro Agro 4212
+27/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,6000,4000,5000,Karnataka,Pro Agro 4212
+14/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+01/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+09/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+23/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+21/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+02/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+20/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2500,2300,2400,Karnataka,Hybrid/Local
+15/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,4000,3800,3900,Karnataka,Pro Agro 4212
+14/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,6000,4000,5000,Karnataka,Pro Agro 4212
+25/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,6000,4000,5000,Karnataka,Pro Agro 4212
+13/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+24/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,4000,3800,3900,Karnataka,Pro Agro 4212
+04/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,6000,4000,5000,Karnataka,Pro Agro 4212
+02/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+06/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+07/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+18/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+22/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+21/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2500,2300,2400,Karnataka,Hybrid/Local
+25/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,3800,3500,3650,Karnataka,Pro Agro 4212
+25/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+04/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+10/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+08/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+07/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+06/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2500,2300,2400,Karnataka,Hybrid/Local
+14/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2500,2300,2400,Karnataka,Hybrid/Local
+25/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2500,2300,2400,Karnataka,Hybrid/Local
+27/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2500,2300,2400,Karnataka,Hybrid/Local
+27/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,6000,4000,5000,Karnataka,Popcorn
+20/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+17/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+28/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+16/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,3800,3500,3650,Karnataka,Pro Agro 4212
+20/03/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,3800,3500,3650,Karnataka,Pro Agro 4212
+03/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+08/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+30/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+25/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2400,2200,2300,Karnataka,Hybrid/Local
+29/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+04/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2300,2100,2200,Karnataka,Hybrid/Local
+16/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2500,2300,2400,Karnataka,Hybrid/Local
+18/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,2500,2300,2400,Karnataka,Hybrid/Local
+13/04/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,4000,3800,3900,Karnataka,Pro Agro 4212
+21/05/2026,Maize,4,Bangalore,FAQ,Bangalore APMC,6000,4000,5000,Karnataka,Pro Agro 4212
+23/02/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1650,1550,1600,Karnataka,Local
+18/05/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1650,1550,1600,Karnataka,Local
+19/05/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1725,1675,1700,Karnataka,Local
+28/06/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+14/07/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1500,1550,Karnataka,Local
+02/08/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1800,1700,1780,Karnataka,Local
+10/08/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1825,1750,1800,Karnataka,Local
+07/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+12/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1600,1600,Karnataka,Local
+24/10/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1420,1420,1420,Karnataka,Local
+09/11/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1450,1350,1400,Karnataka,Local
+10/11/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1450,1350,1400,Karnataka,Local
+14/11/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1400,1300,1350,Karnataka,Local
+08/12/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1320,Karnataka,Local
+14/12/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1330,Karnataka,Local
+19/04/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,5000,5000,5000,Karnataka,Sweet Corn (For Biscuits)
+27/04/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,5000,5000,5000,Karnataka,Sweet Corn (For Biscuits)
+22/08/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,4950,4950,4950,Karnataka,Sweet Corn (For Biscuits)
+06/12/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,3300,3300,3300,Karnataka,Sweet Corn (For Biscuits)
+03/12/2016,Maize,4,Bangalore,FAQ,Doddaballa Pur,1500,1400,1450,Karnataka,Local
+03/01/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,1758,1758,1758,Karnataka,Local
+14/01/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,1880,1800,1840,Karnataka,Local
+06/02/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2090,2090,2090,Karnataka,Local
+13/02/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2000,2000,2000,Karnataka,Local
+04/04/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2180,2180,2180,Karnataka,Local
+09/08/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2400,2400,2400,Karnataka,Local
+05/09/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2300,2300,2300,Karnataka,Local
+19/09/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2550,2550,2550,Karnataka,Local
+05/10/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2300,2200,2280,Karnataka,Local
+04/04/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,3600,3600,3600,Karnataka,Sweet Corn (For Biscuits)
+14/08/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,4550,4550,4550,Karnataka,Sweet Corn (For Biscuits)
+05/12/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,4450,4450,4450,Karnataka,Sweet Corn (For Biscuits)
+14/01/2020,Maize,4,Bangalore,FAQ,Doddaballa Pur,2060,2000,2040,Karnataka,Local
+17/01/2020,Maize,4,Bangalore,FAQ,Doddaballa Pur,2080,2000,2040,Karnataka,Local
+31/01/2020,Maize,4,Bangalore,FAQ,Doddaballa Pur,5500,5500,5500,Karnataka,Sweet Corn (For Biscuits)
+10/01/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1200,1250,Karnataka,Local
+18/01/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1250,1270,Karnataka,Local
+31/01/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1250,1270,Karnataka,Local
+07/02/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1250,1250,Karnataka,Local
+21/02/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1250,1270,Karnataka,Local
+02/03/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1250,1300,Karnataka,Local
+06/03/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1250,1200,1225,Karnataka,Local
+26/04/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1290,1290,1290,Karnataka,Local
+18/07/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1500,1550,Karnataka,Local
+17/08/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1450,1400,1425,Karnataka,Local
+28/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1850,1800,1825,Karnataka,Local
+31/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1850,1700,1800,Karnataka,Local
+30/01/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,3660,3660,3660,Karnataka,Sweet Corn (For Biscuits)
+09/05/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,3840,3840,3840,Karnataka,Sweet Corn (For Biscuits)
+02/02/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1500,1550,Karnataka,Local
+10/02/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1650,1550,1600,Karnataka,Local
+10/03/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1650,1600,1625,Karnataka,Local
+02/05/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+21/06/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1650,1680,Karnataka,Local
+06/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+15/12/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1340,1300,1320,Karnataka,Local
+11/07/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,5000,5000,5000,Karnataka,Sweet Corn (For Biscuits)
+19/07/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,5000,5000,5000,Karnataka,Sweet Corn (For Biscuits)
+25/10/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,3660,3660,3660,Karnataka,Sweet Corn (For Biscuits)
+03/03/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1200,1250,Karnataka,Local
+07/03/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1250,1270,Karnataka,Local
+06/04/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1225,1260,Karnataka,Local
+04/05/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1290,1200,1260,Karnataka,Local
+10/05/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1330,Karnataka,Local
+16/05/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1325,Karnataka,Local
+19/09/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1600,1600,Karnataka,Local
+15/11/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1540,1480,1510,Karnataka,Local
+30/11/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1650,1550,1600,Karnataka,Local
+06/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1750,1650,1700,Karnataka,Local
+14/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1800,1700,1750,Karnataka,Local
+22/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1820,1665,1780,Karnataka,Local
+03/01/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,3700,3700,3700,Karnataka,Sweet Corn (For Biscuits)
+09/01/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,3801,3801,3801,Karnataka,Sweet Corn (For Biscuits)
+13/06/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,3760,3760,3760,Karnataka,Sweet Corn (For Biscuits)
+02/01/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,1820,1790,1800,Karnataka,Local
+28/02/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2180,2100,2140,Karnataka,Local
+18/03/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2200,2100,2150,Karnataka,Local
+16/05/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2100,2100,2100,Karnataka,Local
+03/01/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,3560,3560,3560,Karnataka,Sweet Corn (For Biscuits)
+03/01/2020,Maize,4,Bangalore,FAQ,Doddaballa Pur,2050,1860,2000,Karnataka,Local
+13/01/2020,Maize,4,Bangalore,FAQ,Doddaballa Pur,2080,1980,2030,Karnataka,Local
+16/01/2020,Maize,4,Bangalore,FAQ,Doddaballa Pur,2080,2000,2040,Karnataka,Local
+08/11/2024,Maize,4,Bangalore,FAQ,Doddaballa Pur,2700,2180,2650,Karnataka,Local
+02/11/2016,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1500,1550,Karnataka,Local
+04/01/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1330,Karnataka,Local
+16/02/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1325,Karnataka,Local
+15/03/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1280,1280,1280,Karnataka,Local
+06/07/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1450,1400,1425,Karnataka,Local
+14/09/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1500,1580,Karnataka,Local
+07/11/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1440,1440,1440,Karnataka,Local
+19/11/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1500,1500,1500,Karnataka,Local
+07/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1750,1700,1725,Karnataka,Local
+13/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1750,1700,1730,Karnataka,Local
+19/07/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,3840,3840,3840,Karnataka,Sweet Corn (For Biscuits)
+31/08/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,4500,4500,4500,Karnataka,Sweet Corn (For Biscuits)
+05/09/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,4400,4400,4400,Karnataka,Sweet Corn (For Biscuits)
+22/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,4001,4001,4001,Karnataka,Sweet Corn (For Biscuits)
+10/07/2024,Maize,4,Bangalore,FAQ,Doddaballa Pur,2525,2525,2525,Karnataka,Local
+07/01/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1550,1450,1500,Karnataka,Local
+04/02/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1650,1550,1600,Karnataka,Local
+01/03/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1500,1550,Karnataka,Local
+01/04/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1675,1600,1635,Karnataka,Local
+21/04/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+26/04/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1700,1700,Karnataka,Local
+12/05/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+20/05/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+08/06/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1750,1650,1700,Karnataka,Local
+04/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+22/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1650,1680,Karnataka,Local
+07/10/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1500,1400,1450,Karnataka,Local
+11/12/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1320,Karnataka,Local
+22/12/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1320,Karnataka,Local
+11/05/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,5200,5200,5200,Karnataka,Sweet Corn (For Biscuits)
+09/08/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,5600,5600,5600,Karnataka,Sweet Corn (For Biscuits)
+26/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,4100,4100,4100,Karnataka,Sweet Corn (For Biscuits)
+10/10/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,4601,4601,4601,Karnataka,Sweet Corn (For Biscuits)
+08/11/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,3001,3001,3001,Karnataka,Sweet Corn (For Biscuits)
+19/01/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,1900,1850,1870,Karnataka,Local
+06/11/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2300,2200,2250,Karnataka,Local
+11/11/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,1890,1890,1890,Karnataka,Local
+14/02/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,3840,3840,3840,Karnataka,Sweet Corn (For Biscuits)
+17/05/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,3850,3850,3850,Karnataka,Sweet Corn (For Biscuits)
+10/10/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,4250,4250,4250,Karnataka,Sweet Corn (For Biscuits)
+02/01/2020,Maize,4,Bangalore,FAQ,Doddaballa Pur,1800,1800,1800,Karnataka,Local
+26/09/2024,Maize,4,Bangalore,FAQ,Doddaballa Pur,3015,2400,2950,Karnataka,Local
+18/01/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1500,1550,Karnataka,Local
+28/01/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1500,1550,Karnataka,Local
+03/02/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1500,1550,Karnataka,Local
+18/02/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1650,1550,1600,Karnataka,Local
+06/03/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+16/03/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+31/03/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1675,1600,1635,Karnataka,Local
+06/04/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1650,1500,1600,Karnataka,Local
+20/04/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+25/05/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1750,1675,1700,Karnataka,Local
+20/07/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+27/07/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1800,1700,1750,Karnataka,Local
+29/08/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1670,1600,1610,Karnataka,Local
+05/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+18/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1680,Karnataka,Local
+28/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1480,1480,1480,Karnataka,Local
+11/10/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1500,1500,1500,Karnataka,Local
+23/10/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1420,1420,1420,Karnataka,Local
+26/10/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1420,1420,1420,Karnataka,Local
+08/11/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1500,1440,1470,Karnataka,Local
+15/11/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1400,1300,1350,Karnataka,Local
+20/11/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1260,1300,Karnataka,Local
+28/12/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1325,Karnataka,Local
+11/01/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,4000,4000,4000,Karnataka,Sweet Corn (For Biscuits)
+14/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,5601,5601,5601,Karnataka,Sweet Corn (For Biscuits)
+22/01/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1250,1270,Karnataka,Local
+16/03/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1180,1180,1180,Karnataka,Local
+22/03/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1250,1300,Karnataka,Local
+13/04/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1330,1300,1310,Karnataka,Local
+16/04/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1330,1300,1310,Karnataka,Local
+27/08/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1500,1450,1475,Karnataka,Local
+31/08/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1500,1500,1500,Karnataka,Local
+10/10/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1530,1575,Karnataka,Local
+23/11/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1520,1400,1500,Karnataka,Local
+15/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1750,1700,1720,Karnataka,Local
+19/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1800,1650,1750,Karnataka,Local
+15/02/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,3800,3800,3800,Karnataka,Sweet Corn (For Biscuits)
+08/01/2020,Maize,4,Bangalore,FAQ,Doddaballa Pur,2040,1950,1990,Karnataka,Local
+29/12/2016,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1500,1575,Karnataka,Local
+19/11/2024,Maize,4,Bangalore,FAQ,Doddaballa Pur,2510,2000,2400,Karnataka,Local
+21/02/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2200,2100,2150,Karnataka,Local
+06/02/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,3600,3600,3600,Karnataka,Sweet Corn (For Biscuits)
+06/03/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,3701,3701,3701,Karnataka,Sweet Corn (For Biscuits)
+26/04/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,3500,3500,3500,Karnataka,Sweet Corn (For Biscuits)
+20/11/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,4600,4600,4600,Karnataka,Sweet Corn (For Biscuits)
+04/01/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,1840,1760,1800,Karnataka,Local
+17/01/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,1940,1840,1900,Karnataka,Local
+07/03/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2150,2150,2150,Karnataka,Local
+14/03/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2180,2100,2140,Karnataka,Local
+03/05/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2930,2930,2930,Karnataka,Local
+31/07/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2460,2400,2430,Karnataka,Local
+30/09/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2530,2450,2500,Karnataka,Local
+08/11/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,2250,2100,2200,Karnataka,Local
+20/04/2019,Maize,4,Bangalore,FAQ,Doddaballa Pur,3880,3880,3880,Karnataka,Sweet Corn (For Biscuits)
+07/01/2020,Maize,4,Bangalore,FAQ,Doddaballa Pur,2050,1940,2000,Karnataka,Local
+20/01/2020,Maize,4,Bangalore,FAQ,Doddaballa Pur,2035,1980,2000,Karnataka,Local
+08/01/2020,Maize,4,Bangalore,FAQ,Doddaballa Pur,5140,5140,5140,Karnataka,Sweet Corn (For Biscuits)
+22/05/2024,Maize,4,Bangalore,FAQ,Doddaballa Pur,2450,2440,2445,Karnataka,Local
+02/12/2016,Maize,4,Bangalore,FAQ,Doddaballa Pur,1500,1400,1450,Karnataka,Local
+17/01/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1250,1270,Karnataka,Local
+27/01/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1250,1270,Karnataka,Local
+08/03/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1300,1250,1270,Karnataka,Local
+23/03/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1200,1200,1200,Karnataka,Local
+11/06/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1450,1400,1420,Karnataka,Local
+21/06/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1450,1410,1430,Karnataka,Local
+06/09/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1500,1500,1500,Karnataka,Local
+12/09/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1600,1600,1600,Karnataka,Local
+05/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+11/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1700,1700,Karnataka,Local
+27/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,1860,1800,1830,Karnataka,Local
+14/03/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,3700,3700,3700,Karnataka,Sweet Corn (For Biscuits)
+02/08/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,3800,3800,3800,Karnataka,Sweet Corn (For Biscuits)
+26/10/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,4100,4100,4100,Karnataka,Sweet Corn (For Biscuits)
+05/12/2018,Maize,4,Bangalore,FAQ,Doddaballa Pur,3920,3920,3920,Karnataka,Sweet Corn (For Biscuits)
+11/01/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1550,1450,1500,Karnataka,Local
+16/02/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+24/03/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1650,Karnataka,Local
+09/08/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1800,1700,1750,Karnataka,Local
+18/08/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1750,1700,1725,Karnataka,Local
+15/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1600,1680,Karnataka,Local
+21/09/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1700,1650,1680,Karnataka,Local
+27/10/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1500,1420,1460,Karnataka,Local
+21/11/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1260,1300,Karnataka,Local
+23/11/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1320,Karnataka,Local
+24/11/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1320,Karnataka,Local
+30/11/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1300,1320,Karnataka,Local
+07/12/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1320,1300,1310,Karnataka,Local
+20/12/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1400,1300,1350,Karnataka,Local
+26/12/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,1350,1275,1320,Karnataka,Local
+18/05/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,5200,5200,5200,Karnataka,Sweet Corn (For Biscuits)
+26/07/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,5201,5201,5201,Karnataka,Sweet Corn (For Biscuits)
+17/10/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,3738,3738,3738,Karnataka,Sweet Corn (For Biscuits)
+27/12/2017,Maize,4,Bangalore,FAQ,Doddaballa Pur,3600,3600,3600,Karnataka,Sweet Corn (For Biscuits)
+05/10/2024,Maize,4,Bangalore,FAQ,Doddaballa Pur,2650,2580,2650,Karnataka,Local
+23/03/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1850,1850,1850,Karnataka,Local
+15/05/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1800,1800,1800,Karnataka,Local
+20/05/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2270,2270,2270,Karnataka,Local
+09/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1910,1810,1910,Karnataka,Local
+20/03/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1860,1860,1860,Karnataka,Local
+25/05/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2270,2270,2270,Karnataka,Local
+15/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2000,1850,1860,Karnataka,Local
+04/05/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1785,1785,1785,Karnataka,Local
+30/03/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1850,1700,1750,Karnataka,Local
+03/01/2026,Maize,4,Bangalore,Local,Doddaballa Pur APMC,1920,1920,1920,Karnataka,Local
+21/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1850,1750,1780,Karnataka,Local
+27/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1850,1850,1850,Karnataka,Local
+26/05/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2230,2230,2230,Karnataka,Local
+24/03/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1850,1850,1850,Karnataka,Local
+11/05/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1850,1650,1850,Karnataka,Local
+21/05/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2250,1800,1800,Karnataka,Local
+18/05/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2150,2150,2150,Karnataka,Local
+28/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2375,2375,2375,Karnataka,Local
+23/01/2026,Maize,4,Bangalore,Local,Doddaballa Pur APMC,1935,1910,1910,Karnataka,Local
+27/03/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1860,1730,1850,Karnataka,Local
+16/03/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2300,1700,1850,Karnataka,Local
+08/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1700,1700,1700,Karnataka,Local
+10/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2020,2010,2010,Karnataka,Local
+13/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2000,1850,1850,Karnataka,Local
+18/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1990,1850,1960,Karnataka,Local
+24/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2470,1650,2000,Karnataka,Local
+30/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,1850,1850,1850,Karnataka,Local
+07/05/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2000,1850,1850,Karnataka,Local
+12/05/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,2050,2050,2050,Karnataka,Local
+06/04/2026,Maize,4,Bangalore,FAQ,Doddaballa Pur APMC,4300,4300,4300,Karnataka,Sweet Corn (For Biscuits)
+20/07/2017,Maize,4,Bangalore,FAQ,Hoskote,1575,1575,1575,Karnataka,Local
+05/08/2017,Maize,4,Bangalore,FAQ,Hoskote,1532,1532,1532,Karnataka,Local
+05/12/2017,Maize,4,Bangalore,FAQ,Hoskote,1400,1400,1400,Karnataka,Local
+13/12/2017,Maize,4,Bangalore,FAQ,Hoskote,1290,1290,1290,Karnataka,Local
+19/11/2016,Maize,4,Bangalore,FAQ,Hoskote,1450,1450,1450,Karnataka,Local
+28/11/2016,Maize,4,Bangalore,FAQ,Hoskote,1761,1761,1761,Karnataka,Local
+09/07/2024,Maize,4,Bangalore,FAQ,Hoskote,2400,2400,2400,Karnataka,Local
+29/01/2019,Maize,4,Bangalore,FAQ,Hoskote,2090,2090,2090,Karnataka,Local
+22/07/2019,Maize,4,Bangalore,FAQ,Hoskote,2080,2080,2080,Karnataka,Local
+25/09/2019,Maize,4,Bangalore,FAQ,Hoskote,2025,2025,2025,Karnataka,Local
+31/10/2019,Maize,4,Bangalore,FAQ,Hoskote,2400,2250,2325,Karnataka,Local
+29/02/2020,Maize,4,Bangalore,FAQ,Hoskote,2198,2090,2100,Karnataka,Local
+05/06/2020,Maize,4,Bangalore,FAQ,Hoskote,1470,1470,1470,Karnataka,Local
+30/09/2020,Maize,4,Bangalore,FAQ,Hoskote,1540,1530,1535,Karnataka,Local
+14/10/2020,Maize,4,Bangalore,FAQ,Hoskote,1540,1380,1460,Karnataka,Local
+06/01/2018,Maize,4,Bangalore,FAQ,Hoskote,1260,1260,1260,Karnataka,Local
+27/02/2018,Maize,4,Bangalore,FAQ,Hoskote,1300,1200,1260,Karnataka,Local
+03/03/2018,Maize,4,Bangalore,FAQ,Hoskote,1260,1215,1225,Karnataka,Local
+13/04/2018,Maize,4,Bangalore,FAQ,Hoskote,1287,1270,1285,Karnataka,Local
+27/04/2018,Maize,4,Bangalore,FAQ,Hoskote,1300,1190,1200,Karnataka,Local
+23/05/2018,Maize,4,Bangalore,FAQ,Hoskote,1400,1400,1400,Karnataka,Local
+17/12/2018,Maize,4,Bangalore,FAQ,Hoskote,1300,1300,1300,Karnataka,Local
+20/12/2018,Maize,4,Bangalore,FAQ,Hoskote,1500,1300,1500,Karnataka,Local
+18/07/2017,Maize,4,Bangalore,FAQ,Hoskote,1575,1575,1575,Karnataka,Local
+01/01/2018,Maize,4,Bangalore,FAQ,Hoskote,1220,1220,1220,Karnataka,Local
+04/01/2018,Maize,4,Bangalore,FAQ,Hoskote,1260,1260,1260,Karnataka,Local
+16/01/2018,Maize,4,Bangalore,FAQ,Hoskote,1250,1250,1250,Karnataka,Local
+29/01/2018,Maize,4,Bangalore,FAQ,Hoskote,1265,1195,1240,Karnataka,Local
+07/02/2018,Maize,4,Bangalore,FAQ,Hoskote,1240,1240,1240,Karnataka,Local
+22/02/2018,Maize,4,Bangalore,FAQ,Hoskote,1280,1280,1280,Karnataka,Local
+07/03/2018,Maize,4,Bangalore,FAQ,Hoskote,1270,1270,1270,Karnataka,Local
+17/03/2018,Maize,4,Bangalore,FAQ,Hoskote,1270,1160,1240,Karnataka,Local
+31/03/2018,Maize,4,Bangalore,FAQ,Hoskote,1280,1160,1270,Karnataka,Local
+05/04/2018,Maize,4,Bangalore,FAQ,Hoskote,1200,1200,1200,Karnataka,Local
+09/04/2018,Maize,4,Bangalore,FAQ,Hoskote,1170,1170,1170,Karnataka,Local
+16/04/2018,Maize,4,Bangalore,FAQ,Hoskote,1285,1285,1285,Karnataka,Local
+26/04/2018,Maize,4,Bangalore,FAQ,Hoskote,1280,1280,1280,Karnataka,Local
+05/05/2018,Maize,4,Bangalore,FAQ,Hoskote,1300,1190,1270,Karnataka,Local
+09/05/2018,Maize,4,Bangalore,FAQ,Hoskote,1280,1280,1280,Karnataka,Local
+10/07/2018,Maize,4,Bangalore,FAQ,Hoskote,1000,1000,1000,Karnataka,Local
+15/11/2018,Maize,4,Bangalore,FAQ,Hoskote,1480,1480,1480,Karnataka,Local
+21/02/2019,Maize,4,Bangalore,FAQ,Hoskote,1395,1395,1395,Karnataka,Local
+11/11/2019,Maize,4,Bangalore,FAQ,Hoskote,2200,2200,2200,Karnataka,Local
+16/11/2019,Maize,4,Bangalore,FAQ,Hoskote,1950,1900,1910,Karnataka,Local
+31/12/2019,Maize,4,Bangalore,FAQ,Hoskote,2198,2030,2137,Karnataka,Local
+23/04/2024,Maize,4,Bangalore,FAQ,Hoskote,2657,2460,2558,Karnataka,Local
+15/07/2024,Maize,4,Bangalore,FAQ,Hoskote,2485,2485,2485,Karnataka,Local
+27/02/2023,Maize,4,Bangalore,FAQ,Hoskote,2500,2500,2500,Karnataka,Local
+11/01/2018,Maize,4,Bangalore,FAQ,Hoskote,2155,2155,2155,Karnataka,Local
+05/02/2018,Maize,4,Bangalore,FAQ,Hoskote,1290,1205,1240,Karnataka,Local
+17/04/2018,Maize,4,Bangalore,FAQ,Hoskote,1280,1280,1280,Karnataka,Local
+26/10/2018,Maize,4,Bangalore,FAQ,Hoskote,1310,1310,1310,Karnataka,Local
+27/11/2018,Maize,4,Bangalore,FAQ,Hoskote,1540,1540,1540,Karnataka,Local
+03/12/2018,Maize,4,Bangalore,FAQ,Hoskote,1640,1450,1545,Karnataka,Local
+06/12/2018,Maize,4,Bangalore,FAQ,Hoskote,1200,1200,1200,Karnataka,Local
+18/12/2018,Maize,4,Bangalore,FAQ,Hoskote,1775,1300,1500,Karnataka,Local
+12/07/2024,Maize,4,Bangalore,FAQ,Hoskote,2475,2475,2475,Karnataka,Local
+19/07/2017,Maize,4,Bangalore,FAQ,Hoskote,1593,1593,1593,Karnataka,Local
+16/11/2017,Maize,4,Bangalore,FAQ,Hoskote,1370,1370,1370,Karnataka,Local
+21/12/2017,Maize,4,Bangalore,FAQ,Hoskote,1370,1320,1340,Karnataka,Local
+30/12/2017,Maize,4,Bangalore,FAQ,Hoskote,1370,1370,1370,Karnataka,Local
+23/01/2019,Maize,4,Bangalore,FAQ,Hoskote,1495,1495,1495,Karnataka,Local
+05/02/2019,Maize,4,Bangalore,FAQ,Hoskote,1500,1500,1500,Karnataka,Local
+19/12/2019,Maize,4,Bangalore,FAQ,Hoskote,2000,2000,2000,Karnataka,Local
+25/09/2020,Maize,4,Bangalore,FAQ,Hoskote,1580,1510,1545,Karnataka,Local
+06/09/2024,Maize,4,Bangalore,FAQ,Hoskote,2475,2465,2470,Karnataka,Local
+16/01/2017,Maize,4,Bangalore,FAQ,Hoskote,1600,1600,1600,Karnataka,Local
+17/11/2017,Maize,4,Bangalore,FAQ,Hoskote,1500,1500,1500,Karnataka,Local
+07/12/2024,Maize,4,Bangalore,FAQ,Hoskote,2100,2100,2100,Karnataka,Local
+02/01/2018,Maize,4,Bangalore,FAQ,Hoskote,1200,1200,1200,Karnataka,Local
+30/01/2018,Maize,4,Bangalore,FAQ,Hoskote,1250,1250,1250,Karnataka,Local
+19/03/2018,Maize,4,Bangalore,FAQ,Hoskote,1240,1200,1206,Karnataka,Local
+15/12/2018,Maize,4,Bangalore,FAQ,Hoskote,1800,1800,1800,Karnataka,Local
+31/01/2020,Maize,4,Bangalore,FAQ,Hoskote,2198,1950,2000,Karnataka,Local
+03/04/2024,Maize,4,Bangalore,FAQ,Hoskote,24000,2380,2395,Karnataka,Local
+13/02/2019,Maize,4,Bangalore,FAQ,Hoskote,1460,1430,1445,Karnataka,Local
+30/11/2019,Maize,4,Bangalore,FAQ,Hoskote,1950,1830,1890,Karnataka,Local
+20/11/2024,Maize,4,Bangalore,FAQ,Hoskote,2370,2370,2370,Karnataka,Local
+27/02/2025,Maize,4,Bangalore,FAQ,Hoskote,2570,2570,2570,Karnataka,Local
+09/10/2019,Maize,4,Bangalore,FAQ,Hoskote,2300,2300,2300,Karnataka,Local
+30/05/2020,Maize,4,Bangalore,FAQ,Hoskote,1450,1450,1450,Karnataka,Local
+17/01/2018,Maize,4,Bangalore,FAQ,Hoskote,1195,1195,1195,Karnataka,Local
+23/01/2018,Maize,4,Bangalore,FAQ,Hoskote,1280,1280,1280,Karnataka,Local
+03/02/2018,Maize,4,Bangalore,FAQ,Hoskote,1800,1240,1250,Karnataka,Local
+24/02/2018,Maize,4,Bangalore,FAQ,Hoskote,1300,1180,1280,Karnataka,Local
+28/03/2018,Maize,4,Bangalore,FAQ,Hoskote,1270,1170,1200,Karnataka,Local
+02/05/2018,Maize,4,Bangalore,FAQ,Hoskote,1280,1280,1280,Karnataka,Local
+19/11/2018,Maize,4,Bangalore,FAQ,Hoskote,1490,1490,1490,Karnataka,Local
+23/11/2018,Maize,4,Bangalore,FAQ,Hoskote,1500,1500,1500,Karnataka,Local
+10/12/2018,Maize,4,Bangalore,FAQ,Hoskote,1580,1580,1580,Karnataka,Local
+14/12/2017,Maize,4,Bangalore,FAQ,Hoskote,1325,1325,1325,Karnataka,Local
+10/07/2024,Maize,4,Bangalore,FAQ,Hoskote,2450,2450,2450,Karnataka,Local
+11/07/2024,Maize,4,Bangalore,FAQ,Hoskote,2475,2475,2475,Karnataka,Local
+06/11/2024,Maize,4,Bangalore,FAQ,Ramanagara,2600,2400,2500,Karnataka,Local
+23/10/2024,Maize,4,Bangalore,FAQ,Ramanagara,2600,2400,2500,Karnataka,Local
+05/12/2024,Maize,4,Bangalore,FAQ,Ramanagara,2800,2600,2700,Karnataka,Local
+03/12/2024,Maize,4,Bangalore,FAQ,Ramanagara,2600,2400,2500,Karnataka,Local

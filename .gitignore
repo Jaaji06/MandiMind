@@ -14,3 +14,4 @@ venv/
 
 # Data files
 data/raw/
+.env

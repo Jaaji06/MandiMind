@@ -1,0 +1,431 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+12/05/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,1600,1600,1600,Karnataka,Local
+06/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,2000,2000,Karnataka,Local
+23/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,2000,Karnataka,Local
+17/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1700,1800,Karnataka,Other
+12/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,2000,Karnataka,Other
+19/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,1900,Karnataka,Other
+20/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1200,1800,Karnataka,Other
+22/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,1850,Karnataka,Other
+05/11/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,1800,1800,1800,Karnataka,Local
+12/11/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2100,2000,2100,Karnataka,Local
+16/11/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,2000,2000,Karnataka,Local
+01/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,1400,1800,Karnataka,Local
+18/10/2026,Maize,4,Mysuru,Local,Hunsur APMC,1800,1800,1800,Karnataka,Local
+16/05/2026,Maize,4,Mysuru,Local,Hunsur APMC,1750,1750,1750,Karnataka,Local
+06/06/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,1800,1800,1800,Karnataka,Local
+20/08/2026,Maize,4,Mysuru,Local,Hunsur APMC,2422,2422,2422,Karnataka,Local
+08/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,1800,1800,1800,Karnataka,Local
+09/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,1800,1800,1800,Karnataka,Other
+11/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,2000,Karnataka,Other
+14/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,2000,Karnataka,Other
+10/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2300,2000,2300,Karnataka,Local
+08/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,1800,2000,Karnataka,Local
+26/05/2026,Maize,4,Mysuru,Local,Hunsur APMC,1800,1800,1800,Karnataka,Local
+14/07/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2500,2500,2500,Karnataka,Local
+31/08/2026,Maize,4,Mysuru,Local,Hunsur APMC,1500,1500,1500,Karnataka,Local
+24/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,2000,Karnataka,Local
+27/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,2000,Karnataka,Local
+16/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,2000,2000,Karnataka,Other
+18/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,2000,Karnataka,Other
+11/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,1800,1800,1800,Karnataka,Local
+06/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,1800,1800,1800,Karnataka,Other
+09/04/2026,Maize,4,Mysuru,Local,Hunsur APMC,1650,1650,1650,Karnataka,Local
+08/07/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2600,2600,2600,Karnataka,Local
+25/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,1900,Karnataka,Local
+28/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,2000,Karnataka,Local
+13/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,2000,Karnataka,Other
+21/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1800,2000,Karnataka,Other
+09/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,1800,1800,1800,Karnataka,Local
+05/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,1800,2000,Karnataka,Other
+02/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,1800,2000,Karnataka,Local
+16/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,1800,1800,1800,Karnataka,Local
+31/05/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,2000,2000,Karnataka,Local
+02/04/2026,Maize,4,Mysuru,Local,Hunsur APMC,1700,1700,1700,Karnataka,Other
+30/09/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,1800,2000,Karnataka,Local
+26/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1700,1800,Karnataka,Local
+07/09/2026,Maize,4,Mysuru,Local,Hunsur APMC,2000,1600,2000,Karnataka,Other
+29/09/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,1800,2000,Karnataka,Other
+13/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,1800,2000,Karnataka,Local
+12/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,1800,2000,Karnataka,Local
+03/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,1800,2000,Karnataka,Local
+04/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,1800,2000,Karnataka,Local
+07/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,2000,1800,2000,Karnataka,Local
+24/10/2026,Maize,4,Mysuru,FAQ,Hunsur APMC,1800,1800,1800,Karnataka,Local
+27/05/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,1900,2027,Karnataka,Local
+09/04/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1960,1900,1953,Karnataka,Local
+05/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1700,1700,1700,Karnataka,Local
+06/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2000,2000,2000,Karnataka,Local
+24/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+26/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2000,2000,2000,Karnataka,Local
+03/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+17/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2600,1800,2368,Karnataka,Local
+21/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2880,2500,2686,Karnataka,Local
+24/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2500,2100,2250,Karnataka,Local
+25/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2800,2200,2565,Karnataka,Local
+26/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2500,2500,2500,Karnataka,Local
+01/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2650,1900,2158,Karnataka,Local
+09/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+10/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2500,2500,2500,Karnataka,Local
+15/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2750,1900,2655,Karnataka,Local
+16/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2780,2200,2595,Karnataka,Local
+03/04/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1950,1950,1950,Karnataka,Local
+08/04/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1800,1800,1800,Karnataka,Local
+09/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+11/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1800,1800,1800,Karnataka,Local
+13/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1800,1800,1800,Karnataka,Local
+14/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+07/08/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2000,2000,2000,Karnataka,Local
+15/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+01/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+02/11/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,3270,2000,2657,Karnataka,Local
+03/11/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,3270,2000,2602,Karnataka,Local
+31/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,3270,2200,3193,Karnataka,Local
+02/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2650,2000,2531,Karnataka,Local
+07/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2100,1900,1914,Karnataka,Local
+04/11/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,3270,2000,2986,Karnataka,Local
+25/04/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+17/05/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2100,2100,2100,Karnataka,Local
+30/05/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+11/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2000,2000,2000,Karnataka,Local
+21/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+31/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2000,2000,2000,Karnataka,Local
+07/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+22/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+23/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+16/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+21/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1700,1700,1700,Karnataka,Local
+20/08/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+10/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+16/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+18/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2600,2200,2408,Karnataka,Local
+30/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2600,1900,2180,Karnataka,Local
+04/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2650,2400,2524,Karnataka,Local
+05/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2350,2000,2292,Karnataka,Local
+12/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+27/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+07/11/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,3170,2200,2986,Karnataka,Local
+16/11/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,3370,2200,3038,Karnataka,Local
+30/04/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+01/05/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2050,2050,2050,Karnataka,Local
+05/05/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1970,1900,1951,Karnataka,Local
+01/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+08/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2000,2000,2000,Karnataka,Local
+12/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+17/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2000,2000,2000,Karnataka,Local
+29/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2000,2000,2000,Karnataka,Local
+27/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2000,2000,2000,Karnataka,Local
+04/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+19/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1700,1700,1700,Karnataka,Local
+30/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+12/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+13/08/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+27/08/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+23/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2500,2200,2426,Karnataka,Local
+29/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2800,2200,2507,Karnataka,Local
+12/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2500,2500,2500,Karnataka,Local
+22/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+06/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2650,2650,2650,Karnataka,Local
+06/11/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,3170,3170,3170,Karnataka,Local
+12/05/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2000,1900,1964,Karnataka,Local
+19/05/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,1900,2104,Karnataka,Local
+02/05/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+11/04/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+06/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2050,2000,2016,Karnataka,Local
+15/06/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1900,1900,1900,Karnataka,Local
+03/08/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2000,2000,2000,Karnataka,Local
+06/08/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,1800,1800,1800,Karnataka,Local
+23/08/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+29/08/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+05/07/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2500,2500,2500,Karnataka,Local
+19/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2600,2600,2600,Karnataka,Local
+28/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2550,2000,2304,Karnataka,Local
+08/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+11/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2200,2200,2200,Karnataka,Local
+15/09/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2500,2500,2500,Karnataka,Local
+11/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2725,2725,2725,Karnataka,Local
+13/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2400,2200,2265,Karnataka,Local
+03/10/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,2800,2200,2606,Karnataka,Local
+17/11/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,3260,3250,3258,Karnataka,Local
+05/11/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,3300,2200,2695,Karnataka,Local
+09/11/2026,Maize,4,Mysuru,FAQ,K.R.Nagar APMC,3170,2220,2972,Karnataka,Local
+16/04/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1900,1900,1900,Karnataka,Local
+24/06/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1950,1950,1950,Karnataka,Local
+08/06/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,3050,3050,3050,Karnataka,Local
+17/06/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1910,1910,1910,Karnataka,Local
+03/07/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2300,2300,2300,Karnataka,Local
+10/07/2026,Maize,4,Mysuru,Local,Mysuru APMC,2078,1619,1849,Karnataka,Local
+07/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2160,1866,2013,Karnataka,Local
+08/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2480,2070,2176,Karnataka,Local
+16/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2900,1250,1250,Karnataka,Local
+11/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2835,1900,1900,Karnataka,Local
+21/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2809,1260,2800,Karnataka,Local
+23/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2282,1260,2175,Karnataka,Local
+30/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2530,2109,2230,Karnataka,Local
+24/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,3000,1260,1260,Karnataka,Local
+25/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2458,1263,1263,Karnataka,Local
+08/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3300,3300,3300,Karnataka,Local
+13/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3360,3100,3360,Karnataka,Local
+04/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2400,1280,2400,Karnataka,Local
+08/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,3000,1950,2700,Karnataka,Local
+25/04/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1556,1556,1556,Karnataka,Local
+26/04/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1800,1800,1800,Karnataka,Local
+17/05/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1900,1900,1900,Karnataka,Local
+23/05/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1800,1800,1800,Karnataka,Local
+05/06/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1860,1860,1860,Karnataka,Local
+23/06/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2308,1802,2055,Karnataka,Local
+03/08/2026,Maize,4,Mysuru,Local,Mysuru APMC,2800,2600,2600,Karnataka,Local
+12/08/2026,Maize,4,Mysuru,Local,Mysuru APMC,2650,2650,2650,Karnataka,Local
+02/07/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2300,2300,2300,Karnataka,Local
+23/07/2026,Maize,4,Mysuru,Local,Mysuru APMC,2600,2600,2600,Karnataka,Local
+19/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2641,1256,1256,Karnataka,Local
+28/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2429,1250,1250,Karnataka,Local
+04/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2560,2520,2540,Karnataka,Local
+10/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2772,1250,2339,Karnataka,Local
+03/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2700,1280,2700,Karnataka,Local
+14/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,3500,3500,3500,Karnataka,Local
+16/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3450,3400,3400,Karnataka,Local
+12/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2440,2440,2440,Karnataka,Local
+11/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2100,2100,2100,Karnataka,Local
+20/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2950,2950,2950,Karnataka,Local
+07/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3350,3350,3350,Karnataka,Local
+10/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3250,2700,3250,Karnataka,Local
+11/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3250,3250,3250,Karnataka,Local
+15/04/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2000,2000,2000,Karnataka,Local
+01/04/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1980,1980,1980,Karnataka,Local
+06/04/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1581,1581,1581,Karnataka,Local
+28/05/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2300,2300,2300,Karnataka,Local
+03/05/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1900,1900,1900,Karnataka,Local
+14/05/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2500,2500,2500,Karnataka,Local
+13/05/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2000,1300,2000,Karnataka,Local
+09/06/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2400,2300,2300,Karnataka,Local
+26/06/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2500,2500,2500,Karnataka,Local
+11/06/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2100,2100,2100,Karnataka,Local
+28/08/2026,Maize,4,Mysuru,Local,Mysuru APMC,2700,1855,2700,Karnataka,Local
+13/08/2026,Maize,4,Mysuru,Local,Mysuru APMC,2700,2700,2700,Karnataka,Local
+02/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2323,1888,2101,Karnataka,Local
+12/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2500,1250,2500,Karnataka,Local
+17/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2900,1250,1250,Karnataka,Local
+18/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2465,1250,2366,Karnataka,Local
+20/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,1250,1250,1250,Karnataka,Local
+22/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2580,1250,1250,Karnataka,Local
+06/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2809,2600,2600,Karnataka,Local
+17/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2950,2950,2950,Karnataka,Local
+15/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2950,2950,2950,Karnataka,Local
+27/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,3100,3100,3100,Karnataka,Local
+02/04/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1931,1931,1931,Karnataka,Local
+20/05/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2200,2200,2200,Karnataka,Local
+30/05/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2200,2200,2200,Karnataka,Local
+09/05/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2100,2100,2100,Karnataka,Local
+29/05/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1818,1818,1818,Karnataka,Local
+21/07/2026,Maize,4,Mysuru,Local,Mysuru APMC,2000,2000,2000,Karnataka,Local
+06/06/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1950,1950,1950,Karnataka,Local
+06/08/2026,Maize,4,Mysuru,Local,Mysuru APMC,2200,2200,2200,Karnataka,Local
+07/08/2026,Maize,4,Mysuru,Local,Mysuru APMC,2600,2600,2600,Karnataka,Local
+25/08/2026,Maize,4,Mysuru,Local,Mysuru APMC,2050,1823,1941,Karnataka,Local
+29/08/2026,Maize,4,Mysuru,Local,Mysuru APMC,1879,1795,1849,Karnataka,Local
+31/08/2026,Maize,4,Mysuru,Local,Mysuru APMC,2269,1909,1989,Karnataka,Local
+26/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,1900,1270,1900,Karnataka,Local
+29/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2380,2142,2214,Karnataka,Local
+03/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2095,2090,2093,Karnataka,Local
+05/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2600,2520,2600,Karnataka,Local
+13/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,1250,1250,1250,Karnataka,Local
+01/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2280,2042,2136,Karnataka,Local
+12/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3350,3350,3350,Karnataka,Local
+19/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3350,3000,3350,Karnataka,Local
+24/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2880,2880,2880,Karnataka,Local
+10/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2800,2800,2800,Karnataka,Local
+06/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3350,3350,3350,Karnataka,Local
+07/05/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2200,2200,2200,Karnataka,Local
+20/04/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,1910,1900,1900,Karnataka,Local
+12/06/2026,Maize,4,Mysuru,Grade Range-1,Mysuru APMC,2300,2300,2300,Karnataka,Local
+27/08/2026,Maize,4,Mysuru,Local,Mysuru APMC,1959,1835,1866,Karnataka,Local
+24/08/2026,Maize,4,Mysuru,Local,Mysuru APMC,1979,1969,1974,Karnataka,Local
+04/07/2026,Maize,4,Mysuru,Local,Mysuru APMC,2600,2600,2600,Karnataka,Local
+06/07/2026,Maize,4,Mysuru,Local,Mysuru APMC,2300,2300,2300,Karnataka,Local
+16/07/2026,Maize,4,Mysuru,Local,Mysuru APMC,2454,2454,2454,Karnataka,Local
+15/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2700,1900,2700,Karnataka,Local
+01/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2700,1820,2700,Karnataka,Local
+09/09/2026,Maize,4,Mysuru,Local,Mysuru APMC,2128,2128,2128,Karnataka,Local
+18/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2950,2950,2950,Karnataka,Local
+05/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2558,1290,2450,Karnataka,Local
+09/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2650,2380,2650,Karnataka,Local
+07/10/2026,Maize,4,Mysuru,Local,Mysuru APMC,2380,2250,2310,Karnataka,Local
+17/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3450,3380,3450,Karnataka,Local
+20/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3380,3380,3380,Karnataka,Local
+05/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3350,3000,3350,Karnataka,Local
+15/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3400,3400,3400,Karnataka,Local
+22/11/2026,Maize,4,Mysuru,Local,Mysuru APMC,3350,3350,3350,Karnataka,Local
+30/05/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2200,2200,2200,Karnataka,Hybrid/Local
+26/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1850,1700,1800,Karnataka,Hybrid/Local
+08/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2000,2000,2000,Karnataka,Hybrid/Local
+11/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2650,1900,2000,Karnataka,Hybrid/Local
+22/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2700,1900,2000,Karnataka,Hybrid/Local
+23/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2550,1900,2000,Karnataka,Hybrid/Local
+30/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2500,1700,2000,Karnataka,Hybrid/Local
+25/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2700,1900,2000,Karnataka,Hybrid/Local
+07/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2100,2050,2050,Karnataka,Hybrid/Local
+16/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2250,1900,2100,Karnataka,Hybrid/Local
+20/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2500,2500,2500,Karnataka,Hybrid/Local
+24/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2700,2700,2700,Karnataka,Hybrid/Local
+17/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,3000,2000,2000,Karnataka,Hybrid/Local
+19/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,3300,2700,3300,Karnataka,Hybrid/Local
+20/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,3200,1900,3000,Karnataka,Hybrid/Local
+14/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1800,1800,1800,Karnataka,Hybrid/Local
+23/05/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1800,1800,1800,Karnataka,Hybrid/Local
+27/05/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2000,2000,2000,Karnataka,Hybrid/Local
+17/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1700,1700,1700,Karnataka,Hybrid/Local
+19/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2000,1900,2000,Karnataka,Hybrid/Local
+26/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2000,1900,2000,Karnataka,Hybrid/Local
+28/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2450,1900,2450,Karnataka,Hybrid/Local
+01/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1900,1900,1900,Karnataka,Hybrid/Local
+10/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2400,1900,2050,Karnataka,Hybrid/Local
+22/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2400,2400,2400,Karnataka,Hybrid/Local
+05/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,3000,1800,3000,Karnataka,Hybrid/Local
+08/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,3000,3000,3000,Karnataka,Hybrid/Local
+14/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2600,2600,2600,Karnataka,Hybrid/Local
+15/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,3000,2100,2200,Karnataka,Hybrid/Local
+18/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,3000,2000,3000,Karnataka,Hybrid/Local
+02/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1800,1700,1750,Karnataka,Hybrid/Local
+10/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1800,1800,1800,Karnataka,Hybrid/Local
+13/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1800,1800,1800,Karnataka,Hybrid/Local
+01/05/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1850,1750,1800,Karnataka,Hybrid/Local
+15/05/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1850,1850,1850,Karnataka,Hybrid/Local
+08/07/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2380,2380,2380,Karnataka,Hybrid/Local
+26/06/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2300,2300,2300,Karnataka,Hybrid/Local
+04/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2000,2000,2000,Karnataka,Hybrid/Local
+10/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2000,1950,2000,Karnataka,Hybrid/Local
+12/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1950,1700,1800,Karnataka,Hybrid/Local
+13/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2650,1900,2650,Karnataka,Hybrid/Local
+29/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1900,1900,1900,Karnataka,Hybrid/Local
+02/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2620,2620,2620,Karnataka,Hybrid/Local
+05/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2050,2050,2050,Karnataka,Hybrid/Local
+09/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2500,1900,2000,Karnataka,Hybrid/Local
+25/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2100,2100,2100,Karnataka,Hybrid/Local
+07/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,3000,3000,3000,Karnataka,Hybrid/Local
+10/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,3500,3000,3500,Karnataka,Hybrid/Local
+21/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,3000,2950,3000,Karnataka,Hybrid/Local
+04/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1800,1700,1750,Karnataka,Hybrid/Local
+05/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1800,1800,1800,Karnataka,Hybrid/Local
+06/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1800,1800,1800,Karnataka,Hybrid/Local
+12/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1700,1700,1700,Karnataka,Hybrid/Local
+15/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1700,1700,1700,Karnataka,Hybrid/Local
+30/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1800,1750,1770,Karnataka,Hybrid/Local
+29/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1825,1825,1825,Karnataka,Hybrid/Local
+26/05/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2000,2000,2000,Karnataka,Hybrid/Local
+07/07/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2380,2380,2380,Karnataka,Hybrid/Local
+14/07/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2300,2300,2300,Karnataka,Hybrid/Local
+30/06/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2350,2350,2350,Karnataka,Hybrid/Local
+14/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2400,1700,2400,Karnataka,Hybrid/Local
+16/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2650,2100,2650,Karnataka,Hybrid/Local
+20/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1800,1800,1800,Karnataka,Hybrid/Local
+21/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2400,1900,2000,Karnataka,Hybrid/Local
+27/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1900,1900,1900,Karnataka,Hybrid/Local
+08/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2400,2400,2400,Karnataka,Hybrid/Local
+03/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2100,1900,2100,Karnataka,Hybrid/Local
+04/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2100,2050,2050,Karnataka,Hybrid/Local
+06/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2600,1900,1900,Karnataka,Hybrid/Local
+11/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2650,2000,2050,Karnataka,Hybrid/Local
+17/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2650,2650,2650,Karnataka,Hybrid/Local
+27/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2700,2700,2700,Karnataka,Hybrid/Local
+28/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2480,2480,2480,Karnataka,Hybrid/Local
+06/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2900,2900,2900,Karnataka,Hybrid/Local
+01/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2000,1750,1775,Karnataka,Hybrid/Local
+03/04/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,1750,1750,1750,Karnataka,Hybrid/Local
+08/08/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2380,2380,2380,Karnataka,Hybrid/Local
+24/09/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2600,1900,2000,Karnataka,Hybrid/Local
+12/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2400,1600,2050,Karnataka,Hybrid/Local
+15/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2500,1600,2500,Karnataka,Hybrid/Local
+18/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2500,2500,2500,Karnataka,Hybrid/Local
+26/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2500,2500,2500,Karnataka,Hybrid/Local
+04/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,3000,2500,3000,Karnataka,Hybrid/Local
+13/11/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2700,2700,2700,Karnataka,Hybrid/Local
+13/10/2026,Maize,4,Mysuru,FAQ,Periyapatna APMC,2650,1900,2050,Karnataka,Hybrid/Local
+29/08/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,1900,1900,1900,Karnataka,Local
+04/09/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2300,2250,2250,Karnataka,Local
+28/09/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2800,1900,2000,Karnataka,Local
+29/10/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,3240,2700,3240,Karnataka,Local
+09/11/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2300,2000,2300,Karnataka,Local
+08/10/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2740,1800,2000,Karnataka,Local
+05/10/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2600,1800,2000,Karnataka,Local
+09/09/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2950,1900,2000,Karnataka,Local
+05/11/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,3300,3000,3000,Karnataka,Local
+19/10/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2950,1800,2950,Karnataka,Local
+22/10/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2900,2100,2800,Karnataka,Local
+18/11/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,3000,3000,3000,Karnataka,Local
+30/05/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2070,2070,2070,Karnataka,Local
+31/08/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,1900,1900,1900,Karnataka,Local
+07/09/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2700,1800,2200,Karnataka,Local
+30/09/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2700,1800,2000,Karnataka,Local
+16/11/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2500,2500,2500,Karnataka,Local
+30/06/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2300,1700,1700,Karnataka,Local
+19/09/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2900,1800,2000,Karnataka,Local
+22/09/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2750,2000,2000,Karnataka,Local
+24/09/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2750,1800,2000,Karnataka,Local
+29/09/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,1916,1916,1916,Karnataka,Local
+11/09/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2720,1900,2000,Karnataka,Local
+03/10/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2750,1800,2000,Karnataka,Local
+28/10/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2950,2000,2800,Karnataka,Local
+16/10/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2800,2000,2700,Karnataka,Local
+02/09/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2700,1800,2300,Karnataka,Local
+12/10/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2850,1900,2000,Karnataka,Local
+06/10/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2750,2750,2750,Karnataka,Local
+23/11/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,2500,2500,2500,Karnataka,Local
+04/11/2026,Maize,4,Mysuru,Non-FAQ,Santhesargur APMC,3350,3000,3000,Karnataka,Local
+08/05/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+10/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+29/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+27/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+06/06/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2300,2300,2300,Karnataka,Yellow
+28/08/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2400,2400,2400,Karnataka,Yellow
+11/09/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2500,2500,2500,Karnataka,White (SAFED)
+21/09/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2500,2500,2500,Karnataka,Yellow
+23/09/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1900,1900,1900,Karnataka,Yellow
+08/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2000,2000,2000,Karnataka,White (SAFED)
+15/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2100,2100,2100,Karnataka,White (SAFED)
+01/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2650,2600,2600,Karnataka,Yellow
+04/11/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,3350,2200,2200,Karnataka,Yellow
+08/11/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2200,2100,2100,Karnataka,Yellow
+02/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+11/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+13/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+16/05/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+29/06/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2650,2650,2650,Karnataka,Yellow
+26/09/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2680,2680,2680,Karnataka,Yellow
+15/09/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2000,2000,2000,Karnataka,White (SAFED)
+09/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2580,2580,2580,Karnataka,White (SAFED)
+02/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2600,2600,2600,Karnataka,Yellow
+06/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2000,2000,2000,Karnataka,Yellow
+12/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2100,2100,2100,Karnataka,Yellow
+16/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2680,1850,1850,Karnataka,Yellow
+19/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2100,2100,2100,Karnataka,Yellow
+22/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2100,2100,2100,Karnataka,Yellow
+12/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+12/05/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+18/06/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2300,2300,2300,Karnataka,Yellow
+16/06/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2300,2300,2300,Karnataka,Yellow
+04/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+08/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+15/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+07/05/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2250,2250,2250,Karnataka,Yellow
+01/07/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2650,2650,2650,Karnataka,Yellow
+20/08/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2300,2300,2300,Karnataka,Yellow
+13/09/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1900,1900,1900,Karnataka,White (SAFED)
+25/09/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2680,2000,2000,Karnataka,Yellow
+27/09/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2703,2680,2700,Karnataka,Yellow
+05/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2600,2565,2600,Karnataka,White (SAFED)
+07/11/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2200,2200,2200,Karnataka,White (SAFED)
+17/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2740,2100,2100,Karnataka,Yellow
+06/11/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,3350,3350,3350,Karnataka,Yellow
+15/11/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,3300,3300,3300,Karnataka,Yellow
+05/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+06/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+22/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+24/04/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+03/06/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2300,2300,2300,Karnataka,Yellow
+11/06/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+03/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2650,2600,2600,Karnataka,Yellow
+07/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2600,2600,2600,Karnataka,Yellow
+10/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,2600,2600,2600,Karnataka,Yellow
+11/10/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,1800,1800,1800,Karnataka,Yellow
+01/11/2026,Maize,4,Mysuru,Non-FAQ,T. Narasipura APMC,3350,3350,3350,Karnataka,Yellow

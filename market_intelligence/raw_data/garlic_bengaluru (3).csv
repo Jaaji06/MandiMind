@@ -1,0 +1,2416 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+07/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,7500,9750,Karnataka,Garlic
+08/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+09/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+10/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+23/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+29/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+28/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12500,9000,10750,Karnataka,Garlic
+29/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12500,9000,10750,Karnataka,Garlic
+07/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,5000,9000,Karnataka,Garlic
+09/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,5000,9000,Karnataka,Garlic
+10/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,5000,9000,Karnataka,Garlic
+13/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+17/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+28/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+02/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+13/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+17/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+22/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+02/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+03/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+04/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+06/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+10/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+12/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+18/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4500,Karnataka,Garlic
+02/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+20/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+30/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+07/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+22/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+23/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+07/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4200,4600,Karnataka,Garlic
+14/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+18/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+31/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+05/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+14/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+19/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+31/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+05/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+07/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+11/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+20/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+07/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2300,3300,Karnataka,Garlic
+12/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+19/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+23/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+24/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+26/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+28/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+02/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+08/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+16/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+18/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+21/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+23/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+05/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+07/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+12/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+22/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+29/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+25/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,11000,20000,Karnataka,Garlic
+31/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,11000,20000,Karnataka,Garlic
+20/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,14000,21000,Karnataka,Garlic
+23/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,34000,16000,27000,Karnataka,Garlic
+01/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,11000,20000,Karnataka,Garlic
+12/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,14000,21000,Karnataka,Garlic
+14/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,14000,21000,Karnataka,Garlic
+22/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,14000,21000,Karnataka,Garlic
+22/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+26/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+08/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+13/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4000,6000,Karnataka,Garlic
+14/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4000,6000,Karnataka,Garlic
+21/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+22/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+28/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+01/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+14/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,6250,Karnataka,Garlic
+17/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,6250,Karnataka,Garlic
+18/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,6250,Karnataka,Garlic
+19/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,6250,Karnataka,Garlic
+20/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,6250,Karnataka,Garlic
+24/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,6250,Karnataka,Garlic
+03/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+22/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+30/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+03/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+13/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+24/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+01/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+04/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+10/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+11/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+14/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+18/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+24/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+25/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+21/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+30/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+12/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+18/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+24/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+26/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+10/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,17000,26000,Karnataka,Garlic
+25/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,33000,17000,25000,Karnataka,Garlic
+26/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,32000,16000,24000,Karnataka,Garlic
+30/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,32000,16000,24000,Karnataka,Garlic
+01/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+04/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+05/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+07/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+11/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+14/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+16/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+18/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+23/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+24/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+01/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2500,1500,2000,Karnataka,Garlic
+06/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2500,1500,2000,Karnataka,Garlic
+07/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2500,1500,2000,Karnataka,Garlic
+23/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+05/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+07/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+08/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+15/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+16/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+18/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+21/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+30/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+02/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+03/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+08/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+01/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,17000,Karnataka,Garlic
+03/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,17000,Karnataka,Garlic
+10/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,17000,Karnataka,Garlic
+12/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,17000,Karnataka,Garlic
+14/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,21000,8000,15000,Karnataka,Garlic
+18/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,21000,8000,15000,Karnataka,Garlic
+20/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,8000,16000,Karnataka,Garlic
+25/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,17000,Karnataka,Garlic
+28/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,17000,Karnataka,Garlic
+03/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,20000,8000,16000,Karnataka,Garlic
+04/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,20000,8000,16000,Karnataka,Garlic
+28/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,7500,17000,Karnataka,Garlic
+01/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+05/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+19/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+27/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,15000,8000,13000,Karnataka,Garlic
+28/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,15000,8000,13000,Karnataka,Garlic
+06/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,14000,6000,10000,Karnataka,Garlic
+17/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,18000,7000,15000,Karnataka,Garlic
+24/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,20000,Karnataka,Garlic
+07/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+15/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+25/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+01/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+09/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+10/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+15/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+19/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+20/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+12/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+15/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+24/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,5000,2000,3500,Karnataka,Garlic
+08/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,600,650,Karnataka,Garlic
+09/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,600,650,Karnataka,Garlic
+15/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,600,650,Karnataka,Garlic
+19/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,700,750,Karnataka,Garlic
+20/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,700,750,Karnataka,Garlic
+27/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,600,800,Karnataka,Garlic
+24/06/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+25/06/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+28/06/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,450,675,Karnataka,Garlic
+02/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,450,700,Karnataka,Garlic
+03/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,450,700,Karnataka,Garlic
+05/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,450,700,Karnataka,Garlic
+12/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,450,700,Karnataka,Garlic
+14/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,400,675,Karnataka,Garlic
+15/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+17/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,450,700,Karnataka,Garlic
+27/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+04/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,400,625,Karnataka,Garlic
+10/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,400,625,Karnataka,Garlic
+18/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+23/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,400,625,Karnataka,Garlic
+25/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+27/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+04/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,350,600,Karnataka,Garlic
+13/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,350,600,Karnataka,Garlic
+18/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,350,600,Karnataka,Garlic
+21/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+08/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+25/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+04/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+08/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,400,700,Karnataka,Garlic
+10/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,300,500,Karnataka,Garlic
+12/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,350,575,Karnataka,Garlic
+18/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,4000,6000,Karnataka,Garlic
+29/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,7000,3000,5000,Karnataka,Garlic
+13/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,4000,6500,Karnataka,Garlic
+18/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,4000,6500,Karnataka,Garlic
+27/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,7000,3000,5000,Karnataka,Garlic
+28/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,4000,3000,3500,Karnataka,Garlic
+17/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,25000,10000,18000,Karnataka,Garlic
+18/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,25000,10000,18000,Karnataka,Garlic
+24/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,20000,10000,15000,Karnataka,Garlic
+01/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,26000,12000,19000,Karnataka,Garlic
+03/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+04/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+21/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+01/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+05/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+03/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+08/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+09/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+17/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+28/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8500,8750,Karnataka,Garlic
+06/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+16/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+22/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+06/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+07/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+11/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+18/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+26/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+02/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+10/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+17/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+18/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+22/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+04/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+05/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5000,5750,Karnataka,Garlic
+15/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+20/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+02/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+04/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+08/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+18/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+19/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+20/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+24/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+29/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+02/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+01/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+13/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+19/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+03/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+04/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+07/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+14/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+03/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+06/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+12/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+16/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+19/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+04/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+09/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+11/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3000,1800,2400,Karnataka,Garlic
+18/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3000,1800,2400,Karnataka,Garlic
+20/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+23/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+27/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+31/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+09/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+21/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+02/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+14/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+24/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+06/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+19/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+27/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+04/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+05/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+07/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+08/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+11/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3300,2200,3050,Karnataka,Garlic
+23/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+04/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+09/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+11/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+13/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+16/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+27/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3750,Karnataka,Garlic
+31/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+24/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+10/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+19/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+25/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+05/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+09/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+16/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+14/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+16/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+04/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+07/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+11/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+12/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+18/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+21/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+22/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+22/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,19000,30000,Karnataka,Garlic
+03/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,16000,23000,Karnataka,Garlic
+18/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,16000,23000,Karnataka,Garlic
+08/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,16000,23000,Karnataka,Garlic
+24/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,19000,30000,Karnataka,Garlic
+19/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,16000,23000,Karnataka,Garlic
+04/11/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,19000,30000,Karnataka,Garlic
+03/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,33000,19000,26000,Karnataka,Garlic
+16/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,30000,15000,24000,Karnataka,Garlic
+17/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,30000,15000,24000,Karnataka,Garlic
+21/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,26000,12000,19000,Karnataka,Garlic
+26/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,26000,13000,21000,Karnataka,Garlic
+03/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+10/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+14/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+16/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+21/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+22/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,9000,12000,Karnataka,Garlic
+29/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,20000,15000,17500,Karnataka,Garlic
+05/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+12/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+14/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+17/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+18/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+20/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+27/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+09/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,10000,12500,Karnataka,Garlic
+12/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,10000,12500,Karnataka,Garlic
+21/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+16/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,9500,11000,Karnataka,Garlic
+28/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,10500,10750,Karnataka,Garlic
+11/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+14/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,9500,7000,8250,Karnataka,Garlic
+15/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,9500,7000,8250,Karnataka,Garlic
+22/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,10000,10500,Karnataka,Garlic
+28/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,8000,8250,Karnataka,Garlic
+02/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,9400,9700,Karnataka,Garlic
+11/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,7500,5500,6500,Karnataka,Garlic
+12/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,8500,9500,Karnataka,Garlic
+17/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+02/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,7000,8500,Karnataka,Garlic
+03/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,7000,8500,Karnataka,Garlic
+15/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,11500,6800,9150,Karnataka,Garlic
+24/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,8000,9500,Karnataka,Garlic
+28/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+04/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,13000,9000,11000,Karnataka,Garlic
+07/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,13000,9000,11000,Karnataka,Garlic
+21/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+07/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,8000,9500,Karnataka,Garlic
+15/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,8000,9500,Karnataka,Garlic
+16/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,8000,9500,Karnataka,Garlic
+21/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+23/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+28/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+12/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+17/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+09/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+10/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+11/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+15/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+22/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+23/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+29/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+07/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+12/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+17/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+03/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+04/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+08/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+24/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+27/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+07/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+20/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+06/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+11/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+18/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+20/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+25/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+27/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+28/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+31/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+14/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+16/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+26/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+28/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+06/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+14/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+31/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+18/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+25/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,14000,12000,13000,Karnataka,Garlic
+30/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+01/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+02/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+06/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+11/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,17000,16000,16500,Karnataka,Garlic
+03/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+25/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+03/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+04/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+22/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+28/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+27/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,28000,24000,26000,Karnataka,Garlic
+28/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,28000,24000,26000,Karnataka,Garlic
+11/02/2025,Garlic,25,Bangalore,FAQ,Bangalore,12000,4000,9000,Karnataka,Garlic
+13/02/2025,Garlic,25,Bangalore,FAQ,Bangalore,12000,4000,9000,Karnataka,Garlic
+17/02/2025,Garlic,25,Bangalore,FAQ,Bangalore,12000,4000,9000,Karnataka,Garlic
+21/02/2025,Garlic,25,Bangalore,FAQ,Bangalore,8000,3000,5500,Karnataka,Garlic
+04/02/2025,Garlic,25,Bangalore,Ref grade-1,Bangalore,11000,4500,8000,Karnataka,Garlic
+08/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+19/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3000,1800,2400,Karnataka,Garlic
+24/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+03/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+07/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+14/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+15/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+17/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+20/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+12/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+16/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,1850,Karnataka,Garlic
+20/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+26/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+27/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+31/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+02/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+13/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+04/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+05/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+08/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+17/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+21/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+24/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+28/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+06/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+15/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+22/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+27/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+06/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+12/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+03/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+04/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+14/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+18/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+20/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+25/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+29/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+04/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+06/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+20/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+22/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+28/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+22/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+23/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+26/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+03/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+15/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+24/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+30/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+01/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+15/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+29/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+02/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,11000,7000,9000,Karnataka,Garlic
+03/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,11000,7000,9000,Karnataka,Garlic
+04/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,7500,9750,Karnataka,Garlic
+24/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+25/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+01/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+02/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+09/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+15/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+19/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+23/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12500,9000,10750,Karnataka,Garlic
+30/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12500,9000,10250,Karnataka,Garlic
+31/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9600,10800,Karnataka,Garlic
+03/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,26000,12000,19000,Karnataka,Garlic
+07/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,25000,13000,18000,Karnataka,Garlic
+31/01/2025,Garlic,25,Bangalore,Ref grade-1,Bangalore,11000,4500,8000,Karnataka,Garlic
+06/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,25000,13000,18000,Karnataka,Garlic
+20/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,20000,10000,15000,Karnataka,Garlic
+21/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,20000,10000,15000,Karnataka,Garlic
+05/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+12/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+28/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+02/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+04/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+11/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+02/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+03/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+06/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+09/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+19/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+20/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+25/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,600,800,Karnataka,Garlic
+03/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,600,650,Karnataka,Garlic
+17/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,600,650,Karnataka,Garlic
+21/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,700,750,Karnataka,Garlic
+21/06/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,450,725,Karnataka,Garlic
+06/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,450,725,Karnataka,Garlic
+09/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,400,700,Karnataka,Garlic
+16/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,450,725,Karnataka,Garlic
+19/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,450,700,Karnataka,Garlic
+28/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+26/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+03/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,350,600,Karnataka,Garlic
+15/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+17/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,400,625,Karnataka,Garlic
+05/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+12/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,350,600,Karnataka,Garlic
+28/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,450,675,Karnataka,Garlic
+29/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+02/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+19/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,7500,4000,5750,Karnataka,Garlic
+24/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,4000,6500,Karnataka,Garlic
+26/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,4500,6750,Karnataka,Garlic
+21/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,3000,5500,Karnataka,Garlic
+20/02/2025,Garlic,25,Bangalore,FAQ,Bangalore,8000,3000,5500,Karnataka,Garlic
+05/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,13000,9000,11000,Karnataka,Garlic
+14/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,11500,9000,10250,Karnataka,Garlic
+17/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,8000,10250,Karnataka,Garlic
+19/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,8000,9500,Karnataka,Garlic
+20/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+28/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+29/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+01/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+02/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+03/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+24/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+03/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+09/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+20/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+27/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+29/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+03/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+04/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+11/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+13/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+17/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+18/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+19/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+01/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+02/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+14/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+24/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+04/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+08/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+01/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+28/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+03/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,10000,12500,Karnataka,Garlic
+06/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,10000,12500,Karnataka,Garlic
+30/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+02/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,9500,11000,Karnataka,Garlic
+13/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,9500,11000,Karnataka,Garlic
+17/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+13/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+26/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,10000,10500,Karnataka,Garlic
+29/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,9000,8400,8700,Karnataka,Garlic
+30/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,9000,8400,8700,Karnataka,Garlic
+01/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8500,9250,Karnataka,Garlic
+03/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10100,9400,9750,Karnataka,Garlic
+04/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10100,9000,9550,Karnataka,Garlic
+10/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,8000,6000,7000,Karnataka,Garlic
+22/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,9800,10150,Karnataka,Garlic
+24/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,9800,10150,Karnataka,Garlic
+01/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+08/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,8000,9250,Karnataka,Garlic
+14/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,7000,9000,Karnataka,Garlic
+16/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,11500,6800,9150,Karnataka,Garlic
+20/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8500,9250,Karnataka,Garlic
+21/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,10000,11000,Karnataka,Garlic
+22/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,8000,9500,Karnataka,Garlic
+31/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,7500,10000,Karnataka,Garlic
+08/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+10/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+17/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+28/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+02/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2500,1500,2000,Karnataka,Garlic
+05/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2500,1500,2000,Karnataka,Garlic
+15/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+22/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+27/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+12/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+01/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+05/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+12/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+16/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+25/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5750,Karnataka,Garlic
+30/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5750,Karnataka,Garlic
+06/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+15/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4000,6000,Karnataka,Garlic
+18/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+20/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,7000,Karnataka,Garlic
+24/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+25/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+27/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+31/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+03/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+07/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+10/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+11/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+17/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+25/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+26/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+29/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+30/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+09/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+14/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+17/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+23/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+07/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+17/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,9000,4700,6850,Karnataka,Garlic
+19/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,9000,4700,6850,Karnataka,Garlic
+20/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,9000,4700,6850,Karnataka,Garlic
+25/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+03/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+23/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+30/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+06/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+14/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+07/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,13000,7000,10000,Karnataka,Garlic
+10/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,18000,13000,15500,Karnataka,Garlic
+13/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+19/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+27/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+14/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,16000,23000,Karnataka,Garlic
+29/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,19000,30000,Karnataka,Garlic
+06/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,33000,19000,26000,Karnataka,Garlic
+07/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,33000,19000,26000,Karnataka,Garlic
+19/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,30000,15000,24000,Karnataka,Garlic
+23/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,26000,12000,19000,Karnataka,Garlic
+24/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,26000,13000,21000,Karnataka,Garlic
+31/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,10000,18000,Karnataka,Garlic
+05/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,24000,12000,18000,Karnataka,Garlic
+08/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,12000,18500,Karnataka,Garlic
+16/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,14000,21000,Karnataka,Garlic
+02/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,11000,20000,Karnataka,Garlic
+07/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,24000,12000,18000,Karnataka,Garlic
+21/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,14000,21000,Karnataka,Garlic
+27/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,34000,16000,27000,Karnataka,Garlic
+09/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,16000,23000,Karnataka,Garlic
+21/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,19000,30000,Karnataka,Garlic
+28/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,19000,30000,Karnataka,Garlic
+17/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,17000,26000,Karnataka,Garlic
+19/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,33000,17000,25000,Karnataka,Garlic
+23/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,33000,17000,25000,Karnataka,Garlic
+27/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,32000,16000,24000,Karnataka,Garlic
+11/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+27/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+01/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+07/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+08/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+18/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+03/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+10/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,10000,5500,8500,Karnataka,Garlic
+13/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,10000,5500,8500,Karnataka,Garlic
+18/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4500,5500,Karnataka,Garlic
+21/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4500,5500,Karnataka,Garlic
+24/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,3000,4500,Karnataka,Garlic
+28/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,3000,4500,Karnataka,Garlic
+30/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+15/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+20/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4500,Karnataka,Garlic
+17/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+23/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+24/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+25/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+02/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+05/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+12/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+15/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+17/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+20/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+30/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5200,4500,4800,Karnataka,Garlic
+03/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4200,4600,Karnataka,Garlic
+10/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4200,4600,Karnataka,Garlic
+11/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4200,4600,Karnataka,Garlic
+17/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+19/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+04/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+17/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+22/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+28/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+04/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+12/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+04/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2300,3300,Karnataka,Garlic
+10/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2300,3300,Karnataka,Garlic
+11/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2300,3300,Karnataka,Garlic
+10/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+15/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+08/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+16/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+18/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+26/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+28/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+06/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+10/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+20/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+29/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,20000,26000,Karnataka,Garlic
+08/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,32000,15000,30000,Karnataka,Garlic
+20/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,18000,8000,13000,Karnataka,Garlic
+02/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,14000,7000,11000,Karnataka,Garlic
+07/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,14000,6000,10000,Karnataka,Garlic
+12/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,14000,6000,10000,Karnataka,Garlic
+14/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,13000,5000,9000,Karnataka,Garlic
+25/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+28/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+16/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,18000,7000,15000,Karnataka,Garlic
+13/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,9000,16000,Karnataka,Garlic
+15/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,20000,8000,15000,Karnataka,Garlic
+16/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,20000,8000,15000,Karnataka,Garlic
+29/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,7500,17000,Karnataka,Garlic
+15/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,21000,8000,15000,Karnataka,Garlic
+10/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,20000,Karnataka,Garlic
+11/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,20000,Karnataka,Garlic
+11/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+22/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+01/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+11/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,8500,7000,7750,Karnataka,Garlic
+12/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,8500,7000,7750,Karnataka,Garlic
+18/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,7000,7250,Karnataka,Garlic
+19/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+21/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+05/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+09/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+30/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+09/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+14/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+15/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+16/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+20/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+27/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+07/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+19/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+25/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+29/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+05/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+16/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+23/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+26/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+01/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+13/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6500,6750,Karnataka,Garlic
+14/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6500,6750,Karnataka,Garlic
+15/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6500,6750,Karnataka,Garlic
+16/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6500,6750,Karnataka,Garlic
+19/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6500,6750,Karnataka,Garlic
+06/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+15/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+15/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5000,5750,Karnataka,Garlic
+16/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+21/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+01/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5000,5750,Karnataka,Garlic
+05/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+13/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+14/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+17/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+20/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+27/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+06/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+20/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+28/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+03/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+14/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+16/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+17/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+18/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+28/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+07/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+20/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+10/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+28/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+04/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+10/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+13/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+15/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+28/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+24/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+05/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+06/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+15/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+22/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+30/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+01/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+06/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+09/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+15/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+19/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+03/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+17/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+10/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+29/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+06/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+17/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+21/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+27/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+30/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+17/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,15000,16500,Karnataka,Garlic
+23/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+01/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+04/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+11/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+12/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+21/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,20000,19000,19500,Karnataka,Garlic
+29/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,28000,24000,26000,Karnataka,Garlic
+01/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+10/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+13/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+19/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+25/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+27/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+04/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+07/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+09/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+22/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+04/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+05/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+10/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+15/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+21/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+25/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+29/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,8200,7200,7700,Karnataka,Garlic
+13/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+30/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,5000,4500,4750,Karnataka,Garlic
+13/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+27/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+03/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+29/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+16/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+30/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+01/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+11/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+17/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+22/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+30/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+05/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+06/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+07/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6500,6750,Karnataka,Garlic
+26/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+27/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+28/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+29/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+30/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+07/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+14/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+18/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+21/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+25/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+10/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+17/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+18/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+19/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+22/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+23/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+25/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+29/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5000,5750,Karnataka,Garlic
+02/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5000,5750,Karnataka,Garlic
+21/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+26/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+28/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+29/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+06/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+09/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+13/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+17/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+18/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+24/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,9000,12000,Karnataka,Garlic
+30/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,20000,15000,17500,Karnataka,Garlic
+31/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,20000,15000,17500,Karnataka,Garlic
+03/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+04/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+06/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+10/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,10000,12500,Karnataka,Garlic
+16/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+20/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+24/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+08/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,9500,11000,Karnataka,Garlic
+22/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,8500,11750,Karnataka,Garlic
+29/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,10500,10750,Karnataka,Garlic
+02/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,9000,10000,Karnataka,Garlic
+07/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,8500,9750,Karnataka,Garlic
+08/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,10750,8500,9625,Karnataka,Garlic
+26/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,9800,10150,Karnataka,Garlic
+17/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8500,10250,Karnataka,Garlic
+30/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,7500,10000,Karnataka,Garlic
+10/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,13000,9000,11000,Karnataka,Garlic
+11/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,9000,10000,Karnataka,Garlic
+12/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,9000,10000,Karnataka,Garlic
+13/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,10000,11000,Karnataka,Garlic
+26/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+04/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+08/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+22/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+06/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+13/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+14/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+15/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+22/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+23/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+25/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+05/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+17/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+18/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+28/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+30/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+01/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+06/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+11/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+29/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+03/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+06/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+16/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+17/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+22/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+23/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+24/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+26/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+17/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+22/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+12/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,600,650,Karnataka,Garlic
+22/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,700,750,Karnataka,Garlic
+26/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,50000,41500,45750,Karnataka,Garlic
+23/06/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,400,700,Karnataka,Garlic
+07/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,400,700,Karnataka,Garlic
+22/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+26/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,400,675,Karnataka,Garlic
+31/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,400,625,Karnataka,Garlic
+02/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,400,675,Karnataka,Garlic
+09/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,350,575,Karnataka,Garlic
+11/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,400,625,Karnataka,Garlic
+17/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+06/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,350,600,Karnataka,Garlic
+07/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,350,600,Karnataka,Garlic
+09/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,350,600,Karnataka,Garlic
+20/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,400,625,Karnataka,Garlic
+22/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,400,600,Karnataka,Garlic
+27/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,8500,400,625,Karnataka,Garlic
+04/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,350,575,Karnataka,Garlic
+07/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+11/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+18/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+26/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+08/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,4000,6000,Karnataka,Garlic
+09/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,3000,6000,Karnataka,Garlic
+17/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,4000,6500,Karnataka,Garlic
+22/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,4000,6000,Karnataka,Garlic
+23/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,6000,2500,4250,Karnataka,Garlic
+29/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,7000,3000,5000,Karnataka,Garlic
+05/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,7500,9750,Karnataka,Garlic
+21/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+22/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+26/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+28/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+30/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+03/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+05/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+06/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+07/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+12/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+14/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+16/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+22/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12500,9000,10750,Karnataka,Garlic
+24/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12500,9000,10750,Karnataka,Garlic
+06/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+07/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+09/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+10/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+13/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+28/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+30/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+05/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+14/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+27/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+10/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+11/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+15/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+20/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+27/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+05/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+03/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+13/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+14/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+19/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+24/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+03/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+05/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+12/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3000,1800,2400,Karnataka,Garlic
+16/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3000,1800,2400,Karnataka,Garlic
+25/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+30/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+02/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+12/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+16/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+19/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+22/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+24/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+26/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+28/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+03/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+07/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+13/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+19/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+28/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+05/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+07/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+11/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+16/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+26/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+30/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+02/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+14/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+16/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+18/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+03/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+07/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+10/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+17/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+21/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+26/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+30/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+01/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+02/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+04/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+05/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+09/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+13/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+23/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+31/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+07/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+09/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+14/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+15/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+21/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+02/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+14/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+23/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+27/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+03/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+12/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+13/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+19/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+08/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+09/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+11/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+19/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+05/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+12/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,12000,10000,11000,Karnataka,Garlic
+23/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+30/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+01/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+04/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+13/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+21/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+25/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+27/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+08/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+17/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+21/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+28/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+31/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+04/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+08/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+13/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,17000,16000,16500,Karnataka,Garlic
+16/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,17000,16000,16500,Karnataka,Garlic
+21/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+18/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+19/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+20/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+02/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+09/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,17000,16000,16500,Karnataka,Garlic
+21/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,15000,16500,Karnataka,Garlic
+05/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+07/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+13/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+10/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,16000,23000,Karnataka,Garlic
+03/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,9600,10800,Karnataka,Garlic
+05/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,5000,9000,Karnataka,Garlic
+06/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,5000,9000,Karnataka,Garlic
+03/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+04/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+10/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+15/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+21/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+06/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+07/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,10000,5500,8500,Karnataka,Garlic
+09/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,10000,5500,8500,Karnataka,Garlic
+16/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4500,5500,Karnataka,Garlic
+17/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4500,5500,Karnataka,Garlic
+23/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,3000,4500,Karnataka,Garlic
+27/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,3000,4500,Karnataka,Garlic
+31/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+01/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+05/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+11/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+17/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+22/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4500,Karnataka,Garlic
+24/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4500,Karnataka,Garlic
+04/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+08/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+11/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+16/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+18/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,300,4200,Karnataka,Garlic
+22/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+01/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+06/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+09/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+14/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+16/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+24/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+12/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4200,4600,Karnataka,Garlic
+25/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+26/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+28/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+01/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+11/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,3000,3750,Karnataka,Garlic
+24/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+30/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+01/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+18/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+23/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+25/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+27/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+14/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+17/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+20/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+24/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+25/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+27/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+28/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+29/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+20/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+06/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,17000,Karnataka,Garlic
+13/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,21000,8000,15000,Karnataka,Garlic
+04/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,17000,Karnataka,Garlic
+11/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,17000,Karnataka,Garlic
+19/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,8000,16000,Karnataka,Garlic
+06/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,10000,16000,Karnataka,Garlic
+14/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,9000,16000,Karnataka,Garlic
+20/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,20000,8000,15000,Karnataka,Garlic
+23/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,7500,17000,Karnataka,Garlic
+24/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,7500,17000,Karnataka,Garlic
+30/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,7500,17000,Karnataka,Garlic
+03/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,10000,20000,Karnataka,Garlic
+09/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,20000,Karnataka,Garlic
+12/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,20000,Karnataka,Garlic
+24/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,11000,20000,Karnataka,Garlic
+09/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,25000,13000,18000,Karnataka,Garlic
+28/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,20000,10000,15000,Karnataka,Garlic
+10/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,24000,13000,18000,Karnataka,Garlic
+02/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,22000,28000,Karnataka,Garlic
+04/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,33000,19000,26000,Karnataka,Garlic
+30/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,2500,1000,1800,Karnataka,Garlic
+28/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,17000,26000,Karnataka,Garlic
+18/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,33000,17000,25000,Karnataka,Garlic
+20/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,33000,17000,25000,Karnataka,Garlic
+21/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,33000,17000,25000,Karnataka,Garlic
+24/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,33000,17000,25000,Karnataka,Garlic
+04/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+08/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+09/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+22/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+24/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,28000,18000,23000,Karnataka,Garlic
+25/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,28000,18000,23000,Karnataka,Garlic
+02/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,32000,15000,30000,Karnataka,Garlic
+03/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,32000,15000,30000,Karnataka,Garlic
+07/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,32000,15000,30000,Karnataka,Garlic
+16/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,30000,15000,28000,Karnataka,Garlic
+21/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,18000,8000,13000,Karnataka,Garlic
+29/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,15000,8000,13000,Karnataka,Garlic
+01/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,14000,7000,11000,Karnataka,Garlic
+04/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,14000,7000,11000,Karnataka,Garlic
+15/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,13000,5000,9000,Karnataka,Garlic
+21/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,13000,5000,9000,Karnataka,Garlic
+05/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,16000,7000,12000,Karnataka,Garlic
+22/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,20000,Karnataka,Garlic
+25/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,20000,Karnataka,Garlic
+11/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+29/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+17/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4000,6000,Karnataka,Garlic
+30/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+06/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+15/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,6250,Karnataka,Garlic
+15/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+02/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+05/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+13/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+20/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+28/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+29/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+09/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+18/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,9000,4700,6850,Karnataka,Garlic
+21/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,9000,4700,6850,Karnataka,Garlic
+23/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+26/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+17/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+19/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+21/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+31/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+02/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+07/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+08/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+19/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+28/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+09/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,13000,7000,10000,Karnataka,Garlic
+17/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+19/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+25/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+30/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,2500,1500,2000,Karnataka,Garlic
+08/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2500,1500,2000,Karnataka,Garlic
+13/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+14/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+21/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+01/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+02/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+23/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+28/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+04/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+12/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,10000,Karnataka,Garlic
+16/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+18/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,14000,7000,10000,Karnataka,Garlic
+24/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,14000,7000,10000,Karnataka,Garlic
+14/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+16/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+27/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,11000,5000,9000,Karnataka,Garlic
+04/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+14/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,7500,Karnataka,Garlic
+15/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,7500,Karnataka,Garlic
+22/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4500,5500,Karnataka,Garlic
+19/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4500,Karnataka,Garlic
+21/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4500,Karnataka,Garlic
+25/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+27/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+28/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+05/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+10/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+19/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+26/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+27/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+29/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+31/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+03/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+19/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+21/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+29/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5200,4500,4800,Karnataka,Garlic
+01/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5200,4500,4800,Karnataka,Garlic
+04/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4200,4600,Karnataka,Garlic
+05/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4200,4600,Karnataka,Garlic
+06/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4200,4600,Karnataka,Garlic
+02/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+07/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+09/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,3000,3750,Karnataka,Garlic
+10/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,3000,3750,Karnataka,Garlic
+08/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+13/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+14/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+15/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+16/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+22/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+25/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+27/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2300,3300,Karnataka,Garlic
+28/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2300,3300,Karnataka,Garlic
+03/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2300,3300,Karnataka,Garlic
+16/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+17/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+31/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+03/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+09/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+13/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+04/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+11/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+13/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+21/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+23/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+27/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+30/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+15/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,7500,9750,Karnataka,Garlic
+16/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,7500,9750,Karnataka,Garlic
+19/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+08/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+17/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+26/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12500,9000,10750,Karnataka,Garlic
+27/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12500,9000,10750,Karnataka,Garlic
+03/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+14/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,30000,15000,28000,Karnataka,Garlic
+17/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,30000,15000,28000,Karnataka,Garlic
+19/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,18000,8000,13000,Karnataka,Garlic
+05/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,14000,6000,10000,Karnataka,Garlic
+18/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,13000,5000,9000,Karnataka,Garlic
+22/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+15/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,16000,7000,12000,Karnataka,Garlic
+19/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,20000,8000,16000,Karnataka,Garlic
+23/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,20000,Karnataka,Garlic
+29/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,20000,Karnataka,Garlic
+30/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,20000,Karnataka,Garlic
+07/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,10000,16000,Karnataka,Garlic
+07/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,17000,Karnataka,Garlic
+26/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,17000,Karnataka,Garlic
+27/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,17000,Karnataka,Garlic
+29/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,17000,Karnataka,Garlic
+01/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,10000,20000,Karnataka,Garlic
+05/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,20000,Karnataka,Garlic
+06/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,20000,Karnataka,Garlic
+15/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,20000,Karnataka,Garlic
+19/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,12000,18000,Karnataka,Garlic
+20/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,12000,18000,Karnataka,Garlic
+22/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,12000,20000,Karnataka,Garlic
+26/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,11000,20000,Karnataka,Garlic
+06/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,24000,12000,18000,Karnataka,Garlic
+17/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,14000,21000,Karnataka,Garlic
+03/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,11000,20000,Karnataka,Garlic
+09/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,12000,18500,Karnataka,Garlic
+02/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+03/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+11/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+21/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+25/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+27/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+01/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+02/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+06/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+13/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+23/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+06/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+08/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+09/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+18/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+21/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+24/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+31/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+05/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+10/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+15/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+21/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+29/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+02/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+12/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+16/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+18/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+23/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+26/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+29/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+13/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,12000,10000,11000,Karnataka,Garlic
+17/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+20/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+21/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+20/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+26/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+01/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+04/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+19/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+23/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,14000,12000,13000,Karnataka,Garlic
+05/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+12/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,17000,16000,16500,Karnataka,Garlic
+15/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,17000,16000,16500,Karnataka,Garlic
+04/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+05/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+09/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+16/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+26/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+06/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+07/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+08/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+18/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,15000,16500,Karnataka,Garlic
+29/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+02/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+14/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+22/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,20000,19000,19500,Karnataka,Garlic
+26/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,28000,24000,26000,Karnataka,Garlic
+30/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,28000,24000,26000,Karnataka,Garlic
+30/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,19000,30000,Karnataka,Garlic
+15/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,16000,23000,Karnataka,Garlic
+01/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,16000,23000,Karnataka,Garlic
+16/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,16000,23000,Karnataka,Garlic
+02/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,20000,8000,16000,Karnataka,Garlic
+08/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,10000,16000,Karnataka,Garlic
+22/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,7500,17000,Karnataka,Garlic
+31/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,8000,17000,Karnataka,Garlic
+08/11/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,19000,30000,Karnataka,Garlic
+09/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,17000,26000,Karnataka,Garlic
+11/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,17000,26000,Karnataka,Garlic
+12/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,17000,26000,Karnataka,Garlic
+04/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,26000,12000,19000,Karnataka,Garlic
+15/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,25000,10000,18000,Karnataka,Garlic
+02/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,26000,12000,19000,Karnataka,Garlic
+30/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,11000,4500,8000,Karnataka,Garlic
+14/02/2025,Garlic,25,Bangalore,FAQ,Bangalore,12000,4000,9000,Karnataka,Garlic
+15/02/2025,Garlic,25,Bangalore,FAQ,Bangalore,12000,4000,9000,Karnataka,Garlic
+18/02/2025,Garlic,25,Bangalore,FAQ,Bangalore,8000,3000,5500,Karnataka,Garlic
+19/02/2025,Garlic,25,Bangalore,FAQ,Bangalore,8000,3000,5500,Karnataka,Garlic
+02/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+06/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+17/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3000,1800,2400,Karnataka,Garlic
+01/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+05/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+27/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+01/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+05/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+06/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+08/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+09/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+17/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+04/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+09/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+10/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+07/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+09/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+10/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+22/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+29/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+02/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+26/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+28/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+30/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+02/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+05/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+19/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+20/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+23/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+24/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+28/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+08/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+21/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+23/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+03/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+15/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+18/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+29/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+01/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+04/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+06/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+25/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+30/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+02/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+09/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+17/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+28/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+06/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+28/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+02/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+20/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+07/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+10/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+11/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+13/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+15/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+19/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+02/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,10000,12500,Karnataka,Garlic
+04/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,10000,12500,Karnataka,Garlic
+05/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,10000,12500,Karnataka,Garlic
+07/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,10000,12500,Karnataka,Garlic
+11/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,10000,12500,Karnataka,Garlic
+13/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+19/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+23/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+07/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,9500,11000,Karnataka,Garlic
+18/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+21/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,19000,5000,12000,Karnataka,Garlic
+24/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8500,10250,Karnataka,Garlic
+27/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,7000,8500,Karnataka,Garlic
+30/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,9000,10000,Karnataka,Garlic
+04/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+05/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+16/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+19/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+20/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+21/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+06/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8800,9400,Karnataka,Garlic
+15/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,8000,9250,Karnataka,Garlic
+19/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,8500,9500,Karnataka,Garlic
+20/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10100,8900,9500,Karnataka,Garlic
+23/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,9800,10150,Karnataka,Garlic
+29/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,9800,10150,Karnataka,Garlic
+04/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,7000,8500,Karnataka,Garlic
+07/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,9500,7500,8500,Karnataka,Garlic
+09/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,8000,9250,Karnataka,Garlic
+10/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,9500,7500,8500,Karnataka,Garlic
+13/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,9500,7500,8500,Karnataka,Garlic
+27/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,8500,10500,Karnataka,Garlic
+29/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,7500,10000,Karnataka,Garlic
+03/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+06/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,9000,11500,Karnataka,Garlic
+18/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,8000,9500,Karnataka,Garlic
+05/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+09/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,10000,10500,Karnataka,Garlic
+19/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+25/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+05/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+08/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+16/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+19/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+21/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+28/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+02/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+20/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+21/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+04/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+08/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+09/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+10/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+08/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+16/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+30/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+05/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+08/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+12/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+18/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+05/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+16/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+05/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,3000,5500,Karnataka,Garlic
+06/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,3000,5500,Karnataka,Garlic
+07/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,600,650,Karnataka,Garlic
+16/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,600,650,Karnataka,Garlic
+08/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,400,700,Karnataka,Garlic
+23/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+06/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,450,700,Karnataka,Garlic
+12/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,350,625,Karnataka,Garlic
+13/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,400,625,Karnataka,Garlic
+16/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+19/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+24/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+31/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+01/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+08/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,350,600,Karnataka,Garlic
+14/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,350,600,Karnataka,Garlic
+16/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+23/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+29/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,300,550,Karnataka,Garlic
+01/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,300,550,Karnataka,Garlic
+21/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,40,650,Karnataka,Garlic
+15/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,3500,5750,Karnataka,Garlic
+16/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,3500,5750,Karnataka,Garlic
+23/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,4000,6500,Karnataka,Garlic
+30/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,3000,5500,Karnataka,Garlic
+01/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,7000,3000,5000,Karnataka,Garlic
+02/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,7000,3500,5250,Karnataka,Garlic
+03/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,7000,3000,5000,Karnataka,Garlic
+04/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,8500,4000,6250,Karnataka,Garlic
+06/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,4000,6000,Karnataka,Garlic
+14/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,4000,6500,Karnataka,Garlic
+15/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,3500,6250,Karnataka,Garlic
+16/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,4000,6500,Karnataka,Garlic
+24/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,6000,2500,4250,Karnataka,Garlic
+31/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+02/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+03/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+09/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+21/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+31/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,2500,1500,2000,Karnataka,Garlic
+11/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+20/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+25/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+28/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+19/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+27/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+09/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+10/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+15/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+23/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+24/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+27/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+04/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+09/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+10/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+16/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4000,6000,Karnataka,Garlic
+29/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+04/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+13/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,6250,Karnataka,Garlic
+21/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,6250,Karnataka,Garlic
+25/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4500,6250,Karnataka,Garlic
+22/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+24/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+08/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+27/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+31/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+06/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+11/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+12/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+27/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+30/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+05/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+09/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,10100,5600,7850,Karnataka,Garlic
+16/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+28/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+04/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+05/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+11/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+12/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+16/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+22/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+27/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+29/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+04/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,13000,7000,10000,Karnataka,Garlic
+11/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,18000,13000,15500,Karnataka,Garlic
+16/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+21/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+30/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+31/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+05/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+07/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+31/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+08/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+10/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+11/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+15/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+19/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+02/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+16/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+23/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+24/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+30/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+31/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,8500,7000,7750,Karnataka,Garlic
+08/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+26/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+29/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+04/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+10/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+12/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+17/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+21/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+31/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+04/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+07/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+08/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+21/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+24/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+28/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+06/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5000,5750,Karnataka,Garlic
+08/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+14/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+18/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+27/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+06/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+12/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+12/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6500,6750,Karnataka,Garlic
+17/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6500,6750,Karnataka,Garlic
+23/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+11/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+20/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+27/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+31/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+02/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+05/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+24/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+08/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+09/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+23/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+31/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+22/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,20000,10000,15000,Karnataka,Garlic
+27/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,20000,10000,15000,Karnataka,Garlic
+16/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,25000,10000,18000,Karnataka,Garlic
+23/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,20000,10000,15000,Karnataka,Garlic
+29/01/2025,Garlic,25,Bangalore,FAQ,Bangalore,20000,10000,15000,Karnataka,Garlic
+25/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,19000,30000,Karnataka,Garlic
+20/04/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+02/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+03/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,6000,4000,5000,Karnataka,Garlic
+23/05/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+12/06/2019,Garlic,25,Bangalore,FAQ,Bangalore,8000,4800,6400,Karnataka,Garlic
+16/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+18/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+19/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+20/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+23/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+31/07/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,7000,Karnataka,Garlic
+01/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+06/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+07/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+16/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+19/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+21/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+26/08/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+04/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+05/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,8200,4700,6450,Karnataka,Garlic
+16/09/2019,Garlic,25,Bangalore,FAQ,Bangalore,9000,4700,6850,Karnataka,Garlic
+15/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+22/10/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+13/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+18/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+20/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+25/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+26/11/2019,Garlic,25,Bangalore,FAQ,Bangalore,12000,6500,9250,Karnataka,Garlic
+02/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,13000,7000,10000,Karnataka,Garlic
+03/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,13000,7000,10000,Karnataka,Garlic
+06/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,13000,7000,10000,Karnataka,Garlic
+20/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+23/12/2019,Garlic,25,Bangalore,FAQ,Bangalore,14000,10000,12000,Karnataka,Garlic
+29/01/2019,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+04/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2500,1500,2000,Karnataka,Garlic
+12/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+16/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+18/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+26/02/2019,Garlic,25,Bangalore,FAQ,Bangalore,2300,1200,1750,Karnataka,Garlic
+06/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+11/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+13/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+14/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+20/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+22/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+25/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+29/03/2019,Garlic,25,Bangalore,FAQ,Bangalore,5500,3000,4250,Karnataka,Garlic
+01/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+07/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,14000,8000,11000,Karnataka,Garlic
+23/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,9000,12000,Karnataka,Garlic
+27/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,9000,12000,Karnataka,Garlic
+28/01/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,9000,12000,Karnataka,Garlic
+24/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+25/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+26/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,12000,13500,Karnataka,Garlic
+29/02/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,10000,12500,Karnataka,Garlic
+17/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+18/03/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+03/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,9500,11000,Karnataka,Garlic
+04/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,9500,11000,Karnataka,Garlic
+09/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,12500,9500,11000,Karnataka,Garlic
+20/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,19000,5000,12000,Karnataka,Garlic
+23/04/2020,Garlic,25,Bangalore,FAQ,Bangalore,15000,8500,11750,Karnataka,Garlic
+06/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,8500,9750,Karnataka,Garlic
+12/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+18/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,9500,9750,Karnataka,Garlic
+27/05/2020,Garlic,25,Bangalore,FAQ,Bangalore,8500,8000,8250,Karnataka,Garlic
+05/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,8800,9650,Karnataka,Garlic
+08/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,8000,6000,7000,Karnataka,Garlic
+09/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,8000,6000,7000,Karnataka,Garlic
+16/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,9000,9750,Karnataka,Garlic
+18/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,8500,9750,Karnataka,Garlic
+25/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,9800,10150,Karnataka,Garlic
+30/06/2020,Garlic,25,Bangalore,FAQ,Bangalore,10500,9800,10150,Karnataka,Garlic
+06/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+23/07/2020,Garlic,25,Bangalore,FAQ,Bangalore,11000,8000,9500,Karnataka,Garlic
+27/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+31/08/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+18/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+29/09/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+07/10/2020,Garlic,25,Bangalore,FAQ,Bangalore,10000,8000,9000,Karnataka,Garlic
+06/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+07/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+12/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+23/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+26/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+27/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+30/11/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+07/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+16/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+19/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+21/12/2020,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+02/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,9600,10800,Karnataka,Garlic
+04/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,5000,9000,Karnataka,Garlic
+19/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,14000,7000,10000,Karnataka,Garlic
+25/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+30/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+31/01/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+06/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,9800,Karnataka,Garlic
+09/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,13000,6000,10500,Karnataka,Garlic
+23/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+28/02/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+01/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+08/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,10000,5500,8500,Karnataka,Garlic
+20/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,4500,5500,Karnataka,Garlic
+25/03/2017,Garlic,25,Bangalore,FAQ,Bangalore,6000,3000,4500,Karnataka,Garlic
+07/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+13/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4000,Karnataka,Garlic
+26/04/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+03/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+06/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+09/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+12/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+15/05/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3000,4200,Karnataka,Garlic
+08/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+27/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+28/06/2017,Garlic,25,Bangalore,FAQ,Bangalore,5200,4500,4800,Karnataka,Garlic
+13/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4200,4600,Karnataka,Garlic
+15/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+20/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+21/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+22/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+24/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+27/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+29/07/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+03/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,5000,3500,4250,Karnataka,Garlic
+08/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,3000,3750,Karnataka,Garlic
+16/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+18/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+21/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+23/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+26/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+29/08/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2000,3250,Karnataka,Garlic
+06/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+21/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4800,2200,3500,Karnataka,Garlic
+26/09/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+06/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2300,3300,Karnataka,Garlic
+09/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2300,3300,Karnataka,Garlic
+13/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+21/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+30/10/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+04/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+07/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+22/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4300,2500,3400,Karnataka,Garlic
+30/11/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+01/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+06/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+14/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4200,2500,3350,Karnataka,Garlic
+15/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+19/12/2017,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+02/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+04/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+13/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+18/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+27/01/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+25/02/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+01/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+04/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+08/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+10/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+18/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,12000,8000,10000,Karnataka,Garlic
+23/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,5000,2000,3500,Karnataka,Garlic
+26/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,600,500,550,Karnataka,Garlic
+29/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,600,500,550,Karnataka,Garlic
+30/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,600,500,550,Karnataka,Garlic
+31/03/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,600,650,Karnataka,Garlic
+01/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,600,650,Karnataka,Garlic
+23/04/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,700,750,Karnataka,Garlic
+22/06/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,450,725,Karnataka,Garlic
+13/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,300,600,Karnataka,Garlic
+20/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+29/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+30/07/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,400,625,Karnataka,Garlic
+03/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,400,675,Karnataka,Garlic
+07/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,400,675,Karnataka,Garlic
+21/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,400,675,Karnataka,Garlic
+30/08/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+02/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,300,575,Karnataka,Garlic
+24/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,400,600,Karnataka,Garlic
+28/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,450,675,Karnataka,Garlic
+30/09/2021,Garlic,25,Bangalore,FAQ,Bangalore,800,300,550,Karnataka,Garlic
+13/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,850,350,600,Karnataka,Garlic
+16/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+22/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,950,450,700,Karnataka,Garlic
+27/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+30/10/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+06/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,900,400,650,Karnataka,Garlic
+09/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,1000,400,700,Karnataka,Garlic
+11/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,700,300,500,Karnataka,Garlic
+17/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,3500,5750,Karnataka,Garlic
+20/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,8500,4000,6250,Karnataka,Garlic
+25/11/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,4500,6750,Karnataka,Garlic
+07/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,4000,6000,Karnataka,Garlic
+10/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,9000,4000,6500,Karnataka,Garlic
+20/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,8000,3000,5500,Karnataka,Garlic
+30/12/2021,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+24/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,8000,16000,Karnataka,Garlic
+21/06/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,8000,16000,Karnataka,Garlic
+21/05/2024,Garlic,25,Bangalore,FAQ,Bangalore,22000,7500,17000,Karnataka,Garlic
+11/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+12/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+14/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+17/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+18/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+24/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+29/01/2022,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+02/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+21/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+23/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+24/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+25/02/2022,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+14/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+18/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+19/03/2022,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+04/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,8500,7000,7750,Karnataka,Garlic
+05/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,8500,7000,7750,Karnataka,Garlic
+07/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,8500,7500,8000,Karnataka,Garlic
+20/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6000,6750,Karnataka,Garlic
+25/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+27/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+28/04/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+16/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+19/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+20/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,5000,4000,4500,Karnataka,Garlic
+23/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+24/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+25/05/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+06/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+13/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+23/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+30/06/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+11/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,7500,6500,7000,Karnataka,Garlic
+12/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+13/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+21/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+26/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+28/07/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+03/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+10/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+25/08/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+03/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+08/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6500,6750,Karnataka,Garlic
+20/09/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6500,6750,Karnataka,Garlic
+03/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+10/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+12/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+17/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+28/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+29/10/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4500,5000,Karnataka,Garlic
+08/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+09/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5500,6000,Karnataka,Garlic
+28/11/2022,Garlic,25,Bangalore,FAQ,Bangalore,6500,5000,5750,Karnataka,Garlic
+07/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+15/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,5500,4000,4750,Karnataka,Garlic
+22/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+30/12/2022,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+02/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,13000,25000,Karnataka,Garlic
+23/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,30000,15000,25000,Karnataka,Garlic
+30/01/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,20000,26000,Karnataka,Garlic
+01/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,20000,26000,Karnataka,Garlic
+15/02/2024,Garlic,25,Bangalore,FAQ,Bangalore,30000,15000,28000,Karnataka,Garlic
+11/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,14000,6000,10000,Karnataka,Garlic
+13/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,13000,5000,9000,Karnataka,Garlic
+20/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,13000,5000,9000,Karnataka,Garlic
+26/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+27/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+30/03/2024,Garlic,25,Bangalore,FAQ,Bangalore,12000,6000,9000,Karnataka,Garlic
+18/04/2024,Garlic,25,Bangalore,FAQ,Bangalore,18000,7000,15000,Karnataka,Garlic
+01/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+10/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,4500,2200,3350,Karnataka,Garlic
+22/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+29/01/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+06/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+08/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3400,1800,2600,Karnataka,Garlic
+23/02/2018,Garlic,25,Bangalore,FAQ,Bangalore,3800,1800,2800,Karnataka,Garlic
+15/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+21/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+22/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+23/03/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+03/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,1800,2850,Karnataka,Garlic
+12/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+17/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+28/04/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+03/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+11/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+15/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+19/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+23/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+25/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+26/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+30/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+31/05/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+01/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+12/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+13/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+14/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+18/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+19/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+20/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+25/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+29/06/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+18/07/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2200,3050,Karnataka,Garlic
+16/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+27/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+31/08/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+01/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+07/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+11/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+12/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+17/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+24/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+26/09/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+03/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3900,2000,2950,Karnataka,Garlic
+12/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+17/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+29/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+31/10/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+07/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+13/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+19/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+20/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+22/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2200,2700,Karnataka,Garlic
+23/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2200,2700,Karnataka,Garlic
+27/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+29/11/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+05/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+10/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+17/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+20/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+26/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+27/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+31/12/2018,Garlic,25,Bangalore,FAQ,Bangalore,3200,2000,2600,Karnataka,Garlic
+11/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+14/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,7000,9500,Karnataka,Garlic
+18/11/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,7500,9750,Karnataka,Garlic
+20/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12000,9000,10500,Karnataka,Garlic
+21/12/2016,Garlic,25,Bangalore,FAQ,Bangalore,12500,9000,10750,Karnataka,Garlic
+07/10/2024,Garlic,25,Bangalore,FAQ,Bangalore,31000,16000,23000,Karnataka,Garlic
+07/11/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,19000,30000,Karnataka,Garlic
+20/12/2024,Garlic,25,Bangalore,FAQ,Bangalore,26000,12000,19000,Karnataka,Garlic
+02/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,10000,20000,Karnataka,Garlic
+04/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,20000,Karnataka,Garlic
+08/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,23000,9000,20000,Karnataka,Garlic
+23/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,12000,20000,Karnataka,Garlic
+29/07/2024,Garlic,25,Bangalore,FAQ,Bangalore,25000,11000,20000,Karnataka,Garlic
+13/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,14000,21000,Karnataka,Garlic
+19/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,27000,14000,21000,Karnataka,Garlic
+29/08/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,17000,26000,Karnataka,Garlic
+06/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+10/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+16/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+18/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+19/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+24/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+30/01/2023,Garlic,25,Bangalore,FAQ,Bangalore,7000,6000,6500,Karnataka,Garlic
+17/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+20/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+22/02/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+03/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,6000,5000,5500,Karnataka,Garlic
+16/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+17/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+29/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+30/03/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+01/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+17/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+26/04/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+03/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+04/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+17/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,8000,7000,7500,Karnataka,Garlic
+20/05/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+02/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+03/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+07/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+08/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,9000,8000,8500,Karnataka,Garlic
+22/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+27/06/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+05/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+07/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+12/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+18/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+24/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,10000,9000,9500,Karnataka,Garlic
+28/07/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+02/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+03/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+05/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+07/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+09/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,15000,14000,14500,Karnataka,Garlic
+11/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+22/08/2023,Garlic,25,Bangalore,FAQ,Bangalore,14000,12000,13000,Karnataka,Garlic
+19/09/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,14000,15000,Karnataka,Garlic
+07/10/2023,Garlic,25,Bangalore,FAQ,Bangalore,16000,15000,15500,Karnataka,Garlic
+15/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,15000,16500,Karnataka,Garlic
+20/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,15000,16500,Karnataka,Garlic
+27/11/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+06/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+08/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+15/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,18000,11000,16500,Karnataka,Garlic
+20/12/2023,Garlic,25,Bangalore,FAQ,Bangalore,20000,19000,19500,Karnataka,Garlic
+13/09/2024,Garlic,25,Bangalore,FAQ,Bangalore,35000,17000,26000,Karnataka,Garlic
+18/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,15000,4000,9000,Karnataka,Garlic
+20/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,15000,4000,9000,Karnataka,Garlic
+27/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,18000,4000,10000,Karnataka,Garlic
+28/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,16000,4000,9000,Karnataka,Garlic
+11/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+07/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+14/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+20/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,18000,4000,10000,Karnataka,Garlic
+23/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,15000,4000,10000,Karnataka,Garlic
+25/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,15000,4000,10000,Karnataka,Garlic
+21/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,18000,4000,10000,Karnataka,Garlic
+02/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,16000,4000,9000,Karnataka,Garlic
+08/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+16/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+22/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,18000,4000,10000,Karnataka,Garlic
+18/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+30/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,16000,4000,9000,Karnataka,Garlic
+04/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,16000,4000,10000,Karnataka,Garlic
+12/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+15/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+23/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,18000,4000,10000,Karnataka,Garlic
+19/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,18000,4000,10000,Karnataka,Garlic
+25/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,18000,4000,10000,Karnataka,Garlic
+24/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,15000,4000,10000,Karnataka,Garlic
+29/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,16000,4000,10000,Karnataka,Garlic
+06/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+05/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+09/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+26/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,18000,4000,10000,Karnataka,Garlic
+13/05/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,17000,4000,11000,Karnataka,Garlic
+17/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,16000,4000,10000,Karnataka,Garlic
+21/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,15000,4000,10000,Karnataka,Garlic
+22/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,15000,4000,10000,Karnataka,Garlic
+27/04/2026,Garlic,25,Bangalore,Medium,Bangalore APMC,16000,4000,9000,Karnataka,Garlic
+16/08/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,25000,20000,22000,Karnataka,Other
+09/09/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,36000,30000,33000,Karnataka,Other
+12/09/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,38000,30000,34000,Karnataka,Other
+13/09/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,35000,30000,32500,Karnataka,Other
+28/06/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,14000,10000,12000,Karnataka,Other
+21/05/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,13000,Karnataka,Other
+24/05/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,13000,Karnataka,Other
+06/02/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,35000,30000,32000,Karnataka,Other
+21/03/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,12500,Karnataka,Other
+18/04/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,12500,Karnataka,Other
+02/03/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+25/03/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+03/05/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+04/06/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8500,Karnataka,Other
+11/06/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+14/07/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+18/08/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+22/09/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+23/03/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,3000,4000,Karnataka,Other
+07/06/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+08/06/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+05/07/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+17/11/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,4000,5000,Karnataka,Other
+06/12/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,3000,2000,2500,Karnataka,Other
+25/10/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,30000,24000,27000,Karnataka,Other
+04/10/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,36000,30000,33000,Karnataka,Other
+05/10/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,36000,30000,33000,Karnataka,Other
+25/11/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,35000,25000,30000,Karnataka,Other
+03/12/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,36000,30000,33000,Karnataka,Other
+04/12/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,36000,30000,33000,Karnataka,Other
+07/12/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,35000,30000,33000,Karnataka,Other
+09/12/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,40000,30000,36000,Karnataka,Other
+16/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,9500,Karnataka,Other
+26/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+30/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+08/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8500,Karnataka,Other
+12/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8000,Karnataka,Other
+14/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,10000,10000,Karnataka,Other
+19/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,8500,Karnataka,Other
+20/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,8500,Karnataka,Other
+25/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9500,Karnataka,Other
+29/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9500,Karnataka,Other
+10/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9500,Karnataka,Other
+18/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9500,Karnataka,Other
+16/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8500,Karnataka,Other
+20/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+28/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6000,Karnataka,Other
+03/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+27/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+23/09/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+03/10/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7500,9000,Karnataka,Other
+14/10/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+21/12/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+07/01/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,4000,3000,3500,Karnataka,Other
+23/01/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+08/02/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+16/02/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+23/02/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+24/05/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+21/06/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,6000,7000,Karnataka,Other
+26/06/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,6000,7000,Karnataka,Other
+20/07/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,10000,11000,Karnataka,Other
+24/07/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,10000,11000,Karnataka,Other
+11/10/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,14000,12000,13000,Karnataka,Other
+02/11/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+28/11/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,18000,14000,16000,Karnataka,Other
+18/12/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,18000,15000,16500,Karnataka,Other
+22/01/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+15/02/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+25/02/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,6000,7000,Karnataka,Other
+20/05/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+02/06/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+14/06/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+07/07/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+04/08/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+17/08/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+28/09/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8500,Karnataka,Other
+20/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+24/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+28/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+01/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+02/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+07/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+15/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+21/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9000,Karnataka,Other
+22/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+23/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+30/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9000,Karnataka,Other
+03/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9500,Karnataka,Other
+16/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+21/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+30/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6200,Karnataka,Other
+04/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+31/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,9500,Karnataka,Other
+04/09/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+07/09/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+10/09/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+17/10/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+22/10/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+02/11/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+23/11/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+22/12/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+06/12/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,35000,30000,32000,Karnataka,Other
+01/08/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,18000,14000,16000,Karnataka,Other
+19/10/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,30000,25000,27500,Karnataka,Other
+02/09/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,25000,20000,22000,Karnataka,Other
+26/09/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,32000,25000,28500,Karnataka,Other
+26/02/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,20000,15000,18000,Karnataka,Other
+20/05/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,12500,Karnataka,Other
+24/06/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,14000,10000,12000,Karnataka,Other
+04/07/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,12500,Karnataka,Other
+08/07/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,16000,10000,13000,Karnataka,Other
+09/07/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,16000,10000,13000,Karnataka,Other
+26/04/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,3000,4000,Karnataka,Other
+28/04/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,3000,4000,Karnataka,Other
+24/05/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+20/07/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+02/08/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,7000,Karnataka,Other
+02/11/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+24/11/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+08/12/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+17/01/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+01/04/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5500,4500,5000,Karnataka,Other
+24/04/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+30/05/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+02/06/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+12/06/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,6000,7000,Karnataka,Other
+03/07/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,9000,7000,8000,Karnataka,Other
+26/12/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,20000,15000,18000,Karnataka,Other
+07/03/2025,Garlic,25,Bangalore,FAQ,Doddaballa Pur,14000,10000,12000,Karnataka,Other
+18/05/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+20/05/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+31/05/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+04/06/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+16/06/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+22/06/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5600,Karnataka,Other
+13/07/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+27/09/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+06/10/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+09/11/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+15/11/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,4000,5000,Karnataka,Other
+23/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+04/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+10/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8500,Karnataka,Other
+18/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+15/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+17/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9500,Karnataka,Other
+20/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+01/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8000,Karnataka,Other
+04/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8500,Karnataka,Other
+08/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+10/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+12/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+28/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,9500,Karnataka,Other
+09/09/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10500,Karnataka,Other
+14/09/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+21/09/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+16/10/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+11/12/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+23/12/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+29/04/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+07/05/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+13/05/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+18/05/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+15/06/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+27/07/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+23/08/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+16/01/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+01/02/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+18/03/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+23/03/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+05/04/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+10/07/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,10000,11000,Karnataka,Other
+01/08/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,13000,Karnataka,Other
+10/07/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,16000,10000,13000,Karnataka,Other
+20/01/2025,Garlic,25,Bangalore,FAQ,Doddaballa Pur,35000,2800,32500,Karnataka,Other
+30/12/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,40000,28000,35000,Karnataka,Other
+04/11/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,30000,25000,27500,Karnataka,Other
+05/03/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,20000,15000,17000,Karnataka,Other
+03/04/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,12500,Karnataka,Other
+19/12/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,40000,30000,35000,Karnataka,Other
+10/01/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,20000,15000,18000,Karnataka,Other
+04/04/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,12000,Karnataka,Other
+20/04/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,12500,Karnataka,Other
+05/06/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,10000,11000,Karnataka,Other
+06/06/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,10000,11000,Karnataka,Other
+03/01/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,4500,3000,3500,Karnataka,Other
+13/02/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+11/05/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+16/10/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,14000,12000,13000,Karnataka,Other
+30/12/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,24000,18000,20000,Karnataka,Other
+03/10/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,30000,22000,27000,Karnataka,Other
+18/10/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,31000,21000,26000,Karnataka,Other
+31/05/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,16000,12000,14000,Karnataka,Other
+05/11/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,30000,25000,27500,Karnataka,Other
+06/11/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,30000,25000,27500,Karnataka,Other
+07/11/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,30000,24000,27000,Karnataka,Other
+10/09/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,36000,30000,33000,Karnataka,Other
+23/09/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,35000,30000,32500,Karnataka,Other
+24/09/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,30000,20000,25000,Karnataka,Other
+13/01/2025,Garlic,25,Bangalore,FAQ,Doddaballa Pur,40000,28000,35600,Karnataka,Other
+31/01/2025,Garlic,25,Bangalore,Ref grade-1,Doddaballa Pur,22000,18000,20000,Karnataka,Other
+27/01/2025,Garlic,25,Bangalore,FAQ,Doddaballa Pur,28000,20000,25000,Karnataka,Other
+17/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+19/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10500,Karnataka,Other
+21/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+25/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+09/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8000,Karnataka,Other
+11/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8500,Karnataka,Other
+13/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8500,Karnataka,Other
+26/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9000,Karnataka,Other
+01/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+02/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9000,Karnataka,Other
+05/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+08/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+09/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+29/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,7000,8500,Karnataka,Other
+23/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+26/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+29/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,9500,Karnataka,Other
+03/09/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,9500,Karnataka,Other
+22/09/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+25/09/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+05/10/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+07/10/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+30/11/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+18/12/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+24/12/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+16/01/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+18/01/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+03/02/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+09/02/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,9000,Karnataka,Other
+23/03/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+06/05/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+27/05/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,8000,Karnataka,Other
+22/06/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+02/07/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+07/09/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+14/09/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+06/04/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,3000,4000,Karnataka,Other
+11/05/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,4000,3000,3500,Karnataka,Other
+20/06/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+30/06/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+18/07/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,7000,Karnataka,Other
+03/09/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,2500,1500,2000,Karnataka,Other
+22/09/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+23/09/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+04/11/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+14/11/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,4000,5000,Karnataka,Other
+19/11/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,4000,5000,Karnataka,Other
+03/12/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,4000,3000,3500,Karnataka,Other
+15/12/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,3000,4000,Karnataka,Other
+18/02/2025,Garlic,25,Bangalore,FAQ,Doddaballa Pur,20000,15000,17000,Karnataka,Other
+24/10/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,30000,23000,26500,Karnataka,Other
+22/10/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,30000,25000,27500,Karnataka,Other
+22/04/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+03/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+05/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+06/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+16/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+17/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+28/05/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,10000,Karnataka,Other
+04/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9000,Karnataka,Other
+06/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9500,Karnataka,Other
+11/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9000,Karnataka,Other
+12/06/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,7000,9500,Karnataka,Other
+07/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,7500,Karnataka,Other
+29/07/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6000,Karnataka,Other
+06/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+07/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,7000,Karnataka,Other
+10/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+14/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6000,Karnataka,Other
+21/08/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,6500,Karnataka,Other
+26/09/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9100,Karnataka,Other
+09/10/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+20/10/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+21/10/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+18/11/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+16/12/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+19/12/2020,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+21/01/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,8000,10000,Karnataka,Other
+11/02/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,6000,9000,Karnataka,Other
+18/06/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+24/06/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+29/06/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+23/07/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+11/08/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+04/09/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+18/09/2021,Garlic,25,Bangalore,FAQ,Doddaballa Pur,10000,8000,9000,Karnataka,Other
+22/05/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,12500,Karnataka,Other
+28/03/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+31/03/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+16/04/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,3000,4000,Karnataka,Other
+13/06/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+14/06/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,6000,5000,5500,Karnataka,Other
+04/08/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,8000,5000,7000,Karnataka,Other
+28/11/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+20/12/2022,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+09/02/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,38000,30000,34000,Karnataka,Other
+19/04/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,12500,Karnataka,Other
+23/04/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,12500,Karnataka,Other
+07/04/2025,Garlic,25,Bangalore,FAQ,Doddaballa Pur,14000,10000,12000,Karnataka,Other
+20/11/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,35000,25000,30000,Karnataka,Other
+19/11/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,36000,30000,33000,Karnataka,Other
+20/12/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,40000,30000,35000,Karnataka,Other
+11/07/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,16000,10000,13000,Karnataka,Other
+26/07/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,16000,10000,13000,Karnataka,Other
+29/07/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,20000,15000,17500,Karnataka,Other
+17/08/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,24000,20000,22000,Karnataka,Other
+01/03/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,5000,4000,4500,Karnataka,Other
+06/06/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,7000,5000,6000,Karnataka,Other
+18/07/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,12000,10000,11000,Karnataka,Other
+28/07/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,14000,10000,12000,Karnataka,Other
+19/08/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,16000,10000,13250,Karnataka,Other
+21/08/2023,Garlic,25,Bangalore,FAQ,Doddaballa Pur,15000,10000,12500,Karnataka,Other
+19/09/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,38000,30000,35000,Karnataka,Other
+21/09/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,36000,30000,33000,Karnataka,Other
+27/09/2024,Garlic,25,Bangalore,FAQ,Doddaballa Pur,35000,25000,30000,Karnataka,Other
+23/04/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,16000,12000,14000,Karnataka,Other
+18/05/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,16000,12000,14000,Karnataka,Other
+21/04/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,14000,10000,12000,Karnataka,Other
+24/04/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,16000,12000,14000,Karnataka,Other
+27/04/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,15000,10000,12500,Karnataka,Other
+16/05/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,16000,12000,14000,Karnataka,Other
+12/05/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,16000,12000,14000,Karnataka,Other
+19/05/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,16000,12000,14000,Karnataka,Other
+04/05/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,12500,10000,11500,Karnataka,Other
+26/05/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,16000,12000,14500,Karnataka,Other
+17/04/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,12000,10000,11000,Karnataka,Other
+02/05/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,16000,10000,13000,Karnataka,Other
+07/05/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,15000,10000,13000,Karnataka,Other
+11/05/2026,Garlic,25,Bangalore,Medium,Doddaballa Pur APMC,15000,10000,12500,Karnataka,Other

@@ -1,0 +1,459 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+30/07/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,3000,3000,3000,Karnataka,Tomato
+29/07/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,3000,3000,3000,Karnataka,Tomato
+01/09/2026,Tomato,78,Mysuru,Local,Hunsur APMC,1082,1082,1082,Karnataka,Tomato
+11/09/2026,Tomato,78,Mysuru,Local,Hunsur APMC,2480,2480,2480,Karnataka,Tomato
+18/09/2026,Tomato,78,Mysuru,Local,Hunsur APMC,1666,1666,1666,Karnataka,Tomato
+29/09/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,3000,2500,3000,Karnataka,Tomato
+30/10/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,2380,2380,2380,Karnataka,Tomato
+04/11/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,2400,1666,2400,Karnataka,Tomato
+11/08/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,1212,1212,1212,Karnataka,Tomato
+28/08/2026,Tomato,78,Mysuru,Local,Hunsur APMC,1200,1200,1200,Karnataka,Tomato
+18/07/2026,Tomato,78,Mysuru,Local,Hunsur APMC,1875,1875,1875,Karnataka,Tomato
+03/10/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,2380,1666,2380,Karnataka,Tomato
+08/10/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,2975,2975,2975,Karnataka,Tomato
+06/11/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,3332,2000,3332,Karnataka,Tomato
+13/11/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,2000,2000,2000,Karnataka,Tomato
+27/07/2026,Tomato,78,Mysuru,Local,Hunsur APMC,2000,2000,2000,Karnataka,Tomato
+21/08/2026,Tomato,78,Mysuru,Local,Hunsur APMC,2075,2075,2075,Karnataka,Tomato
+23/09/2026,Tomato,78,Mysuru,Local,Hunsur APMC,2000,2000,2000,Karnataka,Tomato
+22/09/2026,Tomato,78,Mysuru,Local,Hunsur APMC,2000,1500,2000,Karnataka,Tomato
+08/09/2026,Tomato,78,Mysuru,Local,Hunsur APMC,2000,1500,1600,Karnataka,Tomato
+15/10/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,2380,2000,2380,Karnataka,Tomato
+29/10/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,2583,2082,2583,Karnataka,Tomato
+12/11/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,3000,2380,3000,Karnataka,Tomato
+06/10/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,4165,3000,4000,Karnataka,Tomato
+22/07/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,2000,2000,2000,Karnataka,Tomato
+20/08/2026,Tomato,78,Mysuru,Local,Hunsur APMC,2040,1833,2040,Karnataka,Tomato
+27/08/2026,Tomato,78,Mysuru,Local,Hunsur APMC,1000,1000,1000,Karnataka,Tomato
+31/08/2026,Tomato,78,Mysuru,Local,Hunsur APMC,2000,2000,2000,Karnataka,Tomato
+29/08/2026,Tomato,78,Mysuru,Local,Hunsur APMC,1660,1097,1200,Karnataka,Tomato
+16/09/2026,Tomato,78,Mysuru,Local,Hunsur APMC,1182,1182,1182,Karnataka,Tomato
+05/09/2026,Tomato,78,Mysuru,Local,Hunsur APMC,1500,1500,1500,Karnataka,Tomato
+14/11/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,2380,2380,2380,Karnataka,Tomato
+17/07/2026,Tomato,78,Mysuru,Local,Hunsur APMC,2000,2000,2000,Karnataka,Tomato
+07/10/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,3165,2380,3165,Karnataka,Tomato
+09/11/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,3332,2110,3332,Karnataka,Tomato
+10/11/2026,Tomato,78,Mysuru,Medium,Hunsur APMC,2142,2082,2142,Karnataka,Tomato
+04/09/2026,Tomato,78,Mysuru,Small,K.R.Nagar APMC,500,500,500,Karnataka,Tomato
+05/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1400,1200,1300,Karnataka,Tomato
+07/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1400,1200,1300,Karnataka,Tomato
+16/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1800,1600,1700,Karnataka,Tomato
+19/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1900,1700,1800,Karnataka,Tomato
+27/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+05/05/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3700,3500,3600,Karnataka,Tomato
+07/05/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3800,3600,3700,Karnataka,Tomato
+08/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3600,3400,3500,Karnataka,Tomato
+10/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+25/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+26/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+07/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+11/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+21/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,1900,Karnataka,Tomato
+24/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1800,1600,1700,Karnataka,Tomato
+26/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1700,1500,1600,Karnataka,Tomato
+14/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1300,1100,1300,Karnataka,Tomato
+17/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1100,900,1100,Karnataka,Tomato
+19/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1200,1000,1200,Karnataka,Tomato
+02/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,600,400,500,Karnataka,Tomato
+22/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1000,800,900,Karnataka,Tomato
+24/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,700,500,600,Karnataka,Tomato
+28/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1000,800,900,Karnataka,Tomato
+30/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,800,600,700,Karnataka,Tomato
+01/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1600,1400,1500,Karnataka,Tomato
+02/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1700,1500,1600,Karnataka,Tomato
+03/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1800,1600,1700,Karnataka,Tomato
+05/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1600,1400,1500,Karnataka,Tomato
+03/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1600,1500,1600,Karnataka,Tomato
+08/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1900,1700,1900,Karnataka,Tomato
+11/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1700,1600,1700,Karnataka,Tomato
+10/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1700,1500,1700,Karnataka,Tomato
+17/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+21/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+23/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2200,2000,2200,Karnataka,Tomato
+29/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2800,2600,2800,Karnataka,Tomato
+08/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2600,2400,2600,Karnataka,Tomato
+11/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1800,1600,1800,Karnataka,Tomato
+19/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+25/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2600,2400,2600,Karnataka,Tomato
+26/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2600,2400,2600,Karnataka,Tomato
+28/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2400,2200,2400,Karnataka,Tomato
+04/11/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2600,2400,2600,Karnataka,Tomato
+15/11/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2600,2400,2600,Karnataka,Tomato
+03/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1000,800,900,Karnataka,Tomato
+06/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1400,1200,1300,Karnataka,Tomato
+09/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1400,1200,1300,Karnataka,Tomato
+10/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1600,1400,1500,Karnataka,Tomato
+13/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,2200,2000,2100,Karnataka,Tomato
+21/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+28/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+29/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+02/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1200,1000,1100,Karnataka,Tomato
+03/05/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1600,1400,1500,Karnataka,Tomato
+17/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+28/05/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+09/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3300,3000,3200,Karnataka,Tomato
+15/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+17/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3000,2800,2900,Karnataka,Tomato
+22/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1700,1500,1600,Karnataka,Tomato
+19/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2700,2500,2600,Karnataka,Tomato
+28/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1700,1500,1600,Karnataka,Tomato
+10/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,800,600,700,Karnataka,Tomato
+21/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1200,1100,1200,Karnataka,Tomato
+04/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,800,600,700,Karnataka,Tomato
+07/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1300,1100,1200,Karnataka,Tomato
+13/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1300,1100,1200,Karnataka,Tomato
+21/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1000,800,900,Karnataka,Tomato
+23/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,900,700,800,Karnataka,Tomato
+27/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1100,900,1000,Karnataka,Tomato
+07/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+28/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2300,2100,2300,Karnataka,Tomato
+13/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1800,1600,1800,Karnataka,Tomato
+14/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1900,1700,1900,Karnataka,Tomato
+15/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+06/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3200,Karnataka,Tomato
+07/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3200,Karnataka,Tomato
+22/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+23/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2400,2200,2400,Karnataka,Tomato
+10/11/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2200,2000,2200,Karnataka,Tomato
+11/11/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2200,2000,2200,Karnataka,Tomato
+13/11/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2200,2000,2200,Karnataka,Tomato
+01/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1400,1200,1300,Karnataka,Tomato
+14/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1500,1300,1400,Karnataka,Tomato
+20/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,2000,1800,1900,Karnataka,Tomato
+22/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+23/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3000,2800,2900,Karnataka,Tomato
+24/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3300,3100,3200,Karnataka,Tomato
+01/05/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3300,3100,3200,Karnataka,Tomato
+14/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3000,2800,2900,Karnataka,Tomato
+22/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3300,3100,3200,Karnataka,Tomato
+31/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3000,2800,2900,Karnataka,Tomato
+29/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3400,3200,3300,Karnataka,Tomato
+12/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1300,1100,1200,Karnataka,Tomato
+19/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1400,1200,1300,Karnataka,Tomato
+20/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1000,800,900,Karnataka,Tomato
+08/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+25/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1700,1500,1600,Karnataka,Tomato
+30/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1600,1400,1500,Karnataka,Tomato
+13/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1500,1300,1500,Karnataka,Tomato
+28/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1100,1000,1100,Karnataka,Tomato
+03/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,600,400,500,Karnataka,Tomato
+05/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1000,800,900,Karnataka,Tomato
+06/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1000,800,900,Karnataka,Tomato
+01/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+06/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+09/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1900,1800,1900,Karnataka,Tomato
+16/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+20/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1900,2000,Karnataka,Tomato
+22/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2200,2000,2200,Karnataka,Tomato
+27/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2300,2100,2300,Karnataka,Tomato
+30/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3500,3300,3500,Karnataka,Tomato
+09/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2400,2200,2400,Karnataka,Tomato
+12/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1800,1600,1800,Karnataka,Tomato
+13/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1800,1600,1800,Karnataka,Tomato
+15/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1800,1600,1800,Karnataka,Tomato
+29/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2800,2600,2800,Karnataka,Tomato
+09/11/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+01/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,4000,3800,4000,Karnataka,Tomato
+05/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3200,Karnataka,Tomato
+16/11/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3100,2900,3100,Karnataka,Tomato
+15/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1800,1600,1700,Karnataka,Tomato
+17/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1900,1700,1800,Karnataka,Tomato
+30/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3600,3400,3500,Karnataka,Tomato
+04/05/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+06/05/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3700,3500,3600,Karnataka,Tomato
+11/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2800,2600,2700,Karnataka,Tomato
+15/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3000,2800,2900,Karnataka,Tomato
+20/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3300,3100,3200,Karnataka,Tomato
+19/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3300,3100,3200,Karnataka,Tomato
+24/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+27/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+28/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+08/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1300,1100,1200,Karnataka,Tomato
+09/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1100,900,1000,Karnataka,Tomato
+14/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1400,1200,1300,Karnataka,Tomato
+15/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1500,1300,1400,Karnataka,Tomato
+16/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1500,1300,1400,Karnataka,Tomato
+17/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1500,1300,1400,Karnataka,Tomato
+31/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,800,600,700,Karnataka,Tomato
+29/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,800,600,700,Karnataka,Tomato
+02/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3300,3100,3200,Karnataka,Tomato
+03/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3300,3100,3200,Karnataka,Tomato
+05/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+10/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+12/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+16/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3000,2800,2900,Karnataka,Tomato
+23/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1700,1500,1600,Karnataka,Tomato
+09/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,900,700,800,Karnataka,Tomato
+16/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1100,1000,1100,Karnataka,Tomato
+26/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1000,800,1000,Karnataka,Tomato
+31/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1700,1600,1700,Karnataka,Tomato
+27/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1100,1000,1100,Karnataka,Tomato
+24/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,800,700,800,Karnataka,Tomato
+30/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1500,1300,1500,Karnataka,Tomato
+24/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2500,2300,2500,Karnataka,Tomato
+18/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+04/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1600,1500,1600,Karnataka,Tomato
+04/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3700,3500,3700,Karnataka,Tomato
+27/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2300,2200,2300,Karnataka,Tomato
+06/11/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2200,2000,2200,Karnataka,Tomato
+08/11/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2200,2000,2200,Karnataka,Tomato
+12/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2800,2600,2700,Karnataka,Tomato
+13/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2800,2600,2700,Karnataka,Tomato
+21/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3300,3100,3200,Karnataka,Tomato
+18/05/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+27/05/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+08/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,1400,1200,1300,Karnataka,Tomato
+12/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,2600,2400,2500,Karnataka,Tomato
+26/04/2026,Tomato,78,Mysuru,Grade Range-1,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+01/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+04/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3500,3300,3400,Karnataka,Tomato
+14/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3200,3000,3100,Karnataka,Tomato
+18/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2700,2500,2600,Karnataka,Tomato
+29/06/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1600,1400,1500,Karnataka,Tomato
+07/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,800,600,700,Karnataka,Tomato
+11/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,800,600,700,Karnataka,Tomato
+12/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1300,1100,1200,Karnataka,Tomato
+18/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1200,1000,1200,Karnataka,Tomato
+20/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1000,900,1000,Karnataka,Tomato
+23/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1000,800,1000,Karnataka,Tomato
+25/08/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,800,700,800,Karnataka,Tomato
+06/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1500,1300,1400,Karnataka,Tomato
+10/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1100,900,1000,Karnataka,Tomato
+26/07/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1000,800,900,Karnataka,Tomato
+25/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2500,2300,2500,Karnataka,Tomato
+02/09/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1900,1700,1900,Karnataka,Tomato
+16/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,1800,1700,1800,Karnataka,Tomato
+18/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+20/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2200,2000,2200,Karnataka,Tomato
+02/10/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,3800,3600,3800,Karnataka,Tomato
+05/11/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2000,1800,2000,Karnataka,Tomato
+12/11/2026,Tomato,78,Mysuru,Medium,Mysuru APMC,2200,2000,2200,Karnataka,Tomato
+01/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,2222,1560,1851,Karnataka,Tomato
+24/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3030,3333,Karnataka,Tomato
+21/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3030,4166,Karnataka,Tomato
+07/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3333,2777,3030,Karnataka,Hybrid
+25/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6066,3333,4166,Karnataka,Hybrid
+02/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3333,2380,3030,Karnataka,Tomato
+05/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+11/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+19/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,2777,2380,2564,Karnataka,Tomato
+13/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+06/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,4166,Karnataka,Tomato
+09/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+07/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+10/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+17/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+18/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+30/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+02/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,4166,Karnataka,Tomato
+09/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+17/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+19/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3703,5550,Karnataka,Tomato
+25/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+07/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+18/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3703,5550,Karnataka,Tomato
+03/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+13/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+22/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+01/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+04/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,2222,1111,1851,Karnataka,Tomato
+07/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,1515,1111,1200,Karnataka,Tomato
+10/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,2777,2380,2564,Karnataka,Tomato
+15/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,2777,2380,2564,Karnataka,Tomato
+22/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3333,3030,3030,Karnataka,Tomato
+29/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,3703,Karnataka,Tomato
+06/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,2083,1515,1851,Karnataka,Hybrid
+27/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4166,3333,3700,Karnataka,Hybrid
+30/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3333,2083,3030,Karnataka,Hybrid
+14/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,3703,Karnataka,Tomato
+20/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,4166,Karnataka,Tomato
+26/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+08/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+09/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,3703,Karnataka,Tomato
+10/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+12/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+18/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+29/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,2380,3703,Karnataka,Tomato
+30/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+04/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+11/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+18/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3030,4166,Karnataka,Tomato
+04/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+20/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+16/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+22/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+08/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+21/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+24/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3703,5550,Karnataka,Tomato
+28/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+30/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+17/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3030,2380,2777,Karnataka,Tomato
+30/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+06/11/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+11/11/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+16/11/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+16/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3333,2777,3030,Karnataka,Tomato
+17/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3333,2083,2777,Karnataka,Tomato
+18/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,2777,2380,2564,Karnataka,Tomato
+16/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6066,3700,4166,Karnataka,Hybrid
+04/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4166,2700,3703,Karnataka,Tomato
+13/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+15/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+21/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3030,4166,Karnataka,Tomato
+23/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,4166,Karnataka,Tomato
+01/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+03/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+04/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,3703,Karnataka,Tomato
+17/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+22/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+23/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+06/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3703,Karnataka,Tomato
+10/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+14/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3030,2380,2380,Karnataka,Tomato
+19/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+23/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+01/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+16/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+09/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3333,3030,3030,Karnataka,Tomato
+12/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+19/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,4166,Karnataka,Tomato
+27/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+28/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+29/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+07/11/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+09/11/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3333,2380,2777,Karnataka,Tomato
+12/11/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+13/11/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+08/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+06/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3333,2380,2777,Karnataka,Tomato
+17/11/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+08/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,1515,1111,1200,Karnataka,Tomato
+09/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,2083,1560,1851,Karnataka,Tomato
+21/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3700,3703,Karnataka,Tomato
+02/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,2083,1515,1851,Karnataka,Hybrid
+06/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4166,3333,3700,Karnataka,Tomato
+12/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,3703,Karnataka,Tomato
+15/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3030,4166,Karnataka,Tomato
+19/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,4166,Karnataka,Tomato
+22/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+30/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,2380,3703,Karnataka,Tomato
+08/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+14/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,4166,Karnataka,Tomato
+24/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,4166,Karnataka,Tomato
+31/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+15/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,3703,Karnataka,Tomato
+20/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,4166,Karnataka,Tomato
+24/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+07/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+12/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+17/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+01/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3030,4166,Karnataka,Tomato
+03/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+05/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4166,3030,3703,Karnataka,Tomato
+10/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3703,5550,Karnataka,Tomato
+22/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+15/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,3703,Karnataka,Tomato
+07/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3030,2380,2777,Karnataka,Tomato
+05/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,2536,2080,2222,Karnataka,Tomato
+15/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+16/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+04/11/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+05/11/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+11/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,3703,Karnataka,Tomato
+08/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3030,3703,Karnataka,Tomato
+18/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3703,Karnataka,Tomato
+27/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3706,3030,3333,Karnataka,Tomato
+02/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,2564,4166,Karnataka,Tomato
+05/05/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3333,4166,Karnataka,Tomato
+13/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,2777,2380,2564,Karnataka,Tomato
+23/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3030,3703,Karnataka,Tomato
+28/04/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,3703,Karnataka,Tomato
+03/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,2380,3030,Karnataka,Tomato
+06/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+25/06/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+24/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+25/08/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,3703,3030,3333,Karnataka,Tomato
+27/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3700,4166,Karnataka,Tomato
+29/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,6666,3030,4166,Karnataka,Tomato
+28/07/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,5555,3030,4166,Karnataka,Tomato
+05/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3030,3333,Karnataka,Tomato
+11/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+29/09/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+23/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+31/10/2026,Tomato,78,Mysuru,Local,Nanjangud APMC,4666,3700,4166,Karnataka,Tomato
+07/05/2026,Tomato,78,Mysuru,Small,Santhesargur APMC,1383,1383,1383,Karnataka,Tomato
+31/07/2026,Tomato,78,Mysuru,Small,Santhesargur APMC,2075,2075,2075,Karnataka,Tomato
+21/04/2026,Tomato,78,Mysuru,Small,Santhesargur APMC,1383,1383,1383,Karnataka,Tomato
+23/09/2026,Tomato,78,Mysuru,Small,Santhesargur APMC,1383,1383,1383,Karnataka,Tomato
+18/08/2026,Tomato,78,Mysuru,Small,Santhesargur APMC,1383,1383,1383,Karnataka,Tomato
+25/09/2026,Tomato,78,Mysuru,Small,Santhesargur APMC,1660,1383,1383,Karnataka,Tomato
+04/04/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1000,2000,Karnataka,Hybrid
+13/04/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,1500,Karnataka,Hybrid
+07/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1000,800,1000,Karnataka,Tomato
+14/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+31/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+27/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2500,2000,2000,Karnataka,Tomato
+10/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+22/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1000,800,1000,Karnataka,Tomato
+16/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+08/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+23/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1000,800,1000,Karnataka,Tomato
+15/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+03/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+01/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+07/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+08/04/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1000,2000,Karnataka,Hybrid
+03/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1500,1000,1000,Karnataka,Tomato
+12/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1000,800,1000,Karnataka,Tomato
+24/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1500,1000,1000,Karnataka,Tomato
+04/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+09/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+15/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+05/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1000,800,1000,Karnataka,Tomato
+29/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1000,800,1000,Karnataka,Tomato
+01/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+02/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+07/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+30/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+25/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+17/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+27/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+28/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+31/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+06/04/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1500,1000,1000,Karnataka,Hybrid
+20/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,4000,3500,4000,Karnataka,Tomato
+31/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1000,800,1000,Karnataka,Tomato
+27/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1000,800,1000,Karnataka,Tomato
+06/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+19/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+28/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2500,2000,2000,Karnataka,Tomato
+09/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+10/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+19/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+29/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+30/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+02/11/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+13/11/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+16/04/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Hybrid
+06/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+29/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1000,800,1000,Karnataka,Tomato
+11/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+14/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+15/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+16/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+09/11/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+12/11/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+11/11/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+16/11/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+10/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1000,800,1000,Karnataka,Tomato
+17/08/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1000,1000,Karnataka,Tomato
+02/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+30/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,1000,800,1000,Karnataka,Tomato
+13/07/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+04/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+23/09/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+09/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+23/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato
+03/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,5000,4000,5000,Karnataka,Tomato
+05/10/2026,Tomato,78,Mysuru,Small,T. Narasipura APMC,2000,1500,2000,Karnataka,Tomato

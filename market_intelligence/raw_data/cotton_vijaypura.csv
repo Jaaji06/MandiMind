@@ -1,0 +1,286 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+02/11/2026,Cotton,15,Vijayapura,Non-FAQ,Indi APMC,10050,9000,9550,Karnataka,Bunny
+21/11/2026,Cotton,15,Vijayapura,FAQ,Indi APMC,9800,8800,9410,Karnataka,Bunny
+15/10/2026,Cotton,15,Vijayapura,Non-FAQ,Indi APMC,9500,9500,9500,Karnataka,Bunny
+31/10/2026,Cotton,15,Vijayapura,FAQ,Indi APMC,9600,8100,9230,Karnataka,Bunny
+04/11/2026,Cotton,15,Vijayapura,Non-FAQ,Indi APMC,9900,8300,9680,Karnataka,Bunny
+11/11/2026,Cotton,15,Vijayapura,Non-FAQ,Indi APMC,10000,8900,9600,Karnataka,Bunny
+13/11/2026,Cotton,15,Vijayapura,Non-FAQ,Indi APMC,9000,9000,9000,Karnataka,Bunny
+06/11/2026,Cotton,15,Vijayapura,Non-FAQ,Indi APMC,9000,9000,9000,Karnataka,Bunny
+06/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,8900,8900,8900,Karnataka,Bunny
+23/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9400,9400,9400,Karnataka,Bunny
+29/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9500,9050,9100,Karnataka,Bunny
+30/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9800,8900,9500,Karnataka,Bunny
+01/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9200,9200,9200,Karnataka,Bunny
+05/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9200,9100,9100,Karnataka,Bunny
+06/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9200,9200,9200,Karnataka,Bunny
+07/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9100,9100,9100,Karnataka,Bunny
+09/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9200,8900,9000,Karnataka,Bunny
+03/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9100,8500,8500,Karnataka,Bunny
+05/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,8950,8900,8900,Karnataka,Bunny
+08/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,8950,8900,8900,Karnataka,Bunny
+10/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9350,9350,9350,Karnataka,Bunny
+15/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9600,9600,9600,Karnataka,Bunny
+17/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9550,9550,9550,Karnataka,Bunny
+27/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9800,9600,9800,Karnataka,Bunny
+13/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9400,9000,9000,Karnataka,Bunny
+15/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9700,8900,9000,Karnataka,Bunny
+16/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9700,8700,9000,Karnataka,Bunny
+18/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,10400,8500,9700,Karnataka,Bunny
+20/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9500,9500,9500,Karnataka,Bunny
+04/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9100,9100,9100,Karnataka,Bunny
+02/05/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,7200,7200,7200,Karnataka,LH-1556
+26/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9800,9500,9600,Karnataka,Bunny
+31/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9150,9150,9150,Karnataka,Bunny
+11/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9700,9200,9500,Karnataka,Bunny
+12/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9600,9200,9300,Karnataka,Bunny
+14/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9400,9000,9200,Karnataka,Bunny
+21/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9500,9500,9500,Karnataka,Bunny
+18/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9550,9550,9550,Karnataka,Bunny
+19/10/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9500,7000,9000,Karnataka,Bunny
+10/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9700,9000,9500,Karnataka,Bunny
+17/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9500,9200,9300,Karnataka,Bunny
+19/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,10000,9400,9700,Karnataka,Bunny
+22/11/2026,Cotton,15,Vijayapura,Local,Sindagi APMC,9500,9400,9400,Karnataka,Bunny
+04/05/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9026,7009,8831,Karnataka,Cotton (Ginned)
+01/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8629,5889,8422,Karnataka,Cotton (Ginned)
+25/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8850,8850,8850,Karnataka,Cotton (Ginned)
+28/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8779,8709,8764,Karnataka,Cotton (Ginned)
+16/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10269,8500,10191,Karnataka,Cotton (Ginned)
+19/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10105,9509,9809,Karnataka,Cotton (Ginned)
+30/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9635,7329,9191,Karnataka,Cotton (Ginned)
+08/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9679,8106,9304,Karnataka,Cotton (Ginned)
+05/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9659,7000,8960,Karnataka,Cotton (Ginned)
+07/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9389,8100,9201,Karnataka,Cotton (Ginned)
+19/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10069,8001,9941,Karnataka,Cotton (Ginned)
+02/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9689,7501,9353,Karnataka,Cotton (Ginned)
+05/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9479,9249,9408,Karnataka,Cotton (Ginned)
+11/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9639,7209,9492,Karnataka,Cotton (Ginned)
+09/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8939,6009,8752,Karnataka,Cotton (Ginned)
+21/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8929,6519,8453,Karnataka,Cotton (Ginned)
+02/05/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9012,7009,8774,Karnataka,Cotton (Ginned)
+06/05/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,7269,7269,7269,Karnataka,Cotton (Ginned)
+12/05/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9211,9211,9211,Karnataka,Cotton (Ginned)
+11/05/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9575,7996,9426,Karnataka,Cotton (Ginned)
+25/05/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9159,9159,9159,Karnataka,Cotton (Ginned)
+24/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9686,9166,9563,Karnataka,Cotton (Ginned)
+25/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9729,9156,9582,Karnataka,Cotton (Ginned)
+26/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9701,7027,9466,Karnataka,Cotton (Ginned)
+28/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9800,7509,9508,Karnataka,Cotton (Ginned)
+09/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9569,8501,9412,Karnataka,Cotton (Ginned)
+17/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10069,9269,9961,Karnataka,Cotton (Ginned)
+23/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9900,2000,9648,Karnataka,Cotton (Ginned)
+04/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9509,6501,9284,Karnataka,Cotton (Ginned)
+07/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9489,9269,9438,Karnataka,Cotton (Ginned)
+13/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9855,8411,9608,Karnataka,Cotton (Ginned)
+14/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9789,8106,9700,Karnataka,Cotton (Ginned)
+20/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9800,7501,9629,Karnataka,Cotton (Ginned)
+02/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8739,7516,8566,Karnataka,Cotton (Ginned)
+06/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8909,5009,8678,Karnataka,Cotton (Ginned)
+08/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8889,7119,8608,Karnataka,Cotton (Ginned)
+11/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9018,7101,8799,Karnataka,Cotton (Ginned)
+30/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8876,8876,8876,Karnataka,Cotton (Ginned)
+08/05/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,7495,7495,7495,Karnataka,Cotton (Ginned)
+18/05/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9359,8009,9201,Karnataka,Cotton (Ginned)
+30/05/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,7211,7211,7211,Karnataka,Cotton (Ginned)
+08/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9611,9602,9607,Karnataka,Cotton (Ginned)
+07/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9411,9411,9411,Karnataka,Cotton (Ginned)
+10/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9852,7501,9599,Karnataka,Cotton (Ginned)
+15/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10258,9651,10198,Karnataka,Cotton (Ginned)
+18/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10120,7589,9835,Karnataka,Cotton (Ginned)
+22/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9869,8876,9657,Karnataka,Cotton (Ginned)
+23/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9729,9009,9594,Karnataka,Cotton (Ginned)
+29/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9625,7009,9380,Karnataka,Cotton (Ginned)
+06/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9311,7700,9021,Karnataka,Cotton (Ginned)
+29/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10019,4509,9535,Karnataka,Cotton (Ginned)
+06/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9470,9400,9440,Karnataka,Cotton (Ginned)
+10/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9749,6700,9425,Karnataka,Cotton (Ginned)
+17/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9829,8769,9710,Karnataka,Cotton (Ginned)
+18/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9909,8959,9741,Karnataka,Cotton (Ginned)
+04/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8819,5003,8479,Karnataka,Cotton (Ginned)
+13/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8819,3061,8260,Karnataka,Cotton (Ginned)
+18/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8939,3609,8596,Karnataka,Cotton (Ginned)
+24/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8159,7814,8048,Karnataka,Cotton (Ginned)
+29/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9023,8419,8658,Karnataka,Cotton (Ginned)
+09/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9769,9421,9705,Karnataka,Cotton (Ginned)
+12/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10138,9511,10038,Karnataka,Cotton (Ginned)
+01/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9488,7009,8985,Karnataka,Cotton (Ginned)
+24/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9849,8000,9624,Karnataka,Cotton (Ginned)
+28/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10069,7611,9621,Karnataka,Cotton (Ginned)
+30/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9611,3509,9299,Karnataka,Cotton (Ginned)
+31/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9721,8000,9422,Karnataka,Cotton (Ginned)
+16/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9849,8309,9728,Karnataka,Cotton (Ginned)
+07/05/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,7526,7526,7526,Karnataka,Cotton (Ginned)
+07/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8879,6509,8519,Karnataka,Cotton (Ginned)
+10/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8759,6909,8103,Karnataka,Cotton (Ginned)
+16/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8929,8100,8818,Karnataka,Cotton (Ginned)
+15/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8954,6409,8411,Karnataka,Cotton (Ginned)
+23/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8922,6909,8637,Karnataka,Cotton (Ginned)
+27/04/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,8919,6709,8850,Karnataka,Cotton (Ginned)
+17/09/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10115,9879,10073,Karnataka,Cotton (Ginned)
+03/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9850,7009,8831,Karnataka,Cotton (Ginned)
+13/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9858,8555,9713,Karnataka,Cotton (Ginned)
+12/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9751,7511,9586,Karnataka,Cotton (Ginned)
+15/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10059,4849,9929,Karnataka,Cotton (Ginned)
+16/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10069,7639,9983,Karnataka,Cotton (Ginned)
+22/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,10000,8000,9719,Karnataka,Cotton (Ginned)
+27/10/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9766,8317,9640,Karnataka,Cotton (Ginned)
+12/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9681,4006,9558,Karnataka,Cotton (Ginned)
+21/11/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,9739,8411,9656,Karnataka,Cotton (Ginned)
+04/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9520,6266,9121,Karnataka,LH-1556
+09/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10032,7069,9588,Karnataka,LH-1556
+06/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9740,7009,9360,Karnataka,LH-1556
+20/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10410,7935,9830,Karnataka,LH-1556
+08/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9017,6859,8507,Karnataka,LH-1556
+09/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9023,6009,8576,Karnataka,LH-1556
+14/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9070,6669,8360,Karnataka,LH-1556
+05/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9921,8600,9692,Karnataka,Bunny
+17/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10169,8661,9690,Karnataka,Bunny
+25/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9899,8315,9085,Karnataka,Bunny
+09/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9730,8799,9353,Karnataka,Bunny
+18/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9740,8887,9500,Karnataka,Bunny
+21/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9813,8713,9595,Karnataka,Bunny
+28/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9830,8387,9393,Karnataka,Bunny
+04/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9921,7751,9673,Karnataka,Bunny
+12/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10339,8010,10178,Karnataka,Bunny
+15/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10370,9409,10219,Karnataka,Bunny
+26/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9787,6885,9529,Karnataka,Bunny
+28/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9768,6085,9432,Karnataka,Bunny
+13/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9894,7055,9758,Karnataka,Bunny
+10/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9689,7004,9456,Karnataka,Bunny
+19/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10001,6881,9865,Karnataka,Bunny
+22/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9983,7005,9680,Karnataka,Bunny
+26/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9880,7004,9661,Karnataka,Bunny
+29/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9717,6864,9447,Karnataka,Bunny
+02/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9002,6801,8442,Karnataka,LH-1556
+15/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9052,6006,8177,Karnataka,LH-1556
+16/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9087,6069,8369,Karnataka,LH-1556
+20/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9050,6009,8137,Karnataka,LH-1556
+23/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9150,6183,8379,Karnataka,LH-1556
+24/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9080,6063,8421,Karnataka,LH-1556
+16/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10232,8061,9437,Karnataka,LH-1556
+24/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10189,6569,9528,Karnataka,LH-1556
+10/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10009,8009,9789,Karnataka,Bunny
+27/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9861,8211,9484,Karnataka,Bunny
+14/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9457,6113,7956,Karnataka,Bunny
+15/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9787,7603,9518,Karnataka,Bunny
+20/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9767,8093,9600,Karnataka,Bunny
+22/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9840,8010,9371,Karnataka,Bunny
+24/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9897,9387,9835,Karnataka,Bunny
+11/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10230,9691,10164,Karnataka,Bunny
+18/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10309,7575,9806,Karnataka,Bunny
+30/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9739,5869,9074,Karnataka,Bunny
+29/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9681,7891,9319,Karnataka,Bunny
+08/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9697,6510,9281,Karnataka,Bunny
+20/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9991,8001,9840,Karnataka,Bunny
+18/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9919,6003,9687,Karnataka,Bunny
+23/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9849,6861,9660,Karnataka,Bunny
+07/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9102,6006,8687,Karnataka,LH-1556
+10/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9023,6009,8655,Karnataka,LH-1556
+11/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9023,6006,8482,Karnataka,LH-1556
+22/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9202,6199,8551,Karnataka,LH-1556
+25/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9160,6889,8469,Karnataka,LH-1556
+28/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9212,6989,8801,Karnataka,LH-1556
+01/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9307,7789,8780,Karnataka,LH-1556
+02/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9342,7629,8867,Karnataka,LH-1556
+11/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10092,7809,9777,Karnataka,LH-1556
+13/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10310,8469,9670,Karnataka,LH-1556
+19/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10370,8083,9880,Karnataka,LH-1556
+19/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,3725,2900,3313,Karnataka,Bunny
+17/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9787,8463,9637,Karnataka,Bunny
+30/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10000,8091,9764,Karnataka,Bunny
+31/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9910,8453,9762,Karnataka,Bunny
+03/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9940,8007,9335,Karnataka,Bunny
+08/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9901,8801,9706,Karnataka,Bunny
+13/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10140,8010,9741,Karnataka,Bunny
+20/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10270,8005,10080,Karnataka,Bunny
+22/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9970,8700,9561,Karnataka,Bunny
+02/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10011,7010,9697,Karnataka,Bunny
+10/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10170,8010,10143,Karnataka,Bunny
+17/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10171,6009,9986,Karnataka,Bunny
+23/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9729,7007,9598,Karnataka,Bunny
+25/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9739,6085,9560,Karnataka,Bunny
+21/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9991,8269,9775,Karnataka,Bunny
+06/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9806,8506,9428,Karnataka,Bunny
+17/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9951,9000,9699,Karnataka,Bunny
+20/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9890,8585,9612,Karnataka,Bunny
+03/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9052,6006,8476,Karnataka,LH-1556
+04/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9082,6709,8490,Karnataka,LH-1556
+06/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9052,6006,8500,Karnataka,LH-1556
+17/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9062,6009,8154,Karnataka,LH-1556
+27/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9120,7069,8361,Karnataka,LH-1556
+30/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9253,6009,8818,Karnataka,LH-1556
+29/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9167,6085,8657,Karnataka,LH-1556
+08/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9902,8081,9616,Karnataka,LH-1556
+12/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10237,7513,9756,Karnataka,LH-1556
+26/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9710,7269,9358,Karnataka,LH-1556
+25/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9900,7069,9365,Karnataka,LH-1556
+07/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9717,8700,9449,Karnataka,Bunny
+16/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9740,8093,9478,Karnataka,Bunny
+27/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9860,8067,9519,Karnataka,Bunny
+01/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10000,8373,9666,Karnataka,Bunny
+06/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9971,6099,9782,Karnataka,Bunny
+07/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9990,8781,9748,Karnataka,Bunny
+11/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10039,8003,9898,Karnataka,Bunny
+14/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10170,8090,9997,Karnataka,Bunny
+18/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10281,8795,9714,Karnataka,Bunny
+19/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10301,9000,9931,Karnataka,Bunny
+21/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10070,8300,9574,Karnataka,Bunny
+28/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10089,7515,9768,Karnataka,Bunny
+29/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9939,8010,9629,Karnataka,Bunny
+08/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10020,9000,9949,Karnataka,Bunny
+16/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10281,8859,10112,Karnataka,Bunny
+21/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9859,7587,9584,Karnataka,Bunny
+07/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9981,8010,9815,Karnataka,Bunny
+19/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9909,7541,9740,Karnataka,Bunny
+22/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9899,7001,9624,Karnataka,Bunny
+03/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9590,6555,8801,Karnataka,Bunny
+06/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9387,7280,9060,Karnataka,Bunny
+09/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9729,5009,9336,Karnataka,Bunny
+12/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9789,7004,9626,Karnataka,Bunny
+16/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10013,7669,9867,Karnataka,Bunny
+17/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9992,7863,9858,Karnataka,Bunny
+24/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9989,5844,9650,Karnataka,Bunny
+28/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9750,6563,9507,Karnataka,Bunny
+30/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9679,6500,9404,Karnataka,Bunny
+31/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9650,6568,9388,Karnataka,Bunny
+04/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9679,6001,9392,Karnataka,Bunny
+11/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9681,6883,9493,Karnataka,Bunny
+13/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9787,5007,9602,Karnataka,Bunny
+16/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9869,7075,9851,Karnataka,Bunny
+21/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9789,7561,9626,Karnataka,Bunny
+05/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9610,7749,9294,Karnataka,LH-1556
+21/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10234,7203,9677,Karnataka,LH-1556
+15/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10317,7086,9934,Karnataka,LH-1556
+14/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10319,7096,9858,Karnataka,LH-1556
+22/05/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10117,7513,9638,Karnataka,LH-1556
+01/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,8820,6002,8251,Karnataka,LH-1556
+13/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9052,6719,8471,Karnataka,LH-1556
+18/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9100,6002,8039,Karnataka,LH-1556
+21/04/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9429,6676,8311,Karnataka,LH-1556
+04/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9950,8487,9468,Karnataka,Bunny
+12/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9999,8040,9765,Karnataka,Bunny
+31/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10101,7071,9812,Karnataka,Bunny
+24/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10020,8799,9756,Karnataka,Bunny
+26/08/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9870,8187,9444,Karnataka,Bunny
+08/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9770,5070,9526,Karnataka,Bunny
+10/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9650,6889,8298,Karnataka,Bunny
+11/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9500,8850,9214,Karnataka,Bunny
+13/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9730,8399,8913,Karnataka,Bunny
+23/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9870,8003,9734,Karnataka,Bunny
+25/07/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9900,8389,9648,Karnataka,Bunny
+01/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10061,8881,9839,Karnataka,Bunny
+05/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9931,8510,9561,Karnataka,Bunny
+03/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9961,8070,9641,Karnataka,Bunny
+09/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10110,8600,10011,Karnataka,Bunny
+24/09/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9712,6811,9589,Karnataka,Bunny
+01/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9620,6869,8938,Karnataka,Bunny
+02/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9809,5009,8805,Karnataka,Bunny
+05/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9729,6814,8904,Karnataka,Bunny
+07/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9597,6904,9188,Karnataka,Bunny
+15/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,10060,7009,9866,Karnataka,Bunny
+23/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9871,5001,9640,Karnataka,Bunny
+27/10/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9767,7005,9594,Karnataka,Bunny
+05/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9797,6502,9439,Karnataka,Bunny
+12/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9738,8005,9580,Karnataka,Bunny
+14/11/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,9810,6009,9610,Karnataka,Bunny
