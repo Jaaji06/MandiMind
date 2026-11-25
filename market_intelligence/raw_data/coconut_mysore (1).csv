@@ -1,0 +1,2135 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+12/01/2018,Coconut,138,Mysore,Medium,Hunsur,9000,9000,9000,Karnataka,Grade-I
+17/01/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+28/02/2018,Coconut,138,Mysore,Medium,Hunsur,10000,9000,10000,Karnataka,Grade-I
+23/06/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+27/06/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+06/08/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+16/08/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+23/08/2018,Coconut,138,Mysore,Medium,Hunsur,80000,8000,80000,Karnataka,Grade-I
+10/09/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+18/09/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+19/09/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+26/10/2018,Coconut,138,Mysore,Medium,Hunsur,10000,9000,10000,Karnataka,Grade-I
+31/10/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+28/11/2018,Coconut,138,Mysore,FAQ,Hunsur,11000,10000,11000,Karnataka,Grade-I
+29/11/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+30/11/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,9000,10000,Karnataka,Grade-I
+03/12/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+06/12/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+06/11/2016,Coconut,138,Mysore,Medium,Hunsur,5000,5000,5000,Karnataka,Grade-I
+02/12/2016,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+30/12/2016,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+03/01/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+13/01/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+09/02/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+02/03/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+18/04/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+23/06/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+11/08/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+29/08/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+05/09/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+07/10/2017,Coconut,138,Mysore,Medium,Hunsur,1000,1000,1000,Karnataka,Grade-I
+27/10/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+03/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+09/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+18/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+22/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+02/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+05/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+13/12/2017,Coconut,138,Mysore,Medium,Hunsur,9000,9000,9000,Karnataka,Grade-I
+30/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+01/01/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+04/01/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+08/01/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+17/02/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+20/04/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+26/05/2020,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+04/06/2020,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+03/07/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+04/07/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+03/09/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+15/09/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+19/09/2025,Coconut,138,Mysore,Local,Hunsur,25000,20000,25000,Karnataka,Grade-I
+04/08/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+11/08/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+30/01/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,11000,12000,Karnataka,Grade-I
+31/01/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+04/02/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+12/02/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+13/02/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+22/03/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+13/05/2019,Coconut,138,Mysore,FAQ,Hunsur,10,9,10,Karnataka,Grade-I
+18/05/2019,Coconut,138,Mysore,FAQ,Hunsur,10,10,10,Karnataka,Grade-I
+15/07/2019,Coconut,138,Mysore,FAQ,Hunsur,12,12,12,Karnataka,Grade-I
+16/08/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+07/09/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+12/09/2019,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+14/10/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,12000,Karnataka,Grade-I
+21/10/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+05/11/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+25/11/2019,Coconut,138,Mysore,FAQ,Hunsur,11000,11000,11000,Karnataka,Grade-I
+28/11/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,12000,Karnataka,Grade-I
+12/05/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+13/05/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+14/05/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+22/05/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+03/07/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+07/07/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+09/07/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+10/07/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+03/01/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+16/03/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+09/05/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+07/08/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+20/08/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+01/09/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+14/09/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+17/09/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+30/10/2018,Coconut,138,Mysore,Medium,Hunsur,12000,9000,10000,Karnataka,Grade-I
+11/12/2018,Coconut,138,Mysore,FAQ,Hunsur,12000,11000,12000,Karnataka,Grade-I
+17/12/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,9000,10000,Karnataka,Grade-I
+29/12/2018,Coconut,138,Mysore,FAQ,Hunsur,12000,9000,12000,Karnataka,Grade-I
+02/01/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+07/01/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+03/06/2019,Coconut,138,Mysore,FAQ,Hunsur,8,8,8,Karnataka,Grade-I
+14/06/2019,Coconut,138,Mysore,FAQ,Hunsur,8,8,8,Karnataka,Grade-I
+25/07/2019,Coconut,138,Mysore,FAQ,Hunsur,12,12,12,Karnataka,Grade-I
+31/07/2019,Coconut,138,Mysore,FAQ,Hunsur,12,12,12,Karnataka,Grade-I
+11/09/2019,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+21/11/2019,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+23/12/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+31/12/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,11000,Karnataka,Grade-I
+08/11/2016,Coconut,138,Mysore,Medium,Hunsur,5000,5000,5000,Karnataka,Grade-I
+15/12/2016,Coconut,138,Mysore,Medium,Hunsur,8000,6000,8000,Karnataka,Grade-I
+16/12/2016,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+08/01/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+31/01/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+07/04/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+12/04/2017,Coconut,138,Mysore,Medium,Hunsur,7000,7000,7000,Karnataka,Grade-I
+20/04/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+25/04/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+25/05/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+13/06/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+19/07/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+24/07/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+20/08/2017,Coconut,138,Mysore,Medium,Hunsur,9000,9000,9000,Karnataka,Grade-I
+01/09/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+21/09/2017,Coconut,138,Mysore,Medium,Hunsur,10000,9000,10000,Karnataka,Grade-I
+01/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+04/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+10/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+16/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+12/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,8000,10000,Karnataka,Grade-I
+19/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+27/12/2017,Coconut,138,Mysore,Medium,Hunsur,9000,9000,9000,Karnataka,Grade-I
+31/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+20/11/2024,Coconut,138,Mysore,FAQ,Hunsur,15000,15000,15000,Karnataka,Grade-I
+13/12/2024,Coconut,138,Mysore,FAQ,Hunsur,14000,12000,14000,Karnataka,Grade-I
+13/08/2024,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+17/08/2024,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+26/03/2025,Coconut,138,Mysore,FAQ,Hunsur,23500,23500,23500,Karnataka,Grade-I
+14/08/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+09/09/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+22/09/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+25/09/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+23/05/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+28/05/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+05/06/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+24/06/2025,Coconut,138,Mysore,FAQ,Hunsur,24000,24000,24000,Karnataka,Grade-I
+01/07/2025,Coconut,138,Mysore,FAQ,Hunsur,25000,20000,25000,Karnataka,Grade-I
+21/07/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+30/07/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+26/02/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,12000,Karnataka,Grade-I
+31/03/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,12000,Karnataka,Grade-I
+11/06/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,12000,Karnataka,Grade-I
+08/07/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+31/07/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+13/08/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+15/09/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+04/01/2021,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+24/07/2024,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+20/01/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+12/02/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+03/06/2020,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+06/06/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+09/06/2020,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+29/07/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+03/10/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+08/10/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+12/10/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+05/11/2016,Coconut,138,Mysore,Medium,Hunsur,5000,5000,5000,Karnataka,Grade-I
+11/11/2016,Coconut,138,Mysore,Medium,Hunsur,5000,5000,5000,Karnataka,Grade-I
+26/11/2016,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+27/11/2016,Coconut,138,Mysore,Medium,Hunsur,9000,7000,9000,Karnataka,Grade-I
+01/12/2016,Coconut,138,Mysore,Medium,Hunsur,10000,5000,6000,Karnataka,Grade-I
+09/12/2016,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+11/01/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+26/01/2017,Coconut,138,Mysore,Medium,Hunsur,10000,7000,10000,Karnataka,Grade-I
+26/02/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+09/03/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+15/04/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+21/04/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+18/05/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+27/08/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+08/09/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+22/09/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+24/09/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+08/10/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+13/10/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+17/10/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+18/10/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+26/10/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+05/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,8000,10000,Karnataka,Grade-I
+08/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+14/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+17/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+25/11/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+07/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+17/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+22/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+28/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+05/01/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+20/01/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+24/01/2018,Coconut,138,Mysore,Medium,Hunsur,9000,9000,9000,Karnataka,Grade-I
+07/02/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+06/03/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+25/04/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+11/05/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+13/07/2018,Coconut,138,Mysore,Medium,Hunsur,10000,8000,10000,Karnataka,Grade-I
+30/07/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+01/08/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+04/09/2018,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+25/09/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+06/10/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+04/12/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+12/12/2018,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+20/12/2018,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+14/10/2024,Coconut,138,Mysore,FAQ,Hunsur,15000,15000,15000,Karnataka,Grade-I
+21/01/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+01/02/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+17/07/2019,Coconut,138,Mysore,FAQ,Hunsur,8,8,8,Karnataka,Grade-I
+18/07/2019,Coconut,138,Mysore,FAQ,Hunsur,12,12,12,Karnataka,Grade-I
+22/07/2019,Coconut,138,Mysore,FAQ,Hunsur,12,12,12,Karnataka,Grade-I
+29/07/2019,Coconut,138,Mysore,FAQ,Hunsur,8,8,8,Karnataka,Grade-I
+14/08/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+05/10/2019,Coconut,138,Mysore,FAQ,Hunsur,15000,10000,12000,Karnataka,Grade-I
+11/11/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+15/01/2025,Coconut,138,Mysore,FAQ,Hunsur,15000,15000,15000,Karnataka,Grade-I
+17/09/2024,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+19/09/2024,Coconut,138,Mysore,FAQ,Hunsur,2000,2000,2000,Karnataka,Grade-I
+26/09/2024,Coconut,138,Mysore,FAQ,Hunsur,24000,15000,24000,Karnataka,Grade-I
+29/05/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+01/07/2025,Coconut,138,Mysore,Local,Hunsur,25000,20000,25000,Karnataka,Grade-I
+14/07/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+22/07/2025,Coconut,138,Mysore,Local,Hunsur,25000,25000,25000,Karnataka,Grade-I
+31/07/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+04/06/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+23/06/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+30/06/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+05/08/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+06/09/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+08/09/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+10/09/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+16/09/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+29/10/2025,Coconut,138,Mysore,Local,Hunsur,22000,20000,22000,Karnataka,Grade-I
+12/12/2024,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+03/12/2016,Coconut,138,Mysore,Medium,Hunsur,6000,6000,6000,Karnataka,Grade-I
+04/12/2016,Coconut,138,Mysore,Medium,Hunsur,6000,6000,6000,Karnataka,Grade-I
+24/12/2016,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+29/12/2016,Coconut,138,Mysore,FAQ,Hunsur,8000,8000,8000,Karnataka,Grade-I
+24/01/2017,Coconut,138,Mysore,Medium,Hunsur,6000,6000,6000,Karnataka,Grade-I
+22/02/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+16/06/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+01/07/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+25/07/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+10/08/2017,Coconut,138,Mysore,Medium,Hunsur,12000,10000,12000,Karnataka,Grade-I
+26/09/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+11/10/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+21/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+23/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+28/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,9000,10000,Karnataka,Grade-I
+03/11/2016,Coconut,138,Mysore,Medium,Hunsur,5000,5000,5000,Karnataka,Grade-I
+19/11/2016,Coconut,138,Mysore,Medium,Hunsur,5000,5000,5000,Karnataka,Grade-I
+22/11/2016,Coconut,138,Mysore,Medium,Hunsur,5000,5000,5000,Karnataka,Grade-I
+10/01/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+26/04/2019,Coconut,138,Mysore,FAQ,Hunsur,12,12,12,Karnataka,Grade-I
+19/08/2019,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+30/09/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,12000,Karnataka,Grade-I
+06/11/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,12000,Karnataka,Grade-I
+07/11/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,12000,Karnataka,Grade-I
+08/11/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+19/11/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+20/11/2019,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+27/11/2019,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+07/12/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+29/05/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+15/06/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+30/06/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+04/07/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+13/08/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+12/09/2018,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+29/09/2018,Coconut,138,Mysore,Medium,Hunsur,12000,10000,12000,Karnataka,Grade-I
+03/10/2018,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+14/10/2018,Coconut,138,Mysore,Medium,Hunsur,9000,9000,9000,Karnataka,Grade-I
+23/10/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+25/10/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+27/11/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+01/12/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+13/12/2018,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+07/10/2024,Coconut,138,Mysore,FAQ,Hunsur,15000,10000,15000,Karnataka,Grade-I
+16/08/2024,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+20/09/2024,Coconut,138,Mysore,FAQ,Hunsur,2000,2000,2000,Karnataka,Grade-I
+26/05/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+01/03/2025,Coconut,138,Mysore,FAQ,Hunsur,25000,20000,25000,Karnataka,Grade-I
+27/03/2025,Coconut,138,Mysore,FAQ,Hunsur,24590,24590,24590,Karnataka,Grade-I
+15/12/2023,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+27/05/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+24/06/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+26/06/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+26/08/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+21/09/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+24/09/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+09/10/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+05/11/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+13/06/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+18/06/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+24/07/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+26/09/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+03/11/2025,Coconut,138,Mysore,Local,Hunsur,3300,3300,3300,Karnataka,Grade-I
+12/06/2025,Coconut,138,Mysore,FAQ,Hunsur,20000,20000,20000,Karnataka,Grade-I
+05/07/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+15/07/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+16/12/2024,Coconut,138,Mysore,FAQ,Hunsur,15000,15000,15000,Karnataka,Grade-I
+03/01/2025,Coconut,138,Mysore,FAQ,Hunsur,13000,13000,13000,Karnataka,Grade-I
+11/09/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+04/10/2025,Coconut,138,Mysore,Local,Hunsur,20000,20000,20000,Karnataka,Grade-I
+01/01/2017,Coconut,138,Mysore,FAQ,Hunsur,10000,8000,9000,Karnataka,Grade-I
+10/01/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+25/01/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+05/02/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+15/02/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+17/02/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+31/03/2017,Coconut,138,Mysore,Medium,Hunsur,10000,9000,10000,Karnataka,Grade-I
+03/05/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+08/07/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+17/07/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+21/07/2017,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+06/08/2017,Coconut,138,Mysore,Medium,Hunsur,1200,1200,1200,Karnataka,Grade-I
+14/09/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+28/10/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+31/10/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+15/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+26/11/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+01/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+15/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+16/12/2017,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+06/01/2018,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+23/01/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+06/02/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+20/02/2018,Coconut,138,Mysore,Medium,Hunsur,10000,9000,10000,Karnataka,Grade-I
+27/03/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+11/04/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+18/04/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+05/07/2018,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+21/07/2018,Coconut,138,Mysore,Medium,Hunsur,10000,9000,10000,Karnataka,Grade-I
+11/08/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+20/09/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+10/10/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+21/10/2018,Coconut,138,Mysore,Medium,Hunsur,10000,10000,10000,Karnataka,Grade-I
+02/11/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,8000,9000,Karnataka,Grade-I
+14/11/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+19/11/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+24/11/2018,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+07/12/2018,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+18/12/2018,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+05/01/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+24/01/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+05/02/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+04/06/2019,Coconut,138,Mysore,FAQ,Hunsur,8,8,8,Karnataka,Grade-I
+13/06/2019,Coconut,138,Mysore,FAQ,Hunsur,12,12,12,Karnataka,Grade-I
+23/09/2019,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+04/11/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+12/11/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,11000,Karnataka,Grade-I
+22/11/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,12000,Karnataka,Grade-I
+09/12/2019,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+17/12/2019,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,12000,Karnataka,Grade-I
+10/01/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+09/03/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+29/06/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+21/07/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+01/09/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+18/09/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+30/09/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,10000,12000,Karnataka,Grade-I
+26/11/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+18/12/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+24/12/2020,Coconut,138,Mysore,FAQ,Hunsur,12000,12000,12000,Karnataka,Grade-I
+15/11/2016,Coconut,138,Mysore,Medium,Hunsur,6000,5000,6000,Karnataka,Grade-I
+29/11/2016,Coconut,138,Mysore,Medium,Hunsur,10000,6000,10000,Karnataka,Grade-I
+30/11/2016,Coconut,138,Mysore,Medium,Hunsur,10000,6000,7000,Karnataka,Grade-I
+13/12/2016,Coconut,138,Mysore,Medium,Hunsur,10000,6000,10000,Karnataka,Grade-I
+17/12/2016,Coconut,138,Mysore,Medium,Hunsur,8000,8000,8000,Karnataka,Grade-I
+21/12/2016,Coconut,138,Mysore,Medium,Hunsur,10000,7500,10000,Karnataka,Grade-I
+31/12/2016,Coconut,138,Mysore,Medium,Hunsur,6000,6000,6000,Karnataka,Grade-I
+24/09/2024,Coconut,138,Mysore,FAQ,Hunsur,2400,2400,2400,Karnataka,Grade-I
+02/07/2024,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+25/07/2024,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+02/08/2024,Coconut,138,Mysore,FAQ,Hunsur,10000,10000,10000,Karnataka,Grade-I
+18/04/2026,Coconut,138,Mysore,Local,Hunsur APMC,20000,20000,20000,Karnataka,Grade-I
+31/03/2026,Coconut,138,Mysore,Local,Hunsur APMC,20000,20000,20000,Karnataka,Grade-I
+10/04/2026,Coconut,138,Mysore,Local,Hunsur APMC,20000,20000,20000,Karnataka,Grade-I
+30/04/2026,Coconut,138,Mysore,Medium,Hunsur APMC,20000,20000,20000,Karnataka,Grade-I
+12/04/2026,Coconut,138,Mysore,Local,Hunsur APMC,20000,20000,20000,Karnataka,Grade-I
+17/11/2025,Coconut,138,Mysore,Local,Hunsur APMC,22000,20000,22000,Karnataka,Grade-I
+28/03/2026,Coconut,138,Mysore,Local,Hunsur APMC,20000,20000,20000,Karnataka,Grade-I
+09/12/2025,Coconut,138,Mysore,Local,Hunsur APMC,20000,20000,20000,Karnataka,Grade-I
+03/11/2025,Coconut,138,Mysore,Local,Hunsur APMC,3300,3300,3300,Karnataka,Grade-I
+14/02/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,24500,24500,24500,Karnataka,Grade-I
+10/03/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,24500,24500,24500,Karnataka,Grade-I
+31/03/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,19000,19000,Karnataka,Grade-I
+28/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12,12,12,Karnataka,Grade-III
+07/05/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Grade-III
+17/05/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Grade-III
+01/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,11000,11000,Karnataka,Grade-III
+06/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,19500,19500,19500,Karnataka,Grade-III
+17/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Grade-III
+25/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+31/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Grade-III
+14/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,17500,17500,Karnataka,Grade-III
+23/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,18000,14000,16000,Karnataka,Grade-III
+04/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+09/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,11000,12400,Karnataka,Grade-III
+10/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13500,11000,11400,Karnataka,Grade-III
+23/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,9000,11000,Karnataka,Grade-III
+26/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+09/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12500,12500,12500,Karnataka,Grade-III
+11/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+15/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+17/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+19/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,16500,10500,15300,Karnataka,Grade-III
+01/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,10000,11000,Karnataka,Grade-III
+04/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,10000,12000,Karnataka,Grade-III
+07/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+01/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,11500,10000,10900,Karnataka,Grade-III
+10/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+21/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,9750,10650,Karnataka,Grade-III
+25/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+18/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,9750,9750,9750,Karnataka,Imported
+19/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Imported
+08/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13900,13900,13900,Karnataka,Other
+02/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,27000,22000,23600,Karnataka,Other
+21/11/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,8000,8200,Karnataka,Grade-I
+16/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,8000,8000,8000,Karnataka,Grade-I
+03/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,8000,8000,8000,Karnataka,Grade-III
+05/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,7000,8800,Karnataka,Grade-III
+30/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,20000,10000,10700,Karnataka,Other
+19/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Imported
+21/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,9000,11174,Karnataka,Imported
+13/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,15500,15500,Karnataka,Imported
+28/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,8000,13400,Karnataka,Imported
+03/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,11200,11500,Karnataka,Imported
+21/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Imported
+09/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14,14,14,Karnataka,Imported
+07/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10,10,10,Karnataka,Imported
+07/01/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,8000,8000,8000,Karnataka,Other
+11/01/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,9300,9300,9300,Karnataka,Other
+29/05/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Other
+17/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,36500,17000,19400,Karnataka,Other
+13/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,29000,27000,28000,Karnataka,Grade-I
+01/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,9700,9700,9700,Karnataka,Grade-III
+01/03/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,18500,12000,18300,Karnataka,Grade-III
+20/03/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,14000,14000,Karnataka,Grade-III
+28/03/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,8600,8600,8600,Karnataka,Grade-III
+11/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,16500,16500,16500,Karnataka,Grade-III
+21/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Grade-III
+25/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+23/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,11750,11750,11750,Karnataka,Grade-III
+31/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,13000,16200,Karnataka,Grade-III
+11/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15,10,12,Karnataka,Grade-III
+18/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14,10,12,Karnataka,Grade-III
+02/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14,14,14,Karnataka,Grade-III
+28/08/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1400,1400,1400,Karnataka,Grade-III
+08/01/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Grade-III
+12/02/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Grade-III
+04/03/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Imported
+03/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12,12,12,Karnataka,Grade-I
+13/08/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-I
+07/09/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,17000,10000,11600,Karnataka,Grade-I
+28/07/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+10/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,11,11,11,Karnataka,Imported
+31/07/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,16000,14000,15000,Karnataka,Imported
+30/09/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,14000,14000,Karnataka,Imported
+23/07/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,11000,11000,Karnataka,Other
+21/09/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1400,1440,Karnataka,Grade-III
+04/09/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1400,1400,1400,Karnataka,Imported
+29/10/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1700,1700,1700,Karnataka,Grade-III
+18/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,22000,22000,22000,Karnataka,Grade-I
+22/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,23000,20000,22000,Karnataka,Grade-I
+02/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+04/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+17/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13400,12000,13100,Karnataka,Grade-III
+28/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,18000,12000,13700,Karnataka,Grade-III
+05/02/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Grade-III
+14/02/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13600,13600,13600,Karnataka,Grade-III
+14/03/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13200,13000,13100,Karnataka,Grade-III
+28/03/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+04/05/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+06/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+28/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+03/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,12500,12700,Karnataka,Grade-III
+29/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,10000,10800,Karnataka,Grade-III
+30/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+31/10/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12600,9500,12000,Karnataka,Grade-III
+20/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,26500,22000,25000,Karnataka,Grade-III
+15/12/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,11600,11600,11600,Karnataka,Grade-III
+18/12/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,9000,11000,Karnataka,Grade-III
+17/05/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12900,12900,12900,Karnataka,Imported
+09/06/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Imported
+12/06/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13200,9000,13000,Karnataka,Imported
+28/10/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Imported
+27/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,11500,13000,Karnataka,Other
+18/12/2023,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1300,1400,Karnataka,Grade-III
+12/03/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Grade-I
+06/04/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,15500,15500,Karnataka,Grade-I
+20/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,9500,9500,9500,Karnataka,Grade-I
+01/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,15500,15500,Karnataka,Grade-III
+02/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Grade-III
+30/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Grade-III
+19/05/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,22000,22000,22000,Karnataka,Grade-III
+02/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,10000,11000,Karnataka,Grade-III
+07/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,19500,19500,19500,Karnataka,Grade-III
+22/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+26/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,14750,13000,13500,Karnataka,Grade-III
+30/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13,13,13,Karnataka,Grade-III
+08/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,9700,9700,9700,Karnataka,Grade-III
+16/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,9750,9750,9750,Karnataka,Grade-III
+24/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,18000,14000,16000,Karnataka,Grade-III
+31/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,11000,11000,Karnataka,Grade-III
+16/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+30/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,10000,10400,Karnataka,Grade-III
+10/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12500,10000,10500,Karnataka,Grade-III
+16/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+26/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,10000,13200,Karnataka,Grade-III
+28/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+21/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,12000,14200,Karnataka,Grade-III
+12/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+21/03/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,22000,22000,22000,Karnataka,Imported
+28/05/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,14000,14000,Karnataka,Imported
+20/06/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Imported
+30/06/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,13000,13300,Karnataka,Imported
+13/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,11500,10000,10600,Karnataka,Imported
+05/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,19500,10500,17100,Karnataka,Grade-III
+15/05/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12400,12200,12300,Karnataka,Grade-III
+05/07/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+22/07/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,11600,11600,11600,Karnataka,Grade-III
+28/07/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+31/07/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+17/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,9750,11200,Karnataka,Grade-III
+24/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+01/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,11700,11700,11700,Karnataka,Grade-III
+04/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,13000,13300,Karnataka,Grade-III
+01/10/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12100,10000,11200,Karnataka,Grade-III
+09/10/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,9500,9500,9500,Karnataka,Grade-III
+22/10/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,10000,10200,Karnataka,Grade-III
+30/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,10000,11800,Karnataka,Grade-III
+02/12/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,10000,10200,Karnataka,Grade-III
+23/12/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,12000,13300,Karnataka,Grade-III
+25/12/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,8400,8400,8400,Karnataka,Grade-III
+14/05/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,16000,10500,13300,Karnataka,Imported
+10/06/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13200,13200,13200,Karnataka,Imported
+15/06/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,9000,11100,Karnataka,Imported
+19/06/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Imported
+30/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,11700,11700,11700,Karnataka,Imported
+02/10/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10400,10400,10400,Karnataka,Imported
+05/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,11800,11800,11800,Karnataka,Imported
+14/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Imported
+31/03/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,11000,13000,Karnataka,Other
+07/10/2023,Coconut,138,Mysore,FAQ,K.R.Nagar,1700,1700,1700,Karnataka,Grade-III
+06/11/2023,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Imported
+24/11/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,8000,8000,8000,Karnataka,Grade-I
+29/11/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,7000,7000,7000,Karnataka,Grade-I
+12/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,8000,8000,8000,Karnataka,Grade-I
+17/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,10000,10200,Karnataka,Grade-I
+19/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-I
+26/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,8000,9000,Karnataka,Grade-III
+28/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,18000,10000,12500,Karnataka,Grade-III
+19/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,7500,8400,Karnataka,Other
+18/03/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-I
+16/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,39000,27000,28000,Karnataka,Grade-I
+07/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,25000,12500,13800,Karnataka,Grade-III
+04/03/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+14/03/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,19000,19000,Karnataka,Grade-III
+12/05/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,9600,9600,9600,Karnataka,Grade-III
+06/07/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+10/07/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,9000,13100,Karnataka,Grade-III
+11/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,16000,15000,15400,Karnataka,Grade-III
+22/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15900,12000,13700,Karnataka,Grade-III
+14/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,11750,13500,Karnataka,Grade-III
+18/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,19000,19000,Karnataka,Grade-III
+03/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12400,12400,12400,Karnataka,Grade-III
+13/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14,12,13,Karnataka,Grade-III
+08/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,13000,16000,Karnataka,Grade-III
+21/03/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Imported
+29/07/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Imported
+27/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Imported
+02/01/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,9000,7200,8400,Karnataka,Other
+21/04/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Other
+05/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Other
+21/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,24,14,23,Karnataka,Other
+07/10/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1600,1600,1600,Karnataka,Imported
+23/10/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1700,1700,1700,Karnataka,Grade-III
+14/10/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1700,1700,1700,Karnataka,Grade-III
+26/08/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1400,1440,Karnataka,Grade-III
+31/08/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1400,1400,1400,Karnataka,Imported
+28/10/2025,Coconut,138,Mysore,Local,K.R.Nagar,3200,3200,3200,Karnataka,Grade-III
+11/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12,12,12,Karnataka,Grade-I
+23/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12,12,12,Karnataka,Grade-I
+18/02/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,20000,20000,20000,Karnataka,Grade-III
+03/07/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,10,10,10,Karnataka,Grade-III
+01/09/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,14000,14000,Karnataka,Imported
+12/06/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1400,1200,1300,Karnataka,Imported
+08/07/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1200,1200,1200,Karnataka,Grade-III
+20/07/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1200,1200,1200,Karnataka,Imported
+30/07/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1300,1300,1300,Karnataka,Imported
+11/08/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-I
+10/01/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,9000,9000,9000,Karnataka,Grade-III
+14/01/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Grade-III
+22/01/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,9200,9200,9200,Karnataka,Grade-III
+06/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,17,12,16,Karnataka,Grade-III
+25/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12,10,11,Karnataka,Grade-III
+19/10/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,19000,19000,Karnataka,Grade-III
+02/11/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,32000,29000,30000,Karnataka,Grade-III
+03/11/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,32000,29000,30000,Karnataka,Grade-III
+27/07/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,11000,11000,Karnataka,Imported
+03/11/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,8000,8000,8000,Karnataka,Grade-I
+18/11/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,8000,7500,7800,Karnataka,Grade-I
+22/11/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,8000,8200,Karnataka,Grade-I
+01/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-I
+24/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,20000,10000,10600,Karnataka,Grade-III
+17/10/2023,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1200,1400,Karnataka,Grade-III
+30/10/2023,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1200,1400,Karnataka,Grade-III
+20/11/2023,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Grade-III
+20/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,11000,11000,Karnataka,Grade-I
+17/04/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,15500,15500,Karnataka,Grade-I
+23/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,19000,19000,Karnataka,Grade-I
+08/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+13/03/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,14000,14000,Karnataka,Grade-III
+22/04/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,6000,6000,6000,Karnataka,Grade-III
+06/05/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19500,19500,19500,Karnataka,Grade-III
+01/06/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,13900,13900,13900,Karnataka,Grade-III
+19/06/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+27/06/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+08/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+23/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+31/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,16500,9800,13700,Karnataka,Grade-III
+12/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,9900,9900,9900,Karnataka,Grade-III
+06/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,16400,12000,15200,Karnataka,Grade-III
+28/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,11000,13100,Karnataka,Grade-III
+04/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,12000,12500,Karnataka,Grade-III
+06/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,13200,12000,13100,Karnataka,Grade-III
+22/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,16000,15000,15600,Karnataka,Grade-III
+25/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Grade-III
+27/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,14000,14300,Karnataka,Grade-III
+20/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19,19,19,Karnataka,Grade-III
+30/01/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Imported
+25/05/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10300,10300,10300,Karnataka,Imported
+30/05/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,17000,17000,17000,Karnataka,Imported
+21/07/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15750,15750,15750,Karnataka,Imported
+02/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,11500,11500,11500,Karnataka,Imported
+11/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,14000,14000,Karnataka,Imported
+16/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,14000,14000,Karnataka,Imported
+22/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,11750,11750,11750,Karnataka,Imported
+02/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,14000,18500,Karnataka,Imported
+09/01/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,9000,9300,Karnataka,Other
+20/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,12000,13600,Karnataka,Other
+28/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,17000,17000,17000,Karnataka,Other
+04/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,11,11,11,Karnataka,Grade-III
+08/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Grade-III
+09/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Grade-III
+23/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,24500,24500,24500,Karnataka,Grade-III
+27/05/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,22000,22000,22000,Karnataka,Grade-III
+17/06/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+22/06/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,19500,19500,19500,Karnataka,Grade-III
+08/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Grade-III
+15/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,9750,9750,9750,Karnataka,Grade-III
+19/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,10000,11900,Karnataka,Grade-III
+28/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,9750,9750,9750,Karnataka,Grade-III
+18/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,16700,16700,16700,Karnataka,Grade-III
+21/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,14500,14500,Karnataka,Grade-III
+22/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+30/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+02/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,12000,14800,Karnataka,Grade-III
+06/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+11/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+12/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,11000,11600,Karnataka,Grade-III
+13/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,10000,11300,Karnataka,Grade-III
+15/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,11000,13300,Karnataka,Grade-III
+03/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+07/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Grade-III
+14/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12500,12500,12500,Karnataka,Grade-III
+29/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,10000,10400,Karnataka,Grade-III
+03/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,14500,14500,Karnataka,Grade-III
+17/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+22/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,9750,12500,Karnataka,Grade-III
+15/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+23/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+27/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+02/04/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,24500,24500,24500,Karnataka,Imported
+11/05/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Imported
+26/06/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Imported
+20/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,10000,13800,Karnataka,Imported
+01/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,27000,22000,23600,Karnataka,Imported
+03/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,27000,26000,26600,Karnataka,Other
+27/05/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Other
+18/10/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1700,1700,1700,Karnataka,Grade-III
+29/01/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Grade-III
+03/02/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Grade-III
+16/03/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Imported
+01/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+07/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13800,13000,13400,Karnataka,Grade-III
+18/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+12/02/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+02/06/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,9500,9500,9500,Karnataka,Grade-III
+20/06/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,9500,9500,9500,Karnataka,Grade-III
+15/07/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12500,9000,11200,Karnataka,Grade-III
+21/07/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,10000,11800,Karnataka,Grade-III
+25/07/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+17/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+18/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+15/10/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+19/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,27000,22000,26000,Karnataka,Grade-III
+26/12/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,10200,12200,Karnataka,Grade-III
+27/12/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,10000,11000,Karnataka,Grade-III
+29/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,12000,12900,Karnataka,Imported
+11/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,9800,9800,9800,Karnataka,Imported
+25/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12100,10000,11200,Karnataka,Imported
+31/10/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10300,10300,10300,Karnataka,Imported
+11/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Imported
+15/07/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1200,1296,Karnataka,Imported
+15/11/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1700,1700,1700,Karnataka,Grade-III
+16/11/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,8000,8100,Karnataka,Grade-I
+08/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,8000,7000,7500,Karnataka,Grade-I
+15/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,8600,8900,Karnataka,Grade-I
+24/11/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,8000,8000,8000,Karnataka,Other
+29/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,20000,7000,7800,Karnataka,Other
+31/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,8900,8900,8900,Karnataka,Other
+18/01/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,8000,9700,Karnataka,Grade-I
+27/01/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-I
+11/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,36000,27000,27000,Karnataka,Grade-I
+14/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,36000,25000,26000,Karnataka,Grade-I
+15/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,35000,21000,25000,Karnataka,Grade-I
+28/01/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,6700,6700,6700,Karnataka,Grade-III
+10/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,28000,28000,28000,Karnataka,Grade-III
+17/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,19000,19000,Karnataka,Grade-III
+18/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+04/05/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,19000,19000,Karnataka,Grade-III
+22/07/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,9300,9300,9300,Karnataka,Grade-III
+31/07/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15700,15700,15700,Karnataka,Grade-III
+24/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,16000,16000,16000,Karnataka,Grade-III
+16/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14200,14000,14100,Karnataka,Grade-III
+19/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,11750,11750,11750,Karnataka,Grade-III
+24/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,14500,18000,Karnataka,Grade-III
+26/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+30/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,14000,14000,Karnataka,Grade-III
+12/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12,12,12,Karnataka,Grade-III
+16/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,13,13,13,Karnataka,Grade-III
+17/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14,14,14,Karnataka,Grade-III
+28/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,14500,14500,Karnataka,Grade-III
+02/05/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,7300,7300,7300,Karnataka,Imported
+17/07/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Imported
+01/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14,14,14,Karnataka,Imported
+05/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15400,15400,15400,Karnataka,Other
+14/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Other
+19/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,24500,20000,24000,Karnataka,Grade-I
+03/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,14500,14500,Karnataka,Grade-III
+12/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,22000,11000,18800,Karnataka,Grade-III
+14/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+19/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+20/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,12000,12600,Karnataka,Grade-III
+02/02/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+13/02/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,11400,11400,11400,Karnataka,Grade-III
+08/04/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+18/04/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,11000,11000,Karnataka,Grade-III
+24/04/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13400,13400,13400,Karnataka,Grade-III
+25/05/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,15500,15500,Karnataka,Grade-III
+01/06/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,9500,9500,9500,Karnataka,Grade-III
+29/07/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,11000,12100,Karnataka,Grade-III
+30/07/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+04/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,9750,9800,Karnataka,Grade-III
+08/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12500,12500,12500,Karnataka,Grade-III
+27/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+09/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,10000,10900,Karnataka,Grade-III
+10/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+12/10/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,9500,9500,9500,Karnataka,Grade-III
+26/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,9000,9000,9000,Karnataka,Grade-III
+31/12/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,8800,8800,8800,Karnataka,Grade-III
+21/05/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,12000,13300,Karnataka,Imported
+11/06/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,11000,11000,Karnataka,Imported
+12/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,11800,11800,11800,Karnataka,Imported
+03/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,9000,9000,9000,Karnataka,Imported
+07/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10200,10200,10200,Karnataka,Imported
+21/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,25000,22000,23000,Karnataka,Imported
+03/06/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-I
+05/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Grade-III
+06/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Grade-III
+22/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Grade-III
+13/03/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,24,24,24,Karnataka,Grade-III
+09/05/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,9500,9500,9500,Karnataka,Grade-III
+22/05/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,9500,9500,9500,Karnataka,Grade-III
+29/06/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+30/06/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,15500,15500,Karnataka,Grade-III
+05/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Grade-III
+12/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,22000,13000,15400,Karnataka,Grade-III
+18/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+24/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,17000,17200,Karnataka,Grade-III
+01/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Grade-III
+02/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17000,10000,11700,Karnataka,Grade-III
+06/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,12800,13600,Karnataka,Grade-III
+17/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,9750,9750,9750,Karnataka,Grade-III
+25/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,13000,14900,Karnataka,Grade-III
+01/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+20/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+27/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,16500,12000,15000,Karnataka,Grade-III
+01/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12700,12700,12700,Karnataka,Grade-III
+08/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,10000,10900,Karnataka,Grade-III
+13/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,18500,10000,14800,Karnataka,Grade-III
+31/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,9000,11800,Karnataka,Grade-III
+06/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+27/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,11500,11500,11500,Karnataka,Grade-III
+26/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,9750,9500,9600,Karnataka,Grade-III
+11/02/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,15500,15500,Karnataka,Imported
+30/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,14,10,12,Karnataka,Imported
+05/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,24500,23750,24000,Karnataka,Other
+16/01/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,2600,1500,2000,Karnataka,Grade-III
+03/10/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1700,1700,1700,Karnataka,Imported
+03/06/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1200,1200,1200,Karnataka,Grade-III
+01/06/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,2000,2000,2000,Karnataka,Imported
+18/06/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Imported
+29/05/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1200,1200,1200,Karnataka,Imported
+05/11/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1700,1700,1700,Karnataka,Grade-III
+11/11/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1700,1700,1700,Karnataka,Grade-III
+17/09/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Imported
+27/11/2023,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Grade-III
+02/12/2023,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Imported
+26/12/2023,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Imported
+29/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12,12,12,Karnataka,Grade-I
+30/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12,12,12,Karnataka,Grade-I
+10/07/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,11500,11500,11500,Karnataka,Grade-I
+05/09/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,14000,14000,Karnataka,Grade-III
+09/10/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,19000,19000,19000,Karnataka,Grade-III
+16/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12,12,12,Karnataka,Imported
+04/07/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,16,16,16,Karnataka,Other
+11/07/2025,Coconut,138,Mysore,Local,K.R.Nagar,2700,2700,2700,Karnataka,Grade-III
+19/12/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1900,1900,1900,Karnataka,Grade-I
+10/02/2025,Coconut,138,Mysore,FAQ,K.R.Nagar,2500,2500,2500,Karnataka,Other
+03/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Imported
+22/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Imported
+26/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,11500,11500,11500,Karnataka,Imported
+10/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14,14,14,Karnataka,Other
+04/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,14000,14500,Karnataka,Other
+29/12/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Other
+23/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Grade-I
+13/01/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+31/01/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,9700,9700,9700,Karnataka,Grade-III
+06/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,30000,12000,12100,Karnataka,Grade-III
+14/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+15/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+25/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+28/02/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,28000,28000,28000,Karnataka,Grade-III
+15/07/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,9000,9000,9000,Karnataka,Grade-III
+18/07/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15400,15400,15400,Karnataka,Grade-III
+20/07/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,15500,15500,Karnataka,Grade-III
+30/08/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,14300,14300,14300,Karnataka,Grade-III
+01/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+06/09/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,16000,15000,15400,Karnataka,Grade-III
+09/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,16800,10000,15200,Karnataka,Grade-III
+10/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,11700,11700,11700,Karnataka,Grade-III
+27/10/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+08/11/2017,Coconut,138,Mysore,FAQ,K.R.Nagar,13,13,13,Karnataka,Grade-III
+11/12/2023,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Grade-III
+25/09/2023,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1500,1500,Karnataka,Other
+15/04/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1200,1380,Karnataka,Grade-III
+24/06/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1200,1200,1200,Karnataka,Grade-III
+25/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+02/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,9750,12400,Karnataka,Grade-III
+04/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12700,12700,12700,Karnataka,Grade-III
+23/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+25/10/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,10000,10400,Karnataka,Grade-III
+05/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,16500,11700,12700,Karnataka,Grade-III
+13/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12250,10750,11400,Karnataka,Grade-III
+24/11/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,9500,10300,Karnataka,Grade-III
+06/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,26000,23500,25500,Karnataka,Grade-III
+14/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,11000,13200,Karnataka,Grade-III
+24/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,11000,11000,11000,Karnataka,Grade-III
+29/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+10/05/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,15000,15000,Karnataka,Imported
+24/06/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10,10,10,Karnataka,Imported
+08/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,10000,10200,Karnataka,Imported
+04/12/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,25000,23000,24700,Karnataka,Imported
+30/03/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,24500,24500,24500,Karnataka,Grade-I
+29/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,12000,12600,Karnataka,Grade-I
+03/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15,15,15,Karnataka,Grade-III
+18/01/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,16000,16000,16000,Karnataka,Grade-III
+19/02/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15000,14000,14400,Karnataka,Grade-III
+02/05/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,21000,21000,21000,Karnataka,Grade-III
+27/06/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,14500,14500,Karnataka,Grade-III
+28/06/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+03/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+14/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,10000,12750,Karnataka,Grade-III
+23/07/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+09/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,15600,15600,15600,Karnataka,Grade-III
+27/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13500,13500,13500,Karnataka,Grade-III
+28/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+29/08/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,13,13,13,Karnataka,Grade-III
+05/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+17/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+18/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,12500,12500,12500,Karnataka,Grade-III
+22/09/2018,Coconut,138,Mysore,FAQ,K.R.Nagar,17500,10000,13500,Karnataka,Grade-III
+23/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,26000,23000,24000,Karnataka,Grade-I
+08/12/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-I
+23/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+09/02/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+16/02/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+08/05/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,9000,9000,9000,Karnataka,Grade-III
+24/05/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,15500,15500,15500,Karnataka,Grade-III
+21/06/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14500,14500,14500,Karnataka,Grade-III
+05/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Grade-III
+25/08/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,9750,9750,9750,Karnataka,Grade-III
+07/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,10800,10800,10800,Karnataka,Grade-III
+16/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,14000,14000,14000,Karnataka,Grade-III
+26/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+17/10/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12600,12600,12600,Karnataka,Grade-III
+24/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,26000,22000,24000,Karnataka,Grade-III
+28/12/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,12000,12000,Karnataka,Grade-III
+22/01/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,13000,13000,13000,Karnataka,Imported
+13/06/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,9500,9500,9500,Karnataka,Imported
+08/09/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12500,9750,10600,Karnataka,Imported
+25/11/2019,Coconut,138,Mysore,FAQ,K.R.Nagar,12000,8000,10000,Karnataka,Other
+19/05/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,10,10,10,Karnataka,Grade-I
+09/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12,12,12,Karnataka,Grade-I
+02/07/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,11,11,11,Karnataka,Grade-I
+01/01/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+05/01/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,10000,10000,Karnataka,Grade-III
+18/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12,12,12,Karnataka,Grade-III
+19/06/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,12,12,12,Karnataka,Grade-III
+04/11/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,35000,25000,30000,Karnataka,Grade-III
+05/11/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,29000,27000,28000,Karnataka,Grade-III
+11/03/2020,Coconut,138,Mysore,FAQ,K.R.Nagar,36000,36000,36000,Karnataka,Imported
+02/11/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,7400,7000,7300,Karnataka,Grade-I
+07/11/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,7500,6300,6700,Karnataka,Grade-I
+25/11/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,8000,8000,8000,Karnataka,Grade-I
+20/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,20000,10000,10100,Karnataka,Grade-I
+21/12/2016,Coconut,138,Mysore,FAQ,K.R.Nagar,10000,8000,9300,Karnataka,Other
+10/10/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1700,1700,1700,Karnataka,Grade-III
+25/10/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,2000,2000,2000,Karnataka,Grade-III
+21/11/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1700,1700,1700,Karnataka,Grade-III
+10/09/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1500,1400,1480,Karnataka,Grade-III
+23/08/2024,Coconut,138,Mysore,FAQ,K.R.Nagar,1400,1400,1400,Karnataka,Grade-III
+25/04/2026,Coconut,138,Mysore,Small,K.R.Nagar APMC,30000,30000,30000,Karnataka,Grade-III
+20/01/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,15000,16500,Karnataka,Grade-I
+27/02/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,16000,17000,Karnataka,Grade-I
+11/04/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,18000,19000,Karnataka,Grade-I
+05/05/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,18000,19000,Karnataka,Grade-I
+30/05/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+05/07/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+27/08/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+06/10/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+16/11/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+29/11/2016,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),9000,6500,7750,Karnataka,Grade-I
+05/12/2016,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),8500,6500,7500,Karnataka,Grade-I
+22/12/2016,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),10000,8000,9000,Karnataka,Grade-I
+17/01/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,8000,10000,Karnataka,Grade-I
+28/04/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,10000,11000,Karnataka,Grade-I
+10/05/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,8000,10000,Karnataka,Grade-I
+24/05/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),11000,9000,10000,Karnataka,Grade-I
+08/06/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),1500,1000,1200,Karnataka,Grade-I
+20/07/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,10000,11000,Karnataka,Grade-I
+04/09/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,12000,14000,Karnataka,Grade-I
+15/09/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,10000,12000,Karnataka,Grade-I
+20/09/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,10000,13000,Karnataka,Grade-I
+23/09/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,12000,14000,Karnataka,Grade-I
+25/09/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),15000,12000,13500,Karnataka,Grade-I
+28/10/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,12000,15000,Karnataka,Grade-I
+16/11/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+24/07/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18,12,17,Karnataka,Grade-I
+18/06/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18,13,17,Karnataka,Grade-I
+31/05/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18,18,18,Karnataka,Grade-I
+29/02/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),15,15,15,Karnataka,Grade-I
+22/03/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20,15,18,Karnataka,Grade-I
+27/03/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18,12,17,Karnataka,Grade-I
+22/04/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18,15,17,Karnataka,Grade-I
+05/01/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),1600,1600,1600,Karnataka,Grade-I
+27/01/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,16000,16000,Karnataka,Grade-I
+23/02/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),17000,17000,17000,Karnataka,Grade-I
+03/03/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),17000,17000,17000,Karnataka,Grade-I
+13/04/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+10/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,16000,16000,Karnataka,Grade-I
+14/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),17000,17000,17000,Karnataka,Grade-I
+23/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,14000,14000,Karnataka,Grade-I
+10/06/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22000,15000,20000,Karnataka,Grade-I
+15/06/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,14000,14000,Karnataka,Grade-I
+05/09/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),15000,9000,12000,Karnataka,Grade-I
+31/01/2025,Coconut,138,Mysore,Ref grade-1,Mysore (Bandipalya),30000,30000,30000,Karnataka,Grade-I
+27/01/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+25/02/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+16/03/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+05/04/2025,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),35000,20000,32000,Karnataka,Grade-I
+15/09/2025,Coconut,138,Mysore,Ref grade-1,Mysore (Bandipalya),30000,30000,30000,Karnataka,Grade-I
+18/09/2025,Coconut,138,Mysore,Ref grade-1,Mysore (Bandipalya),33000,33000,33000,Karnataka,Grade-I
+28/10/2025,Coconut,138,Mysore,Ref grade-1,Mysore (Bandipalya),25000,25000,25000,Karnataka,Grade-I
+08/02/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+12/02/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,13000,16500,Karnataka,Grade-I
+12/03/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+15/04/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+26/04/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+20/08/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+30/08/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+04/10/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+31/10/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+13/11/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+21/11/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+24/02/2025,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,25000,25000,Karnataka,Grade-I
+14/01/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),2200,1500,2000,Karnataka,Grade-I
+25/04/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,10000,11000,Karnataka,Grade-I
+12/06/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,15000,16000,Karnataka,Grade-I
+15/06/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,16000,Karnataka,Grade-I
+12/07/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),15500,15500,15500,Karnataka,Grade-I
+14/07/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,16000,16000,Karnataka,Grade-I
+26/03/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,16000,17000,Karnataka,Grade-I
+31/05/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+07/06/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+31/07/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+21/08/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+30/08/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+30/10/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+03/11/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,16000,18000,Karnataka,Grade-I
+28/11/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+01/02/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+07/02/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+15/02/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+11/03/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+15/03/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,13000,16500,Karnataka,Grade-I
+23/04/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+04/06/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+19/06/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+29/08/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+19/09/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,10000,15000,Karnataka,Grade-I
+14/10/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,12000,15000,Karnataka,Grade-I
+01/12/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+13/12/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+23/12/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+06/05/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,16000,16000,Karnataka,Grade-I
+28/06/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),10000,10000,10000,Karnataka,Grade-I
+04/12/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,14000,14000,Karnataka,Grade-I
+22/04/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,8000,10000,Karnataka,Grade-I
+11/05/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,8000,10000,Karnataka,Grade-I
+01/08/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,10000,11000,Karnataka,Grade-I
+14/11/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),1800,1400,1600,Karnataka,Grade-I
+11/12/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+12/12/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+27/02/2025,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,20000,22000,Karnataka,Grade-I
+01/02/2025,Coconut,138,Mysore,Ref grade-1,Mysore (Bandipalya),20000,20000,20000,Karnataka,Grade-I
+11/09/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18,18,18,Karnataka,Grade-I
+23/09/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20,18,19,Karnataka,Grade-I
+09/09/2025,Coconut,138,Mysore,Ref grade-1,Mysore (Bandipalya),33000,33000,33000,Karnataka,Grade-I
+18/01/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+11/02/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+28/02/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+12/03/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+23/03/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+22/05/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),13500,12500,13000,Karnataka,Grade-I
+03/05/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),17,12,16,Karnataka,Grade-I
+08/05/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18,14,16,Karnataka,Grade-I
+17/04/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20,15,18,Karnataka,Grade-I
+15/07/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),24,18,21,Karnataka,Grade-I
+02/07/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22,15,18,Karnataka,Grade-I
+15/02/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,12000,18000,Karnataka,Grade-I
+30/04/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),1800,1600,1700,Karnataka,Grade-I
+18/07/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),13,13,13,Karnataka,Grade-I
+29/07/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),15000,13000,14000,Karnataka,Grade-I
+02/08/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12500,12500,12500,Karnataka,Grade-I
+30/08/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,18000,20000,Karnataka,Grade-I
+26/09/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),17000,17000,17000,Karnataka,Grade-I
+31/01/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22000,15000,18000,Karnataka,Grade-I
+05/02/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,18000,Karnataka,Grade-I
+09/04/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+12/05/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+05/07/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25,15,20,Karnataka,Grade-I
+10/07/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25,15,20,Karnataka,Grade-I
+20/07/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),24,18,21,Karnataka,Grade-I
+28/09/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25,10,20,Karnataka,Grade-I
+29/11/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),34,31,32,Karnataka,Grade-I
+11/11/2016,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,5000,8500,Karnataka,Grade-I
+19/11/2016,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),10000,10000,10000,Karnataka,Grade-I
+21/04/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,12000,12000,Karnataka,Grade-I
+29/05/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),13000,13000,13000,Karnataka,Grade-I
+06/06/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),15000,10000,13000,Karnataka,Grade-I
+28/07/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22000,18000,20000,Karnataka,Grade-I
+17/11/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,10000,15000,Karnataka,Grade-I
+14/07/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),1200,1000,1100,Karnataka,Grade-I
+05/08/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,15000,16500,Karnataka,Grade-I
+03/11/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,12000,14000,Karnataka,Grade-I
+30/12/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+07/03/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,16000,17000,Karnataka,Grade-I
+22/03/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,16000,18000,Karnataka,Grade-I
+23/03/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,16000,17000,Karnataka,Grade-I
+15/05/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+21/05/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+25/06/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+13/11/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,13000,16500,Karnataka,Grade-I
+06/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,16000,16000,Karnataka,Grade-I
+11/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,14000,14000,Karnataka,Grade-I
+12/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,14000,14000,Karnataka,Grade-I
+17/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),1400,1400,1400,Karnataka,Grade-I
+21/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+21/06/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,18000,Karnataka,Grade-I
+11/07/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),13000,11000,12000,Karnataka,Grade-I
+27/07/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12500,12500,12500,Karnataka,Grade-I
+11/08/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22000,10000,16000,Karnataka,Grade-I
+05/01/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,13000,13000,Karnataka,Grade-I
+09/01/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+19/01/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+30/09/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+29/11/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+17/12/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+18/03/2025,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),40000,30000,36000,Karnataka,Grade-I
+14/02/2025,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),30000,20000,25000,Karnataka,Grade-I
+28/02/2025,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,25000,25000,Karnataka,Grade-I
+08/07/2025,Coconut,138,Mysore,Ref grade-1,Mysore (Bandipalya),30000,30000,30000,Karnataka,Grade-I
+06/09/2025,Coconut,138,Mysore,Ref grade-1,Mysore (Bandipalya),20000,20000,20000,Karnataka,Grade-I
+07/10/2025,Coconut,138,Mysore,Ref grade-1,Mysore (Bandipalya),33000,33000,33000,Karnataka,Grade-I
+31/01/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,10000,11000,Karnataka,Grade-I
+03/05/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,10000,12000,Karnataka,Grade-I
+16/05/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,9000,10000,Karnataka,Grade-I
+26/07/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,10000,11000,Karnataka,Grade-I
+22/08/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),15000,10000,12500,Karnataka,Grade-I
+16/10/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,12000,15000,Karnataka,Grade-I
+09/11/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),1800,1300,1550,Karnataka,Grade-I
+05/12/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+26/12/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+05/01/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+24/01/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+19/02/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+04/05/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+10/05/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+22/08/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+11/09/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+03/10/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+02/11/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+03/12/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+12/12/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+19/03/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,16000,17000,Karnataka,Grade-I
+09/04/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,16000,18000,Karnataka,Grade-I
+10/05/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,16000,18000,Karnataka,Grade-I
+14/05/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,16000,18000,Karnataka,Grade-I
+29/05/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+03/07/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+23/07/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+16/08/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+03/09/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,13000,16500,Karnataka,Grade-I
+11/09/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+11/12/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+08/07/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16,14,15,Karnataka,Grade-I
+04/01/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,17000,17000,Karnataka,Grade-I
+08/11/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20,20,20,Karnataka,Grade-I
+09/11/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20,20,20,Karnataka,Grade-I
+29/11/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),23,15,20,Karnataka,Grade-I
+05/08/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18,13,16,Karnataka,Grade-I
+04/04/2025,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),35000,20000,33000,Karnataka,Grade-I
+24/03/2025,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),40000,30000,38000,Karnataka,Grade-I
+22/03/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22000,8000,15000,Karnataka,Grade-I
+16/04/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,16000,17000,Karnataka,Grade-I
+22/04/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22000,16000,19000,Karnataka,Grade-I
+26/04/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22000,16000,19000,Karnataka,Grade-I
+13/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,16000,16000,Karnataka,Grade-I
+16/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,14000,14000,Karnataka,Grade-I
+03/06/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),21000,10000,15500,Karnataka,Grade-I
+05/07/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),15000,8000,12000,Karnataka,Grade-I
+13/03/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,10000,17500,Karnataka,Grade-I
+05/05/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,15000,16000,Karnataka,Grade-I
+30/05/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),1500,1300,1400,Karnataka,Grade-I
+22/06/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,15000,Karnataka,Grade-I
+10/07/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12900,12900,12900,Karnataka,Grade-I
+22/08/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),15,12,14,Karnataka,Grade-I
+20/11/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,10000,15000,Karnataka,Grade-I
+01/08/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,12000,12000,Karnataka,Grade-I
+18/02/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+09/03/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+09/07/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25,15,20,Karnataka,Grade-I
+22/07/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25,12,18,Karnataka,Grade-I
+22/09/2025,Coconut,138,Mysore,Ref grade-1,Mysore (Bandipalya),33000,33000,33000,Karnataka,Grade-I
+25/10/2025,Coconut,138,Mysore,Ref grade-1,Mysore (Bandipalya),33000,33000,33000,Karnataka,Grade-I
+06/01/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),1700,1700,1700,Karnataka,Grade-I
+21/03/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22000,8000,15000,Karnataka,Grade-I
+07/04/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,16000,20000,Karnataka,Grade-I
+19/04/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,17000,Karnataka,Grade-I
+29/04/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),1800,1600,1700,Karnataka,Grade-I
+03/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,16000,16000,Karnataka,Grade-I
+18/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,14000,14000,Karnataka,Grade-I
+24/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,14000,14000,Karnataka,Grade-I
+27/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,14000,14000,Karnataka,Grade-I
+30/05/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,10000,15000,Karnataka,Grade-I
+08/06/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),21000,15000,18000,Karnataka,Grade-I
+18/06/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),17000,13000,13000,Karnataka,Grade-I
+20/06/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),2000,1800,1800,Karnataka,Grade-I
+30/06/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),15000,9100,12000,Karnataka,Grade-I
+09/08/2022,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22000,10000,16000,Karnataka,Grade-I
+19/07/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),24,18,21,Karnataka,Grade-I
+23/07/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),27,12,20,Karnataka,Grade-I
+18/08/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25,15,16,Karnataka,Grade-I
+08/09/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25,15,20,Karnataka,Grade-I
+19/10/2021,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),17,17,17,Karnataka,Grade-I
+09/05/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,8000,11000,Karnataka,Grade-I
+17/05/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,8000,10000,Karnataka,Grade-I
+16/06/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),1500,1000,1200,Karnataka,Grade-I
+08/08/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),10000,9000,9500,Karnataka,Grade-I
+13/09/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,12000,15000,Karnataka,Grade-I
+04/12/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+08/12/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+29/12/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+25/04/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),9000,6000,7500,Karnataka,Other
+20/07/2017,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),12000,10000,11000,Karnataka,Other
+02/05/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),15000,15000,15000,Karnataka,Grade-I
+09/06/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,13000,15000,Karnataka,Grade-I
+09/11/2023,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),17000,14000,15000,Karnataka,Grade-I
+02/01/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),14000,13000,13000,Karnataka,Grade-I
+23/03/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22,18,20,Karnataka,Grade-I
+03/06/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16,16,16,Karnataka,Grade-I
+07/06/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20,15,18,Karnataka,Grade-I
+30/01/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+12/02/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,16000,17000,Karnataka,Grade-I
+21/02/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,16000,17000,Karnataka,Grade-I
+28/02/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,16000,17000,Karnataka,Grade-I
+09/05/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,16000,18000,Karnataka,Grade-I
+11/06/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+12/06/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,16000,18000,Karnataka,Grade-I
+21/06/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+16/07/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,14000,16000,Karnataka,Grade-I
+27/07/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+14/08/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+18/08/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+24/08/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+20/09/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+27/09/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+23/11/2018,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+04/01/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+18/03/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,15000,17500,Karnataka,Grade-I
+26/03/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+03/04/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+04/04/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+05/04/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+12/04/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+20/04/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,13000,16500,Karnataka,Grade-I
+25/05/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,14000,17000,Karnataka,Grade-I
+23/07/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+16/08/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+16/10/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),20000,12000,16000,Karnataka,Grade-I
+16/11/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18000,10000,14000,Karnataka,Grade-I
+26/12/2019,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),16000,10000,13000,Karnataka,Grade-I
+10/02/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),22000,15000,19000,Karnataka,Grade-I
+11/03/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+19/03/2020,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),25000,15000,20000,Karnataka,Grade-I
+03/04/2025,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),35000,20000,32000,Karnataka,Grade-I
+07/04/2025,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),35000,20000,30000,Karnataka,Grade-I
+16/08/2024,Coconut,138,Mysore,FAQ,Mysore (Bandipalya),18,18,18,Karnataka,Grade-I
+05/11/2025,Coconut,138,Mysore,Grade Range-1,Mysore (Bandipalya) APMC,30000,20000,20000,Karnataka,Grade-I
+05/01/2018,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+29/06/2018,Coconut,138,Mysore,FAQ,Nanjangud,12000,8000,9000,Karnataka,Grade-I
+10/07/2018,Coconut,138,Mysore,FAQ,Nanjangud,12000,9000,10000,Karnataka,Grade-I
+26/07/2018,Coconut,138,Mysore,FAQ,Nanjangud,12000,9000,10000,Karnataka,Grade-I
+03/08/2018,Coconut,138,Mysore,FAQ,Nanjangud,12000,9000,11000,Karnataka,Grade-I
+07/08/2018,Coconut,138,Mysore,FAQ,Nanjangud,12000,11000,11000,Karnataka,Grade-I
+14/08/2018,Coconut,138,Mysore,FAQ,Nanjangud,13000,12000,13000,Karnataka,Grade-I
+06/09/2018,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+21/09/2018,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+26/09/2018,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+20/11/2018,Coconut,138,Mysore,FAQ,Nanjangud,9700,9700,9700,Karnataka,Grade-I
+06/12/2018,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+07/11/2016,Coconut,138,Mysore,FAQ,Nanjangud,7000,7000,7000,Karnataka,Grade-I
+10/11/2016,Coconut,138,Mysore,FAQ,Nanjangud,6500,6500,6500,Karnataka,Grade-I
+11/11/2016,Coconut,138,Mysore,FAQ,Nanjangud,7000,7000,7000,Karnataka,Grade-I
+15/11/2016,Coconut,138,Mysore,FAQ,Nanjangud,7000,7000,7000,Karnataka,Grade-I
+18/11/2016,Coconut,138,Mysore,FAQ,Nanjangud,7000,7000,7000,Karnataka,Grade-I
+22/11/2016,Coconut,138,Mysore,FAQ,Nanjangud,9000,8000,9000,Karnataka,Grade-I
+05/12/2016,Coconut,138,Mysore,FAQ,Nanjangud,10000,7000,10000,Karnataka,Grade-I
+08/12/2016,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+15/12/2016,Coconut,138,Mysore,FAQ,Nanjangud,7750,7750,7750,Karnataka,Grade-I
+07/01/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,8000,10000,Karnataka,Grade-I
+28/02/2017,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+07/07/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,9000,9000,Karnataka,Grade-I
+28/07/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+09/08/2017,Coconut,138,Mysore,FAQ,Nanjangud,11000,11000,11000,Karnataka,Grade-I
+14/09/2017,Coconut,138,Mysore,FAQ,Nanjangud,15000,11000,15000,Karnataka,Grade-I
+24/10/2017,Coconut,138,Mysore,FAQ,Nanjangud,12500,12500,12500,Karnataka,Grade-I
+29/12/2017,Coconut,138,Mysore,FAQ,Nanjangud,18000,18000,18000,Karnataka,Grade-I
+16/06/2020,Coconut,138,Mysore,FAQ,Nanjangud,8000,8000,8000,Karnataka,Grade-I
+25/06/2019,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+28/08/2019,Coconut,138,Mysore,FAQ,Nanjangud,9700,9700,9700,Karnataka,Grade-I
+02/11/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+20/11/2019,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+24/12/2019,Coconut,138,Mysore,FAQ,Nanjangud,9700,9700,9700,Karnataka,Grade-I
+26/06/2018,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+30/08/2018,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+31/08/2018,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+09/10/2018,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+30/10/2018,Coconut,138,Mysore,FAQ,Nanjangud,7760,7760,7760,Karnataka,Grade-I
+18/06/2019,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+19/06/2019,Coconut,138,Mysore,FAQ,Nanjangud,9700,9000,9000,Karnataka,Grade-I
+02/08/2019,Coconut,138,Mysore,FAQ,Nanjangud,9000,8000,8000,Karnataka,Grade-I
+05/12/2019,Coconut,138,Mysore,FAQ,Nanjangud,1100,1100,1100,Karnataka,Grade-I
+07/12/2019,Coconut,138,Mysore,FAQ,Nanjangud,8000,8000,8000,Karnataka,Grade-I
+17/12/2019,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+02/11/2016,Coconut,138,Mysore,FAQ,Nanjangud,6000,6000,6000,Karnataka,Grade-I
+06/12/2016,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+29/12/2016,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+09/01/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+24/01/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+14/07/2017,Coconut,138,Mysore,FAQ,Nanjangud,12500,11000,12500,Karnataka,Grade-I
+18/08/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+05/09/2017,Coconut,138,Mysore,FAQ,Nanjangud,14000,14000,14000,Karnataka,Grade-I
+18/09/2017,Coconut,138,Mysore,FAQ,Nanjangud,15000,14000,15000,Karnataka,Grade-I
+25/09/2017,Coconut,138,Mysore,FAQ,Nanjangud,12500,12500,12500,Karnataka,Grade-I
+17/10/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+24/11/2017,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+01/06/2020,Coconut,138,Mysore,FAQ,Nanjangud,1100,1100,1100,Karnataka,Grade-I
+24/06/2020,Coconut,138,Mysore,FAQ,Nanjangud,8000,8000,8000,Karnataka,Grade-I
+20/08/2020,Coconut,138,Mysore,FAQ,Nanjangud,1400,1400,1400,Karnataka,Grade-I
+27/08/2020,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+04/11/2016,Coconut,138,Mysore,FAQ,Nanjangud,7000,6000,6000,Karnataka,Grade-I
+01/12/2016,Coconut,138,Mysore,FAQ,Nanjangud,7000,7000,7000,Karnataka,Grade-I
+31/12/2016,Coconut,138,Mysore,FAQ,Nanjangud,10000,8000,10000,Karnataka,Grade-I
+11/01/2017,Coconut,138,Mysore,FAQ,Nanjangud,6000,6000,6000,Karnataka,Grade-I
+27/01/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,8000,10000,Karnataka,Grade-I
+23/08/2017,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+28/08/2017,Coconut,138,Mysore,FAQ,Nanjangud,13000,11000,13000,Karnataka,Grade-I
+04/12/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+13/08/2018,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+04/09/2018,Coconut,138,Mysore,FAQ,Nanjangud,9750,9750,9750,Karnataka,Grade-I
+04/10/2018,Coconut,138,Mysore,FAQ,Nanjangud,9500,7760,9500,Karnataka,Grade-I
+12/10/2018,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+29/10/2018,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+12/12/2018,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+18/12/2018,Coconut,138,Mysore,FAQ,Nanjangud,9700,9700,9700,Karnataka,Grade-I
+20/12/2018,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+09/01/2019,Coconut,138,Mysore,FAQ,Nanjangud,12000,12000,12000,Karnataka,Grade-I
+05/02/2019,Coconut,138,Mysore,FAQ,Nanjangud,7000,7000,7000,Karnataka,Grade-I
+06/08/2019,Coconut,138,Mysore,FAQ,Nanjangud,9700,9000,9000,Karnataka,Grade-I
+23/08/2019,Coconut,138,Mysore,FAQ,Nanjangud,10000,8000,10000,Karnataka,Grade-I
+17/09/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+21/09/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+19/10/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+26/11/2019,Coconut,138,Mysore,FAQ,Nanjangud,9700,9700,9700,Karnataka,Grade-I
+04/01/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+13/01/2017,Coconut,138,Mysore,FAQ,Nanjangud,7000,7000,7000,Karnataka,Grade-I
+19/06/2017,Coconut,138,Mysore,FAQ,Nanjangud,20000,20000,20000,Karnataka,Grade-I
+11/08/2017,Coconut,138,Mysore,FAQ,Nanjangud,13000,13000,13000,Karnataka,Grade-I
+21/08/2017,Coconut,138,Mysore,FAQ,Nanjangud,12000,11000,12000,Karnataka,Grade-I
+03/11/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+09/11/2017,Coconut,138,Mysore,FAQ,Nanjangud,15000,14500,15000,Karnataka,Grade-I
+23/11/2017,Coconut,138,Mysore,FAQ,Nanjangud,15000,9000,15000,Karnataka,Grade-I
+28/11/2017,Coconut,138,Mysore,FAQ,Nanjangud,14000,14000,14000,Karnataka,Grade-I
+29/11/2017,Coconut,138,Mysore,FAQ,Nanjangud,11000,9000,11000,Karnataka,Grade-I
+07/06/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+19/09/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+05/11/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+14/11/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+25/06/2018,Coconut,138,Mysore,FAQ,Nanjangud,11000,10000,11000,Karnataka,Grade-I
+03/07/2018,Coconut,138,Mysore,FAQ,Nanjangud,13000,9000,12000,Karnataka,Grade-I
+08/08/2018,Coconut,138,Mysore,FAQ,Nanjangud,11000,11000,11000,Karnataka,Grade-I
+09/08/2018,Coconut,138,Mysore,FAQ,Nanjangud,9700,9700,9700,Karnataka,Grade-I
+23/11/2018,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+13/01/2025,Coconut,138,Mysore,FAQ,Nanjangud,11000,11000,11000,Karnataka,Grade-I
+03/01/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+02/02/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+13/02/2017,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+21/02/2017,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+20/05/2017,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+10/08/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+14/08/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+26/09/2017,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+10/10/2017,Coconut,138,Mysore,FAQ,Nanjangud,11000,10000,10000,Karnataka,Grade-I
+13/10/2017,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+07/11/2017,Coconut,138,Mysore,FAQ,Nanjangud,11000,10000,10000,Karnataka,Grade-I
+13/12/2017,Coconut,138,Mysore,FAQ,Nanjangud,11000,9000,10000,Karnataka,Grade-I
+26/12/2017,Coconut,138,Mysore,FAQ,Nanjangud,11000,11000,11000,Karnataka,Grade-I
+06/01/2018,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+21/06/2018,Coconut,138,Mysore,FAQ,Nanjangud,11000,10000,10000,Karnataka,Grade-I
+17/07/2018,Coconut,138,Mysore,FAQ,Nanjangud,12000,9000,10000,Karnataka,Grade-I
+24/09/2018,Coconut,138,Mysore,FAQ,Nanjangud,9000,7760,9000,Karnataka,Grade-I
+12/06/2019,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+29/07/2019,Coconut,138,Mysore,FAQ,Nanjangud,10000,9500,9500,Karnataka,Grade-I
+30/08/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+12/09/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+20/09/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+24/09/2019,Coconut,138,Mysore,FAQ,Nanjangud,9750,9600,9750,Karnataka,Grade-I
+03/10/2019,Coconut,138,Mysore,FAQ,Nanjangud,9750,9750,9750,Karnataka,Grade-I
+17/10/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+21/10/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+07/11/2019,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+19/11/2019,Coconut,138,Mysore,FAQ,Nanjangud,10700,10000,10700,Karnataka,Grade-I
+28/05/2020,Coconut,138,Mysore,FAQ,Nanjangud,1100,1100,1100,Karnataka,Grade-I
+02/06/2020,Coconut,138,Mysore,FAQ,Nanjangud,8000,8000,8000,Karnataka,Grade-I
+06/06/2020,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+30/06/2020,Coconut,138,Mysore,FAQ,Nanjangud,8000,8000,8000,Karnataka,Grade-I
+10/08/2020,Coconut,138,Mysore,FAQ,Nanjangud,9000,9000,9000,Karnataka,Grade-I
+05/11/2016,Coconut,138,Mysore,FAQ,Nanjangud,6500,6500,6500,Karnataka,Grade-I
+23/11/2016,Coconut,138,Mysore,FAQ,Nanjangud,6500,6500,6500,Karnataka,Grade-I
+25/11/2016,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+07/12/2016,Coconut,138,Mysore,FAQ,Nanjangud,10000,9000,9000,Karnataka,Grade-I
+20/12/2016,Coconut,138,Mysore,FAQ,Nanjangud,10000,10000,10000,Karnataka,Grade-I
+21/12/2016,Coconut,138,Mysore,FAQ,Nanjangud,7500,7500,7500,Karnataka,Grade-I
+23/12/2016,Coconut,138,Mysore,FAQ,Nanjangud,9500,9500,9500,Karnataka,Grade-I
+19/11/2024,Coconut,138,Mysore,FAQ,Nanjangud,24,24,24,Karnataka,Grade-I
+30/10/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,9,9,9,Karnataka,Coconut
+15/11/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,9,9,9,Karnataka,Coconut
+24/12/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,10,10,10,Karnataka,Coconut
+19/09/2025,Coconut,138,Mysore,Local,Piriya Pattana,20,17,18,Karnataka,Coconut
+21/01/2019,Coconut,138,Mysore,FAQ,Piriya Pattana,10,10,10,Karnataka,Coconut
+04/03/2019,Coconut,138,Mysore,FAQ,Piriya Pattana,13,13,13,Karnataka,Coconut
+03/10/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,9,9,9,Karnataka,Coconut
+30/11/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,9,9,9,Karnataka,Coconut
+31/12/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,10,10,10,Karnataka,Coconut
+14/10/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,9,9,9,Karnataka,Coconut
+18/11/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,9,9,9,Karnataka,Coconut
+14/01/2019,Coconut,138,Mysore,FAQ,Piriya Pattana,10,10,10,Karnataka,Coconut
+18/02/2019,Coconut,138,Mysore,FAQ,Piriya Pattana,13,13,13,Karnataka,Coconut
+15/12/2019,Coconut,138,Mysore,FAQ,Piriya Pattana,13,13,13,Karnataka,Coconut
+18/09/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,9,9,9,Karnataka,Coconut
+03/11/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,10,10,10,Karnataka,Coconut
+07/11/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,9,9,9,Karnataka,Coconut
+03/12/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,10,10,10,Karnataka,Coconut
+25/09/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,20,20,20,Karnataka,Coconut
+04/11/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,9,9,9,Karnataka,Coconut
+10/12/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,9,9,9,Karnataka,Coconut
+22/12/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,12,12,12,Karnataka,Coconut
+26/12/2018,Coconut,138,Mysore,FAQ,Piriya Pattana,12,12,12,Karnataka,Coconut
+04/02/2019,Coconut,138,Mysore,FAQ,Piriya Pattana,10,10,10,Karnataka,Coconut
+22/12/2019,Coconut,138,Mysore,FAQ,Piriya Pattana,13,13,13,Karnataka,Coconut
+29/12/2019,Coconut,138,Mysore,FAQ,Piriya Pattana,13,13,13,Karnataka,Coconut
+05/03/2026,Coconut,138,Mysore,Local,Piriya Pattana APMC,20,20,20,Karnataka,Coconut
+13/11/2025,Coconut,138,Mysore,Local,Piriya Pattana APMC,15,15,15,Karnataka,Coconut
+01/01/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+03/01/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+11/01/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+09/02/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/02/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+01/03/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/03/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+26/03/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+10/04/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+23/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+04/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+06/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+03/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+23/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+27/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+29/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+05/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+11/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+12/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+14/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+17/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+03/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,10000,10000,Karnataka,Grade-I
+05/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,13000,9000,9000,Karnataka,Grade-I
+11/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+07/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+16/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+17/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+27/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+28/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+29/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+07/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+12/12/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+22/12/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+26/12/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+28/12/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+02/01/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+07/01/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+24/04/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+25/05/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+11/06/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+13/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+15/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+26/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+01/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+08/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+28/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+30/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+22/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+28/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+03/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+04/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+25/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+27/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+07/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+15/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+18/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,60006,6000,6000,Karnataka,Grade-I
+04/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+08/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+12/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+15/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+20/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+29/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+06/08/2024,Coconut,138,Mysore,FAQ,Santhesargur,10000,10000,10000,Karnataka,Grade-I
+30/01/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+03/04/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+02/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+04/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+09/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+05/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+09/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+13/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+15/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+17/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+20/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+23/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+11/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+16/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+17/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+20/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+28/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+29/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+12/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+15/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+22/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+05/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+07/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+09/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+17/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+19/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+25/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/10/2024,Coconut,138,Mysore,FAQ,Santhesargur,10,10,10,Karnataka,Grade-I
+07/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+08/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+10/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+21/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+23/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+28/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+30/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+16/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+26/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+02/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+10/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+24/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+04/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+08/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+27/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+30/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+19/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+24/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+15/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+22/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+09/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+19/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+22/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+27/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+12/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+20/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+23/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+24/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+12/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+21/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+23/12/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+08/01/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/01/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+05/02/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+12/02/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+03/03/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+19/04/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+04/05/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+25/05/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+01/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+04/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+05/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+08/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+21/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+25/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+29/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+09/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+12/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+18/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+21/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+31/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+02/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+06/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+08/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+14/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+18/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+01/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+15/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+04/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+09/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,13000,9000,10000,Karnataka,Grade-I
+29/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+03/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+15/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+03/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+06/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+07/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+10/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+11/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+12/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+24/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+04/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+31/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+05/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,10000,10000,10000,Karnataka,Grade-I
+07/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,10000,10000,10000,Karnataka,Grade-I
+22/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+06/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+28/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+01/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+15/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+25/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+26/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+30/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+06/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+08/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+20/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,8000,8000,Karnataka,Grade-I
+26/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+30/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+03/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+04/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+06/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+17/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+18/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+27/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,8000,8000,Karnataka,Grade-I
+08/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+22/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+25/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+10/12/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+13/12/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+26/12/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+04/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+14/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+18/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+05/12/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+09/12/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+19/12/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+31/01/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+13/02/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+04/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+07/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+20/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+07/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+23/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+08/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+15/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+18/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+09/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+11/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+19/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+08/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+13/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+17/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+20/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+21/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+27/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,60006,6000,6000,Karnataka,Grade-I
+06/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+27/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+23/01/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+28/01/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,8000,8000,Karnataka,Grade-I
+03/02/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+06/02/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+12/02/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+14/02/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+09/03/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+11/03/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+21/04/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+21/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+27/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+02/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+22/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+28/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+30/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,10000,10000,10000,Karnataka,Grade-I
+04/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+09/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+12/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+23/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,10000,10000,10000,Karnataka,Grade-I
+14/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+17/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+02/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+10/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+22/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+24/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+11/10/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+13/10/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+14/10/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+10/11/2020,Coconut,138,Mysore,FAQ,Santhesargur,15000,15000,15000,Karnataka,Grade-I
+29/06/2024,Coconut,138,Mysore,FAQ,Santhesargur,1000,1000,1000,Karnataka,Grade-I
+23/03/2021,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+12/03/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+24/03/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+01/04/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+06/04/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+14/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+17/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+22/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+28/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+04/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+12/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+21/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,9000,9000,Karnataka,Grade-I
+02/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,1000,1000,1000,Karnataka,Grade-I
+07/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+14/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+25/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+29/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+31/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+01/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+08/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+11/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,10000,10000,10000,Karnataka,Grade-I
+15/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+23/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+02/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+19/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+28/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+15/12/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+17/12/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+12/01/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+08/03/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+19/05/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+21/06/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+27/06/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+28/06/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+03/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+05/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+25/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+31/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+10/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+18/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+19/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+21/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+04/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+07/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+14/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+25/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+27/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+06/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+12/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+30/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+31/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+02/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+14/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+28/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+30/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+11/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+13/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+18/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+29/01/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+02/02/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+14/02/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+19/02/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+21/02/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+03/04/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+06/04/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+02/05/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+07/05/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+14/05/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+14/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+22/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+26/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+02/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+03/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+05/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+10/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+28/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+30/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,12000,9000,9000,Karnataka,Grade-I
+31/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+03/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+04/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+06/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+19/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,10000,10000,Karnataka,Grade-I
+20/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+27/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+29/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+06/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+12/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+16/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,12000,9000,9000,Karnataka,Grade-I
+26/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,10000,10000,Karnataka,Grade-I
+30/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,7000,7000,Karnataka,Grade-I
+31/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+02/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+05/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+13/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+14/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+05/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+14/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+26/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+08/10/2024,Coconut,138,Mysore,FAQ,Santhesargur,10000,10000,10000,Karnataka,Grade-I
+05/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+14/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+16/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+14/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+25/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+01/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+06/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+12/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+14/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+15/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+19/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+21/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+28/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+03/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+08/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+15/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+29/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+30/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+03/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+15/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,8000,8000,Karnataka,Grade-I
+17/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+29/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+03/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+04/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+12/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+14/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+17/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+20/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+23/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,8000,8000,Karnataka,Grade-I
+24/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,8000,8000,Karnataka,Grade-I
+07/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+13/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+29/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+07/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+03/10/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+23/10/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+25/10/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+28/10/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+04/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+05/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+27/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/12/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+04/11/2024,Coconut,138,Mysore,FAQ,Santhesargur,10,10,10,Karnataka,Grade-I
+21/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/01/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+21/02/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+10/04/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+29/06/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+30/06/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+17/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+14/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+05/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+21/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+07/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+10/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+24/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+01/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+01/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+02/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+09/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+19/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+25/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+01/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+04/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+06/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+08/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+26/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+11/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+05/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+11/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+12/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+16/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+25/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+26/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+10/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+21/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+10/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+11/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+13/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+21/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+25/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+31/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+01/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+03/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+05/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+21/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+23/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,8000,8000,Karnataka,Grade-I
+28/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+31/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,8000,8000,Karnataka,Grade-I
+09/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+16/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+20/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+26/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+29/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+04/12/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+23/02/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+15/03/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+19/03/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+26/04/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+17/05/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+21/05/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+11/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+13/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+18/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+20/06/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+23/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+25/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+30/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+07/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+20/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+21/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+24/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+10/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+24/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+25/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+01/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+17/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+20/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+23/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+25/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,8000,8000,Karnataka,Grade-I
+19/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+22/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+29/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+01/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+31/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+28/10/2024,Coconut,138,Mysore,FAQ,Santhesargur,15,10,10,Karnataka,Grade-I
+21/10/2024,Coconut,138,Mysore,FAQ,Santhesargur,15,10,10,Karnataka,Grade-I
+20/01/2025,Coconut,138,Mysore,FAQ,Santhesargur,1000,1000,1000,Karnataka,Grade-I
+22/01/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+26/02/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+31/03/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+10/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+12/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+16/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+29/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+01/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+14/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+16/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+18/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,9000,9000,Karnataka,Grade-I
+24/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,9000,9000,Karnataka,Grade-I
+29/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+03/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+05/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+08/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+10/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+30/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+02/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+10/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+13/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+19/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+23/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+26/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+03/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+12/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+27/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+28/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+01/10/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+28/02/2025,Coconut,138,Mysore,FAQ,Santhesargur,1000,1000,1000,Karnataka,Grade-I
+03/01/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+04/01/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+09/01/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+27/01/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+30/01/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+06/02/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+14/02/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+30/03/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+17/05/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+30/05/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+01/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+10/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+24/07/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+02/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+09/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/08/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+01/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+11/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+13/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+20/09/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+13/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+21/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+23/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+24/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+26/10/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+03/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+04/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+23/11/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+05/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+14/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+19/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+26/12/2017,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+05/01/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+17/01/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+19/01/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+20/01/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+23/01/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/04/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+17/04/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+19/05/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+29/05/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+27/07/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+09/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+13/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+16/08/2018,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+18/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+28/09/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,9000,9000,Karnataka,Grade-I
+15/10/2018,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+20/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+23/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+30/11/2018,Coconut,138,Mysore,FAQ,Santhesargur,10000,8000,8000,Karnataka,Grade-I
+04/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+13/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+15/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+17/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+19/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+20/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+21/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+28/12/2018,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+03/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+11/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+24/01/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+11/02/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+07/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+22/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+30/03/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+23/04/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+13/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+14/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+16/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+20/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+23/05/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+06/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+07/06/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+16/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+17/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+19/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+20/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+29/07/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+02/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+14/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+16/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+17/08/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,8000,8000,Karnataka,Grade-I
+30/09/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+01/10/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+14/10/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+19/11/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+02/12/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+27/12/2019,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+30/12/2019,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+21/01/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+01/02/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+27/02/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+05/03/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+18/04/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+07/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+18/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,13000,13000,13000,Karnataka,Grade-I
+19/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,13000,13000,13000,Karnataka,Grade-I
+20/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+31/05/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+07/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+10/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+11/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+25/06/2020,Coconut,138,Mysore,FAQ,Santhesargur,14000,14000,14000,Karnataka,Grade-I
+01/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,10000,10000,10000,Karnataka,Grade-I
+21/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+24/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+25/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+27/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+31/07/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+09/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,7000,7000,7000,Karnataka,Grade-I
+11/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,7000,7000,7000,Karnataka,Grade-I
+27/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+30/08/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+04/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+06/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+13/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+16/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+26/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,8000,8000,8000,Karnataka,Grade-I
+30/09/2020,Coconut,138,Mysore,FAQ,Santhesargur,9000,9000,9000,Karnataka,Grade-I
+08/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+10/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+11/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+23/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+25/11/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+01/12/2016,Coconut,138,Mysore,FAQ,Santhesargur,6000,6000,6000,Karnataka,Grade-I
+05/06/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+30/06/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+05/07/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+30/07/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+01/08/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+14/08/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+20/09/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+27/09/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+16/10/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+27/11/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+26/12/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+09/08/2017,Coconut,138,Mysore,FAQ,T. Narasipura,9000,9000,9000,Karnataka,Grade-I
+12/12/2017,Coconut,138,Mysore,FAQ,T. Narasipura,7000,7000,7000,Karnataka,Grade-I
+03/06/2020,Coconut,138,Mysore,FAQ,T. Narasipura,10500,10000,10000,Karnataka,Grade-I
+22/04/2019,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+22/05/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+18/07/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+02/08/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+04/08/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+07/08/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+16/08/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+20/08/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+24/09/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+06/10/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+07/11/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+06/03/2019,Coconut,138,Mysore,FAQ,T. Narasipura,11500,11500,11500,Karnataka,Grade-I
+04/05/2019,Coconut,138,Mysore,FAQ,T. Narasipura,11500,11500,11500,Karnataka,Grade-I
+04/06/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+21/06/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+23/07/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+30/09/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+21/12/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+11/01/2017,Coconut,138,Mysore,FAQ,T. Narasipura,7000,7000,7000,Karnataka,Grade-I
+16/09/2017,Coconut,138,Mysore,FAQ,T. Narasipura,8000,8000,8000,Karnataka,Grade-I
+18/09/2017,Coconut,138,Mysore,FAQ,T. Narasipura,8000,8000,8000,Karnataka,Grade-I
+27/09/2017,Coconut,138,Mysore,FAQ,T. Narasipura,9000,9000,9000,Karnataka,Grade-I
+23/11/2021,Coconut,138,Mysore,FAQ,T. Narasipura,20000,20000,20000,Karnataka,Grade-I
+15/12/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Coconut
+09/04/2018,Coconut,138,Mysore,FAQ,T. Narasipura,9000,9000,9000,Karnataka,Grade-I
+26/06/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+31/07/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+21/08/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+29/08/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+25/09/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+26/10/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+15/11/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+22/11/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+30/11/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,10000,10000,Karnataka,Grade-I
+12/12/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+08/11/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10500,10500,10500,Karnataka,Grade-I
+30/11/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+10/12/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+27/12/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+26/12/2017,Coconut,138,Mysore,FAQ,T. Narasipura,7000,7000,7000,Karnataka,Grade-I
+15/07/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10500,10500,10500,Karnataka,Grade-I
+16/07/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+03/09/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10500,10500,10500,Karnataka,Grade-I
+18/10/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10500,10500,10500,Karnataka,Grade-I
+22/06/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+27/07/2018,Coconut,138,Mysore,FAQ,T. Narasipura,8,8,8,Karnataka,Grade-I
+12/09/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+04/12/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+11/07/2020,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+31/08/2021,Coconut,138,Mysore,FAQ,T. Narasipura,20000,20000,20000,Karnataka,Grade-I
+10/10/2017,Coconut,138,Mysore,FAQ,T. Narasipura,7000,7000,7000,Karnataka,Grade-I
+16/12/2017,Coconut,138,Mysore,FAQ,T. Narasipura,8000,8000,8000,Karnataka,Grade-I
+09/05/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12500,12500,12500,Karnataka,Grade-I
+21/06/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+27/06/2018,Coconut,138,Mysore,FAQ,T. Narasipura,8,8,8,Karnataka,Grade-I
+10/07/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+20/07/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+28/07/2018,Coconut,138,Mysore,FAQ,T. Narasipura,10,10,10,Karnataka,Grade-I
+06/09/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+04/10/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+31/10/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+03/11/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+18/12/2018,Coconut,138,Mysore,FAQ,T. Narasipura,12000,12000,12000,Karnataka,Grade-I
+03/05/2019,Coconut,138,Mysore,FAQ,T. Narasipura,11500,11500,11500,Karnataka,Grade-I
+23/08/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10000,10000,10000,Karnataka,Grade-I
+15/10/2019,Coconut,138,Mysore,FAQ,T. Narasipura,10500,10500,10500,Karnataka,Grade-I
