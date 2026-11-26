@@ -47,7 +47,7 @@ df["District"] = (
 # 4. Fix Dates (DD/MM/YYYY -> standard YYYY-MM-DD) & keep 2024–2026
 df["Arrival_Date"] = pd.to_datetime(df["Arrival_Date"], dayfirst=True, errors="coerce")
 df = df.dropna(subset=["Arrival_Date"])
-df = df[df["Arrival_Date"] >= "2024-01-01"].copy()
+df = df[df["Arrival_Date"] >= "2020-01-01"].copy()
 
 # 5. Convert prices to real numbers & drop rows with missing Modal_Price
 price_cols = ["Min_Price", "Max_Price", "Modal_Price"]
