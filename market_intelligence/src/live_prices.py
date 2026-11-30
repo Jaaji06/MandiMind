@@ -3,6 +3,21 @@ import requests
 import pandas as pd
 from dotenv import load_dotenv
 
+try:
+    from check_mandi_days import (
+        clean_district,
+        clean_market_name,
+        UNIFIED_MARKET_MAP,
+        CHIKKABALLAPUR_MARKETS,
+    )
+except ImportError:
+    from market_intelligence.src.check_mandi_days import (
+        clean_district,
+        clean_market_name,
+        UNIFIED_MARKET_MAP,
+        CHIKKABALLAPUR_MARKETS,
+    )
+
 # 1. Load your secret API key from the .env file
 load_dotenv()
 API_KEY = os.getenv("DATA_GOV_API_KEY")
@@ -14,22 +29,10 @@ API_URL = f"https://api.data.gov.in/resource/{RESOURCE_ID}"
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MASTER_CSV = os.path.join(BASE_DIR, "data", "combined_mandi_master.csv")
 
-DISTRICT_MERGE_MAP = {
-    "Shimoga": "Shivamogga",
-    "Bangalore": "Bengaluru",
-    "Bangalore Rural": "Bengaluru",
-    "Bangalore Urban": "Bengaluru",
-    "Mysore": "Mysuru",
-    "Belgaum": "Belagavi",
-    "Dharwad": "Hubballi",
-    "Hubli": "Hubballi",
-    "Bijapur": "Vijayapura"
-}
-
 
 def get_current_prices(crop_name: str, hist_df: pd.DataFrame = None) -> pd.DataFrame:
     """
-    Fetches live today prices for ONE crop from data.gov.in.
+    Fetches live today prices for ONE crop from data.gov.in with unified APMC names.
     Falls back to combined_mandi_master.csv if the website has no data today.
     """
     if hist_df is None:
@@ -40,7 +43,7 @@ def get_current_prices(crop_name: str, hist_df: pd.DataFrame = None) -> pd.DataF
         "format": "json",
         "limit": 500,
         "filters[state]": "Karnataka",
-        "filters[commodity]": crop_name.strip()
+        "filters[commodity]": crop_name.strip(),
     }
 
     try:
@@ -56,12 +59,17 @@ def get_current_prices(crop_name: str, hist_df: pd.DataFrame = None) -> pd.DataF
                 "arrival_date": "Arrival_Date",
                 "min_price": "Min_Price",
                 "max_price": "Max_Price",
-                "modal_price": "Modal_Price"
+                "modal_price": "Modal_Price",
             })
 
+            # Standardize Commodity, District, and Market names to match master & calendar CSVs
             live_df["Commodity"] = live_df["Commodity"].astype(str).str.strip().str.title()
-            live_df["District"] = (
-                live_df["District"].astype(str).str.strip().str.title().replace(DISTRICT_MERGE_MAP)
+            live_df["District"] = live_df["District"].apply(clean_district)
+            live_df["Market"] = live_df["Market"].apply(clean_market_name)
+            live_df.loc[live_df["Market"].isin(CHIKKABALLAPUR_MARKETS), "District"] = "Chikkaballapur"
+            live_df["Market"] = live_df.apply(
+                lambda r: UNIFIED_MARKET_MAP.get((r["District"], r["Market"]), r["Market"]),
+                axis=1,
             )
 
             for col in ["Min_Price", "Max_Price", "Modal_Price"]:
@@ -74,12 +82,11 @@ def get_current_prices(crop_name: str, hist_df: pd.DataFrame = None) -> pd.DataF
 
             if not live_df.empty:
                 clean_live = (
-                    live_df.groupby(["Commodity", "District", "Arrival_Date"], as_index=False)
+                    live_df.groupby(["Commodity", "District", "Market", "Arrival_Date"], as_index=False)
                     .agg({
                         "Min_Price": "min",
                         "Max_Price": "max",
                         "Modal_Price": "median",
-                        "Market": lambda x: ", ".join(sorted(set(x.astype(str))))
                     })
                 )
                 clean_live["Data_Source"] = "LIVE_API"
@@ -88,11 +95,11 @@ def get_current_prices(crop_name: str, hist_df: pd.DataFrame = None) -> pd.DataF
     except Exception:
         pass  # Silently switch to backup CSV if API fails or times out
 
-    # BACKUP PLAN: Grab the latest auction row per district from combined_mandi_master.csv
+    # BACKUP PLAN: Grab the latest auction row per (District, Market) from combined_mandi_master.csv
     crop_df = hist_df[hist_df["Commodity"].str.lower() == crop_name.strip().lower()].copy()
     crop_df = crop_df.sort_values("Arrival_Date")
 
-    latest_backup = crop_df.groupby("District", as_index=False).tail(1).copy()
+    latest_backup = crop_df.groupby(["District", "Market"], as_index=False).tail(1).copy()
     latest_backup["Data_Source"] = "HISTORICAL_FALLBACK"
     return latest_backup
 
@@ -110,10 +117,12 @@ def get_all_crops_current_prices() -> pd.DataFrame:
     for crop in all_crops:
         crop_prices = get_current_prices(crop, hist_df=hist_df)
         source = crop_prices["Data_Source"].iloc[0] if not crop_prices.empty else "NO_DATA"
-        print(f"-> {crop}: {len(crop_prices)} districts loaded ({source})")
+        print(f"-> {crop}: {len(crop_prices)} mandis loaded ({source})")
         all_results.append(crop_prices)
 
     return pd.concat(all_results, ignore_index=True)
+
+
 def update_master_csv_with_live(new_prices_df: pd.DataFrame):
     """
     Appends any newly fetched LIVE_API rows into combined_mandi_master.csv
@@ -132,17 +141,21 @@ def update_master_csv_with_live(new_prices_df: pd.DataFrame):
     ).dt.strftime("%Y-%m-%d")
     live_only = live_only.dropna(subset=["Arrival_Date"])
 
-    cols = ["Commodity", "District", "Arrival_Date", "Min_Price", "Max_Price", "Modal_Price", "Market"]
+    cols = ["Commodity", "District", "Market", "Arrival_Date", "Min_Price", "Max_Price", "Modal_Price"]
     combined = pd.concat([hist_df[cols], live_only[cols]], ignore_index=True)
 
-    # Keep the newest row if the same (Crop, District, Date) already exists
-    combined = combined.drop_duplicates(subset=["Commodity", "District", "Arrival_Date"], keep="last")
-    combined = combined.sort_values(["Commodity", "District", "Arrival_Date"])
+    # Keep the newest row if the same (Crop, District, Market, Date) already exists
+    combined = combined.drop_duplicates(
+        subset=["Commodity", "District", "Market", "Arrival_Date"], keep="last"
+    )
+    combined = combined.sort_values(["Commodity", "District", "Market", "Arrival_Date"]).reset_index(drop=True)
     combined.to_csv(MASTER_CSV, index=False)
     print(f"Updated {MASTER_CSV} with {len(live_only)} new live price records!")
+
+
 # --- TEST ALL CROPS AT ONCE ---
 if __name__ == "__main__":
     everything = get_all_crops_current_prices()
     print("\nPreview of all crops combined:")
-    print(everything[["Commodity", "District", "Arrival_Date", "Modal_Price", "Data_Source"]].head(20))
+    print(everything[["Commodity", "District", "Market", "Arrival_Date", "Modal_Price", "Data_Source"]].head(20))
     update_master_csv_with_live(everything)
