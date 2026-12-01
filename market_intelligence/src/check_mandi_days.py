@@ -61,6 +61,7 @@ UNIFIED_MARKET_MAP = {
     ("Mysuru", "Mysuru APMC"): "Bandipalya APMC",
     ("Mysuru", "Mysuru (Bandipalya) APMC"): "Bandipalya APMC",
     ("Shivamogga", "Sagar(Hosanagar) APMC"): "Hosanagar APMC",
+    ("Shivamogga", "Shivamogga(Thirthahalli) APMC"): "Thirthahalli APMC",
 }
 
 CHIKKABALLAPUR_MARKETS = {
@@ -141,4 +142,5 @@ def standardize_and_rebuild():
 
 
 if __name__ == "__main__":
-    standardize_and_rebuild()
+    # Protected so manual edits in mandi_operating_days.csv are never overwritten
+    print("check_mandi_days.py loaded cleanly (helper mappings active).")
