@@ -15,3 +15,6 @@ venv/
 # Data files
 data/raw/
 .env
+# Python cache files
+__pycache__/
+*.py[cod]

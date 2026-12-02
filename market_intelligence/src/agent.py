@@ -1,14 +1,15 @@
 import os
 import json
 import pandas as pd
+
 try:
     from live_prices import get_current_prices
 except ImportError:
     from market_intelligence.src.live_prices import get_current_prices
+
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MASTER_CSV = os.path.join(BASE_DIR, "data", "combined_mandi_master.csv")
 
-# Surrounding districts (~100-150 km radius) for each starting location
 SURROUNDING_DISTRICTS = {
     "Ramanagara": ["Ramanagara", "Bengaluru", "Kolar", "Chikkaballapur", "Mysuru"],
     "Bengaluru": ["Bengaluru", "Ramanagara", "Kolar", "Chikkaballapur", "Mysuru"],
@@ -22,19 +23,18 @@ SURROUNDING_DISTRICTS = {
     "Hubballi": ["Hubballi", "Gadag", "Belagavi", "Haveri"],
     "Belagavi": ["Belagavi", "Hubballi", "Gadag"],
     "Gadag": ["Gadag", "Hubballi", "Haveri", "Belagavi"],
-    "Vijayapura": ["Vijayapura", "Belagavi", "Gadag", "Hubballi"]
+    "Vijayapura": ["Vijayapura", "Belagavi", "Gadag", "Hubballi"],
 }
 
-# Nearest active districts if a crop is not traded locally (e.g., Maize in Ramanagara)
-CROP_BACKUP_DISTRICTS = {
-    "Maize": ["Mysuru", "Chitradurga", "Davanagere", "Haveri"]
+CROP_BACKUP_HUBS = {
+    "Maize": ["Mysuru", "Chitradurga", "Davanagere", "Haveri"],
 }
 
 
 def run_market_intelligence(crop: str, farmer_location: str) -> dict:
     """
-    Finds nearest active districts for the crop and returns individual
-    APMC market names from the 'Market' column.
+    Main entry point for Member 1's Market Intelligence Agent.
+    Returns structured current prices, trends, and historical series for surrounding APMC mandis.
     """
     crop_clean = crop.strip().title()
     location_clean = farmer_location.strip().title()
@@ -45,37 +45,32 @@ def run_market_intelligence(crop: str, farmer_location: str) -> dict:
     if crop_hist.empty:
         return {"error": f"No historical records found for crop: {crop_clean}"}
 
-    # 1. Find surrounding districts that have active markets (>= 10 records)
+    # 1. Find active (District, Market) pairs in surrounding districts
     nearby_districts = SURROUNDING_DISTRICTS.get(location_clean, [location_clean])
-    eligible_df = crop_hist[crop_hist["District"].isin(nearby_districts)]
+    nearby_hist = crop_hist[crop_hist["District"].isin(nearby_districts)]
 
-    # If local belt has no records (e.g., Ramanagara for Maize), route to nearest active districts
-    if eligible_df.empty:
-        backup_districts = CROP_BACKUP_DISTRICTS.get(
-            crop_clean, crop_hist["District"].unique().tolist()
-        )
-        eligible_df = crop_hist[crop_hist["District"].isin(backup_districts)]
-
-    # Keep individual Markets from the 'Market' column with at least 10 auction records
-    market_counts = eligible_df.groupby(["District", "Market"]).size()
+    market_counts = nearby_hist.groupby(["District", "Market"]).size()
     active_markets = market_counts[market_counts >= 10].index.tolist()
+
+    # Route to nearest active hubs if local belt has no records (e.g., Maize in Ramanagara)
+    if not active_markets:
+        backup_districts = CROP_BACKUP_HUBS.get(crop_clean, crop_hist["District"].unique().tolist())
+        backup_hist = crop_hist[crop_hist["District"].isin(backup_districts)]
+        backup_counts = backup_hist.groupby(["District", "Market"]).size()
+        active_markets = backup_counts[backup_counts >= 10].index.tolist()
 
     # 2. Fetch latest prices (LIVE_API with HISTORICAL_FALLBACK)
     current_df = get_current_prices(crop_clean, hist_df=hist_df)
 
     mandi_results = []
-    for district, market_name in active_markets:
-        m_hist = eligible_df[
-            (eligible_df["District"] == district) & (eligible_df["Market"] == market_name)
+    for dist, mkt in active_markets:
+        m_hist = crop_hist[
+            (crop_hist["District"] == dist) & (crop_hist["Market"] == mkt)
         ].sort_values("Arrival_Date")
 
-        # Match live price by Market first, then fall back to District or latest history
         m_curr = current_df[
-            (current_df["District"] == district)
-            & (current_df["Market"].str.contains(market_name, case=False, na=False))
+            (current_df["District"] == dist) & (current_df["Market"] == mkt)
         ]
-        if m_curr.empty:
-            m_curr = current_df[current_df["District"] == district]
 
         if not m_curr.empty:
             curr_row = m_curr.iloc[-1]
@@ -92,7 +87,6 @@ def run_market_intelligence(crop: str, farmer_location: str) -> dict:
             latest_date = str(last_row["Arrival_Date"])
             data_source = "HISTORICAL_FALLBACK"
 
-        # Recent price trend % over the last 7 auction records
         recent_7 = m_hist.tail(7)["Modal_Price"]
         prev_avg = float(recent_7.mean()) if not recent_7.empty else modal_price
         trend_pct = round(((modal_price - prev_avg) / prev_avg) * 100, 2) if prev_avg > 0 else 0.0
@@ -103,15 +97,15 @@ def run_market_intelligence(crop: str, farmer_location: str) -> dict:
         ]
 
         mandi_results.append({
-            "mandi_name": market_name,      # Actual name from the Market column
-            "district": district,           # Parent district for Member 3's distance lookup
+            "mandi_name": mkt,
+            "district": dist,
             "latest_date": latest_date,
             "current_modal_price": modal_price,
             "min_price": min_price,
             "max_price": max_price,
             "price_trend_pct": trend_pct,
             "data_source": data_source,
-            "historical_prices": history_series
+            "historical_prices": history_series,
         })
 
     mandi_results.sort(key=lambda x: x["current_modal_price"], reverse=True)
@@ -120,22 +114,21 @@ def run_market_intelligence(crop: str, farmer_location: str) -> dict:
         "farmer_origin": location_clean,
         "crop": crop_clean,
         "eligible_mandis_count": len(mandi_results),
-        "mandis": mandi_results
+        "mandis": mandi_results,
     }
+
+
 if __name__ == "__main__":
-    # Test Case 1: Tomato from Ramanagara
     test_1 = run_market_intelligence("Tomato", "Ramanagara")
     print("=== TEST 1: Tomato from Ramanagara ===")
     for m in test_1["mandis"]:
         print(f"{m['mandi_name']} ({m['district']}): ₹{m['current_modal_price']}/q | Trend: {m['price_trend_pct']}% | Source: {m['data_source']}")
 
-    # Test Case 2: Maize from Davanagere
     test_2 = run_market_intelligence("Maize", "Davanagere")
     print("\n=== TEST 2: Maize from Davanagere ===")
     for m in test_2["mandis"]:
         print(f"{m['mandi_name']} ({m['district']}): ₹{m['current_modal_price']}/q | Trend: {m['price_trend_pct']}% | Source: {m['data_source']}")
 
-    # Save 2 sample JSON files for Member 2, Member 3, and Member 4
     samples_dir = os.path.join(BASE_DIR, "samples")
     os.makedirs(samples_dir, exist_ok=True)
     with open(os.path.join(samples_dir, "sample_tomato_ramanagara.json"), "w") as f:
