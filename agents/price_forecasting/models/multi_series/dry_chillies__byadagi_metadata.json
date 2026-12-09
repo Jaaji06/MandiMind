@@ -1,0 +1,50 @@
+{
+    "commodity": "Dry Chillies",
+    "market": "Byadagi",
+    "observations": 946,
+    "start_date": "2020-01-02 00:00:00",
+    "end_date": "2026-11-23 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 3659.285134548611,
+        "Naive_Development_MAE": 3255.6444444444446,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 12071.117542146381,
+        "RMSE": 14638.828722077607,
+        "MAPE": 53.96546693318336
+    },
+    "holdout_naive": {
+        "MAE": 15859.457894736843,
+        "RMSE": 23520.361849727255,
+        "MAPE": 70.7017761426016
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\dry_chillies__byadagi.joblib"
+}

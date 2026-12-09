@@ -1,0 +1,50 @@
+{
+    "commodity": "Bengal Gram(Gram)(Whole)",
+    "market": "Gadag",
+    "observations": 1408,
+    "start_date": "2020-01-01 00:00:00",
+    "end_date": "2026-11-21 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 380.9296603732639,
+        "Naive_Development_MAE": 291.8666666666667,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 557.7892339178857,
+        "RMSE": 729.9063819042018,
+        "MAPE": 8.76181309895641
+    },
+    "holdout_naive": {
+        "MAE": 554.218085106383,
+        "RMSE": 700.0351846527237,
+        "MAPE": 8.788280893230455
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\bengal_gram_gram_whole__gadag.joblib"
+}

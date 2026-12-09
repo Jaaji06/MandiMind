@@ -1,0 +1,50 @@
+{
+    "commodity": "Arecanut(Betelnut/Supari)",
+    "market": "Shimoga",
+    "observations": 1046,
+    "start_date": "2021-11-08 00:00:00",
+    "end_date": "2026-05-26 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 2672.6191406249995,
+        "Naive_Development_MAE": 2389.233333333333,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 6626.797154017857,
+        "RMSE": 9686.172502208135,
+        "MAPE": 21.334053322085246
+    },
+    "holdout_naive": {
+        "MAE": 11059.114285714286,
+        "RMSE": 18562.29900676817,
+        "MAPE": 32.93307030902811
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\arecanut_betelnut_supari__shimoga.joblib"
+}

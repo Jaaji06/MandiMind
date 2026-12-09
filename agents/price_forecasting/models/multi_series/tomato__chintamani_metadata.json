@@ -1,0 +1,50 @@
+{
+    "commodity": "Tomato",
+    "market": "Chintamani",
+    "observations": 2125,
+    "start_date": "2020-01-01 00:00:00",
+    "end_date": "2026-11-21 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 304.19893086751307,
+        "Naive_Development_MAE": 301.3333333333333,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 286.6191229607077,
+        "RMSE": 427.77407722495155,
+        "MAPE": 26.273344860921373
+    },
+    "holdout_naive": {
+        "MAE": 295.9129411764706,
+        "RMSE": 470.74832791555843,
+        "MAPE": 28.730237333672353
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\tomato__chintamani.joblib"
+}
