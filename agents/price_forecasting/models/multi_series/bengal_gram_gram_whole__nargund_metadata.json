@@ -1,0 +1,50 @@
+{
+    "commodity": "Bengal Gram(Gram)(Whole)",
+    "market": "Nargund",
+    "observations": 448,
+    "start_date": "2020-01-01 00:00:00",
+    "end_date": "2026-11-18 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 306.5098687065972,
+        "Naive_Development_MAE": 247.9333333333333,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 398.84716796875,
+        "RMSE": 512.9855567833231,
+        "MAPE": 5.77458721421124
+    },
+    "holdout_naive": {
+        "MAE": 659.6333333333333,
+        "RMSE": 770.6872330012422,
+        "MAPE": 10.06063894458557
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\bengal_gram_gram_whole__nargund.joblib"
+}

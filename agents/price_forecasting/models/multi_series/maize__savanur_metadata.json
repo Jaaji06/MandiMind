@@ -1,0 +1,50 @@
+{
+    "commodity": "Maize",
+    "market": "Savanur",
+    "observations": 352,
+    "start_date": "2020-01-01 00:00:00",
+    "end_date": "2026-11-22 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 130.35612657335068,
+        "Naive_Development_MAE": 111.17777777777779,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 235.53044880611796,
+        "RMSE": 306.39184804621726,
+        "MAPE": 8.720431290918773
+    },
+    "holdout_naive": {
+        "MAE": 297.38028169014086,
+        "RMSE": 348.0235947966909,
+        "MAPE": 11.152601391205993
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\maize__savanur.joblib"
+}

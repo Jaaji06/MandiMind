@@ -39,7 +39,6 @@ MODELS_DIR.mkdir(parents=True, exist_ok=True)
 MIN_OBSERVATIONS = 300
 MIN_SPAN_DAYS = 365
 
-TOP_MARKETS_PER_CROP = 3
 
 CV_FOLDS = 3
 VALIDATION_SIZE = 30
@@ -270,8 +269,10 @@ def build_series_catalog(df):
 
     selected = (
         eligible
-        .groupby("Commodity", group_keys=False)
-        .head(TOP_MARKETS_PER_CROP)
+        .sort_values(
+            ["Commodity", "Observations"],
+            ascending=[True, False]
+        )
         .reset_index(drop=True)
     )
 

@@ -28,7 +28,9 @@ from market_intelligence.src.mandi_calendar import get_mandi_operating_days
 # canonical market name in the current master dataset).
 
 
+
 MARKET_MAP = {
+    # Existing mappings
     "shimoga": ("Shivamogga", "Shivamogga APMC", "Shivamogga"),
     "shivamogga": ("Shivamogga", "Shivamogga APMC", "Shivamogga"),
 
@@ -96,6 +98,108 @@ MARKET_MAP = {
 
     "mundaragi": ("Gadag", "Mundargi APMC", "Mundargi"),
     "mundargi": ("Gadag", "Mundargi APMC", "Mundargi"),
+    
+    # Additional markets: mapped using operating-days CSV.
+    # Operating schedules remain provisional and require verification.
+    
+    "bhadravathi": (
+        "Shivamogga", "Bhadravathi APMC", "Bhadravathi"
+    ),
+    "holalkere": (
+        "Chitradurga", "Holalkere APMC", "Holalkere"
+    ),
+    "honnali": (
+        "Davanagere", "Honnali APMC", "Honnali"
+    ),
+    "sagar": (
+        "Shivamogga", "Sagar APMC", "Sagar"
+    ),
+    "thirthahalli": (
+        "Shivamogga", "Thirthahalli APMC", "Thirthahalli"
+    ),
+    "binny mill (f&v) bengaluru": (
+        "Bengaluru",
+        "Binny Mill (F&V) Bengaluru APMC",
+        "Binny Mill (F&V) Bengaluru"
+    ),
+    "doddaballapur": (
+        "Bengaluru", "Doddaballapur APMC", "Doddaballapur"
+    ),
+    "gauribidanur": (
+        "Chikkaballapur", "Gauribidanur APMC", "Gauribidanur"
+    ),
+    "malur": (
+        "Kolar", "Malur APMC", "Malur"
+    ),
+    "t. narasipura": (
+        "Mysuru", "T. Narasipura APMC", "T. Narasipura"
+    ),
+    "dharwad": (
+        "Hubballi", "Dharwad APMC", "Dharwad"
+    ),
+    "challakere": (
+        "Chitradurga", "Challakere APMC", "Challakere"
+    ),
+    "hangal": (
+        "Haveri", "Hangal APMC", "Hangal"
+    ),
+    "harappanahalli": (
+        "Davanagere", "Harappanahalli APMC", "Harappanahalli"
+    ),
+    "harihara": (
+        "Davanagere", "Harihara APMC", "Harihara"
+    ),
+    "haveri": (
+        "Haveri", "Haveri APMC", "Haveri"
+    ),
+    "hirekerur": (
+        "Haveri", "Hirekerur APMC", "Hirekerur"
+    ),
+    "kalaghatagi": (
+        "Hubballi", "Kalaghatagi APMC", "Kalaghatagi"
+    ),
+    "periyapatna": (
+        "Mysuru", "Periyapatna APMC", "Periyapatna"
+    ),
+    "ranebennur": (
+        "Haveri", "Ranebennur APMC", "Ranebennur"
+    ),
+    "savanur": (
+        "Haveri", "Savanur APMC", "Savanur"
+    ),
+    "shiggaon": (
+        "Haveri", "Shiggaon APMC", "Shiggaon"
+    ),
+    "shikaripura": (
+        "Shivamogga", "Shikaripura APMC", "Shikaripura"
+    ),
+    "sorabha": (
+        "Shivamogga", "Sorabha APMC", "Sorabha"
+    ),
+    "bagepalli": (
+        "Chikkaballapur", "Bagepalli APMC", "Bagepalli"
+    ),
+    "channapatna": (
+        "Bengaluru", "Channapatna APMC", "Channapatna"
+    ),
+    "hunsur": (
+        "Mysuru", "Hunsur APMC", "Hunsur"
+    ),
+    "kanakapura": (
+        "Bengaluru", "Kanakapura APMC", "Kanakapura"
+    ),
+    "mulbagal": (
+        "Kolar", "Mulbagal APMC", "Mulbagal"
+    ),
+    "nanjangud": (
+        "Mysuru", "Nanjangud APMC", "Nanjangud"
+    ),
+    "santhesargur": (
+        "Mysuru", "Santhesargur APMC", "Santhesargur"
+    ),
+    "srinivasapur": (
+        "Kolar", "Srinivasapur APMC", "Srinivasapur"
+    ),
 }
 
 

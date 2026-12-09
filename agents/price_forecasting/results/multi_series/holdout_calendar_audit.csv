@@ -1,0 +1,34 @@
+Commodity,Market,Holdout_Blocks,Median_Block_Calendar_Span_Days,Maximum_Block_Calendar_Span_Days,Blocks_Over_90_Days,Blocks_Over_180_Days
+Arecanut(Betelnut/Supari),Channagiri,6,77.5,298,1,1
+Arecanut(Betelnut/Supari),Chitradurga,6,81.5,150,2,0
+Arecanut(Betelnut/Supari),Shimoga,7,42.0,93,1,0
+Beans,Bangarpet,11,34.0,39,0,0
+Beans,Kolar,12,34.0,90,0,0
+Beans,Ramanagara,13,31.0,33,0,0
+Bengal Gram(Gram)(Whole),Gadag,10,42.0,420,2,1
+Bengal Gram(Gram)(Whole),Laxmeshwar,9,42.0,515,1,1
+Bengal Gram(Gram)(Whole),Rona,3,50.0,124,1,0
+Cauliflower,Chickkaballapura,10,51.0,171,1,0
+Cauliflower,Kolar,14,37.0,90,0,0
+Cauliflower,Mysore (Bandipalya),10,55.0,80,0,0
+Coconut,Bangalore,7,56.0,446,1,1
+Coconut,Chickkaballapura,3,171.0,347,2,1
+Coconut,Ramanagara,3,224.0,237,2,2
+Cotton,Annigeri,4,109.0,475,2,1
+Cotton,Chitradurga,6,107.0,126,4,0
+Cotton,Nargunda,4,166.5,889,3,1
+Dry Chillies,Byadagi,7,38.0,523,1,1
+Dry Chillies,Hubli (Amaragol),9,51.0,108,2,0
+Garlic,Bangalore,9,51.0,454,1,1
+Garlic,Chintamani,5,50.0,706,1,1
+Garlic,Mysore (Bandipalya),5,122.0,256,3,1
+Maize,Bangalore,8,63.5,427,1,1
+Maize,Davangere,10,42.0,147,1,0
+Maize,Mundaragi,8,62.5,609,3,1
+Onion,Davangere,12,41.0,84,0,0
+Onion,Hubli (Amaragol),12,41.0,75,0,0
+Onion,Shimoga,11,41.0,83,0,0
+Potato,Hubli (Amaragol),12,42.0,73,0,0
+Tomato,Chintamani,15,31.0,55,0,0
+Tomato,Kolar,16,30.5,101,1,0
+Tomato,Ramanagara,16,31.0,33,0,0
