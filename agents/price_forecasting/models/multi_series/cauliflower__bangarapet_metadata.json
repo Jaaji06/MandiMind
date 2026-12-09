@@ -1,0 +1,50 @@
+{
+    "commodity": "Cauliflower",
+    "market": "Bangarapet",
+    "observations": 957,
+    "start_date": "2020-01-06 00:00:00",
+    "end_date": "2026-11-21 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 388.2429111056858,
+        "Naive_Development_MAE": 242.77777777777774,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 308.5409393310547,
+        "RMSE": 423.05489205661075,
+        "MAPE": 31.118375061888365
+    },
+    "holdout_naive": {
+        "MAE": 348.4375,
+        "RMSE": 497.7553783402713,
+        "MAPE": 33.722781357691844
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\cauliflower__bangarapet.joblib"
+}

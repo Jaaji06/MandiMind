@@ -1,0 +1,113 @@
+Commodity,Market,Observations,Start_Date,End_Date,Span_Days,Eligible
+Arecanut(Betelnut/Supari),Shivamogga,1046,2021-11-08,2026-05-26,1660,True
+Arecanut(Betelnut/Supari),Chitradurga,856,2020-01-04,2026-11-19,2511,True
+Arecanut(Betelnut/Supari),Channagiri,823,2020-01-02,2026-11-21,2515,True
+Arecanut(Betelnut/Supari),Sagar,651,2021-11-08,2026-05-27,1661,True
+Arecanut(Betelnut/Supari),Holalkere,518,2020-01-09,2026-11-21,2508,True
+Arecanut(Betelnut/Supari),Thirthahalli,514,2021-11-07,2026-05-27,1662,True
+Arecanut(Betelnut/Supari),Davangere,493,2020-01-03,2026-11-21,2514,True
+Arecanut(Betelnut/Supari),Bhadravathi,480,2021-11-09,2026-05-26,1659,True
+Arecanut(Betelnut/Supari),Honnali,438,2020-01-20,2026-11-21,2497,True
+Beans,Ramanagara,1885,2020-11-17,2026-05-28,2018,True
+Beans,Kolar,1716,2020-11-17,2026-11-24,2198,True
+Beans,Bangarapet,1610,2020-11-17,2026-11-24,2198,True
+Beans,Malur,1442,2020-11-17,2026-11-24,2198,True
+Beans,Chikkaballapur,1415,2020-11-17,2026-11-18,2192,True
+Beans,Bandipalya,1414,2020-11-17,2026-05-26,2016,True
+Beans,Binny Mill (F&V) Bengaluru,1395,2020-11-17,2026-05-27,2017,True
+Beans,Chintamani,1254,2020-11-20,2026-11-23,2194,True
+Beans,Gauribidanur,1003,2020-11-18,2026-11-21,2194,True
+Beans,T. Narasipura,808,2020-11-17,2026-04-16,1976,True
+Beans,Doddaballapur,799,2020-11-17,2026-05-26,2016,True
+Bengal Gram(Gram)(Whole),Gadag,1408,2020-01-01,2026-11-21,2516,True
+Bengal Gram(Gram)(Whole),Laxmeshwar,1279,2020-01-03,2026-11-21,2514,True
+Bengal Gram(Gram)(Whole),Ron,450,2020-01-06,2026-11-21,2511,True
+Bengal Gram(Gram)(Whole),Nargund,448,2020-01-01,2026-11-18,2513,True
+Bengal Gram(Gram)(Whole),Mundargi,396,2020-01-13,2026-11-11,2494,True
+Cauliflower,Kolar,1961,2020-01-01,2026-11-20,2515,True
+Cauliflower,Chikkaballapur,1437,2020-01-01,2026-05-26,2337,True
+Cauliflower,Bandipalya,1417,2020-11-12,2026-05-26,2021,True
+Cauliflower,Binny Mill (F&V) Bengaluru,1402,2020-11-12,2026-05-27,2022,True
+Cauliflower,Bangarapet,957,2020-01-06,2026-11-21,2511,True
+Cauliflower,Ramanagara,917,2020-11-12,2026-05-28,2023,True
+Cauliflower,Gauribidanur,904,2020-04-03,2026-05-27,2245,True
+Cauliflower,Doddaballapur,862,2020-11-13,2026-05-26,2020,True
+Cauliflower,Chintamani,627,2020-03-31,2025-05-23,1879,True
+Coconut,Yeshwanthpur,1009,2020-11-12,2026-05-06,2001,True
+Coconut,Chikkaballapur,375,2020-11-14,2026-05-02,1995,True
+Coconut,Ramanagara,353,2020-11-12,2026-05-02,1997,True
+Cotton,Chitradurga,777,2020-01-02,2026-11-21,2515,True
+Cotton,Nargund,587,2020-01-01,2026-11-19,2514,True
+Cotton,Annigeri,499,2020-01-01,2026-11-23,2518,True
+Cotton,Gadag,344,2020-01-01,2026-11-16,2511,True
+Cotton,Dharwad,306,2020-01-03,2026-11-23,2516,True
+Dry Chillies,Amaragol,1368,2020-01-01,2026-11-21,2516,True
+Dry Chillies,Byadagi,946,2020-01-02,2026-11-23,2517,True
+Garlic,Yeshwanthpur,1381,2020-01-01,2026-11-21,2516,True
+Garlic,Bandipalya,645,2021-07-01,2026-05-18,1782,True
+Garlic,Chintamani,617,2020-11-13,2026-04-16,1980,True
+Garlic,Bangarapet,614,2021-08-14,2026-11-24,1928,True
+Garlic,Doddaballapur,378,2020-04-16,2026-11-06,2395,True
+Garlic,Chikkaballapur,333,2021-02-27,2026-05-24,1912,True
+Maize,Davangere,1491,2020-01-01,2026-11-23,2518,True
+Maize,Yeshwanthpur,1263,2020-01-02,2026-11-21,2515,True
+Maize,Mundargi,1113,2020-01-01,2026-11-13,2508,True
+Maize,Amaragol,1107,2020-01-01,2026-11-21,2516,True
+Maize,Gadag,1103,2020-01-01,2026-11-23,2518,True
+Maize,Harappanahalli,887,2020-01-01,2026-11-23,2518,True
+Maize,Chitradurga,858,2020-01-01,2026-11-20,2515,True
+Maize,Shivamogga,832,2020-01-02,2026-11-21,2515,True
+Maize,Kalaghatagi,800,2020-01-01,2026-11-20,2515,True
+Maize,Haveri,785,2020-01-01,2026-11-23,2518,True
+Maize,Bandipalya,774,2020-01-08,2026-11-22,2510,True
+Maize,Ron,766,2020-01-01,2026-11-21,2516,True
+Maize,Ranebennur,727,2020-01-01,2026-11-22,2517,True
+Maize,Nargund,592,2020-01-01,2026-11-19,2514,True
+Maize,Challakere,571,2020-01-03,2026-11-20,2513,True
+Maize,Shiggaon,567,2020-01-01,2026-11-22,2517,True
+Maize,Honnali,566,2020-01-01,2026-11-23,2518,True
+Maize,Laxmeshwar,495,2020-01-06,2026-11-20,2510,True
+Maize,Dharwad,491,2020-01-01,2026-11-20,2515,True
+Maize,Hangal,460,2020-01-01,2026-11-21,2516,True
+Maize,Hirekerur,451,2020-01-01,2026-11-21,2516,True
+Maize,Sorabha,449,2020-01-07,2026-11-21,2510,True
+Maize,Shikaripura,366,2020-01-01,2026-11-21,2516,True
+Maize,Savanur,352,2020-01-01,2026-11-22,2517,True
+Maize,Harihara,315,2020-01-01,2026-11-21,2516,True
+Maize,Periyapatna,308,2020-01-01,2026-11-21,2516,True
+Maize,Bhadravathi,303,2020-01-02,2026-11-23,2517,True
+Onion,Amaragol,1848,2020-01-01,2026-11-21,2516,True
+Onion,Davangere,1703,2020-01-01,2026-11-21,2516,True
+Onion,Shivamogga,1570,2020-04-08,2026-11-20,2417,True
+Onion,Yeshwanthpur,1558,2020-01-01,2026-11-23,2518,True
+Onion,Doddaballapur,1286,2020-01-01,2026-11-13,2508,True
+Onion,Gauribidanur,1207,2020-01-04,2026-11-21,2513,True
+Onion,Bandipalya,1128,2020-01-01,2026-11-17,2512,True
+Onion,Chintamani,1000,2020-01-05,2026-10-15,2475,True
+Onion,Bangarapet,994,2020-01-01,2026-11-21,2516,True
+Onion,Chikkaballapur,840,2020-01-07,2026-11-18,2507,True
+Onion,T. Narasipura,695,2020-04-03,2026-11-16,2418,True
+Onion,Ramanagara,514,2020-04-07,2026-11-14,2412,True
+Onion,Ranebennur,303,2020-01-01,2026-11-22,2517,True
+Potato,Amaragol,1823,2020-01-01,2026-11-21,2516,True
+Tomato,Ramanagara,2345,2020-01-01,2026-11-21,2516,True
+Tomato,Kolar,2319,2020-01-01,2026-11-21,2516,True
+Tomato,Chintamani,2125,2020-01-01,2026-11-21,2516,True
+Tomato,Mulbagal,1974,2020-01-01,2026-11-21,2516,True
+Tomato,Bandipalya,1822,2020-01-01,2026-11-16,2511,True
+Tomato,Bangarapet,1819,2020-01-01,2026-11-21,2516,True
+Tomato,Srinivasapur,1800,2020-01-01,2026-11-21,2516,True
+Tomato,Binny Mill (F&V) Bengaluru,1758,2020-01-01,2026-11-21,2516,True
+Tomato,Chikkaballapur,1562,2020-01-01,2026-11-07,2502,True
+Tomato,Shivamogga,1555,2020-04-08,2026-11-20,2417,True
+Tomato,Channapatna,1485,2020-01-01,2026-11-21,2516,True
+Tomato,Davangere,1451,2020-01-01,2026-11-21,2516,True
+Tomato,Kanakapura,1379,2020-01-07,2026-11-19,2508,True
+Tomato,Doddaballapur,1295,2020-01-01,2026-11-13,2508,True
+Tomato,Gauribidanur,1291,2020-01-02,2026-11-21,2515,True
+Tomato,T. Narasipura,1094,2020-04-02,2026-11-16,2419,True
+Tomato,Santhesargur,511,2021-01-01,2026-09-25,2093,True
+Tomato,Hunsur,505,2020-08-25,2026-11-14,2272,True
+Tomato,Nanjangud,504,2020-04-02,2026-11-17,2420,True
+Tomato,Ranebennur,484,2020-04-01,2026-11-21,2425,True
+Tomato,Bagepalli,319,2025-11-06,2026-11-21,380,True

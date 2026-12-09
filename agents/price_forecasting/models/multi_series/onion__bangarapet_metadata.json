@@ -1,0 +1,50 @@
+{
+    "commodity": "Onion",
+    "market": "Bangarapet",
+    "observations": 994,
+    "start_date": "2020-01-01 00:00:00",
+    "end_date": "2026-11-21 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 484.88572591145834,
+        "Naive_Development_MAE": 336.6666666666667,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 444.054876432946,
+        "RMSE": 712.8954079414506,
+        "MAPE": 15.412252965811666
+    },
+    "holdout_naive": {
+        "MAE": 364.57286432160805,
+        "RMSE": 647.7347462561644,
+        "MAPE": 11.312685829423216
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\onion__bangarapet.joblib"
+}

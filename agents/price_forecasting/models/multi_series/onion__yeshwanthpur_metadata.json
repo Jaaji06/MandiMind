@@ -1,0 +1,50 @@
+{
+    "commodity": "Onion",
+    "market": "Yeshwanthpur",
+    "observations": 1558,
+    "start_date": "2020-01-01 00:00:00",
+    "end_date": "2026-11-23 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 772.3864664713541,
+        "Naive_Development_MAE": 658.3333333333334,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 329.885863670936,
+        "RMSE": 500.88435252190436,
+        "MAPE": 20.60437416017917
+    },
+    "holdout_naive": {
+        "MAE": 345.1923076923077,
+        "RMSE": 519.1832836785889,
+        "MAPE": 23.02483336636341
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\onion__yeshwanthpur.joblib"
+}

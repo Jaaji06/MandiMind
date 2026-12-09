@@ -1,0 +1,50 @@
+{
+    "commodity": "Maize",
+    "market": "Bandipalya",
+    "observations": 774,
+    "start_date": "2020-01-08 00:00:00",
+    "end_date": "2026-11-22 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 216.27770046657986,
+        "Naive_Development_MAE": 199.0666666666667,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 498.2159392326109,
+        "RMSE": 639.9144628931616,
+        "MAPE": 23.51668484909676
+    },
+    "holdout_naive": {
+        "MAE": 453.2193548387097,
+        "RMSE": 640.5823207655823,
+        "MAPE": 21.615453165960137
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\maize__bandipalya.joblib"
+}

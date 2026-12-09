@@ -1,0 +1,50 @@
+{
+    "commodity": "Tomato",
+    "market": "Binny Mill (F&V) Bengaluru",
+    "observations": 1758,
+    "start_date": "2020-01-01 00:00:00",
+    "end_date": "2026-11-21 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 334.0716084798177,
+        "Naive_Development_MAE": 333.88888888888886,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 697.682639208707,
+        "RMSE": 994.898992099264,
+        "MAPE": 28.660171375279507
+    },
+    "holdout_naive": {
+        "MAE": 723.8636363636364,
+        "RMSE": 1055.4781337901277,
+        "MAPE": 31.775420514676807
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\tomato__binny_mill_f_v_bengaluru.joblib"
+}

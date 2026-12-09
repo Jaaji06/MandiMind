@@ -1,0 +1,50 @@
+{
+    "commodity": "Onion",
+    "market": "T. Narasipura",
+    "observations": 695,
+    "start_date": "2020-04-03 00:00:00",
+    "end_date": "2026-11-16 00:00:00",
+    "selected_model": "XGBoost",
+    "development_cv": {
+        "XGBoost_Development_MAE": 429.9902086046007,
+        "Naive_Development_MAE": 431.11111111111114,
+        "Selected_Model": "XGBoost"
+    },
+    "holdout_xgboost": {
+        "MAE": 769.5282649856678,
+        "RMSE": 1034.5420532893727,
+        "MAPE": 23.413762110916736
+    },
+    "holdout_naive": {
+        "MAE": 676.9784172661871,
+        "RMSE": 1004.4147155748512,
+        "MAPE": 20.95363709032774
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\onion__t_narasipura.joblib"
+}
