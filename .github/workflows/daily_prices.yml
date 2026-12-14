@@ -2,9 +2,9 @@ name: Daily Mandi Price Sync
 
 on:
   schedule:
-    # Runs daily at 14:00 UTC (7:30 PM IST)
-    - cron: "0 14 * * *"
-  workflow_dispatch: # Allows manual testing from the GitHub Actions tab
+    # Runs daily at 18:30 UTC (12:00 AM IST) — right after Render's 11:15 PM IST daily sync
+    - cron: "30 18 * * *"
+  workflow_dispatch: # Lets you click "Run workflow" manually on GitHub anytime
 
 permissions:
   contents: write
@@ -29,6 +29,7 @@ jobs:
 
       - name: Fetch live prices and update combined_mandi_master.csv
         env:
+          # Optional secondary backup key (Render runs first without any key)
           DATA_GOV_API_KEY: ${{ secrets.DATA_GOV_API_KEY }}
         run: |
           python market_intelligence/src/live_prices.py

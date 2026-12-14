@@ -20,14 +20,13 @@ except ImportError:
         CHIKKABALLAPUR_MARKETS,
     )
 
-# 1. Load your secret API key from the .env file
 load_dotenv()
 API_KEY = os.getenv("DATA_GOV_API_KEY")
 
+RENDER_PRICES_URL = "https://mandi-api.onrender.com/v1/prices"
 RESOURCE_ID = "9ef84268-d588-465a-a308-a864a43d0070"
-API_URL = f"https://api.data.gov.in/resource/{RESOURCE_ID}"
+GOVT_API_URL = f"https://api.data.gov.in/resource/{RESOURCE_ID}"
 
-# Automatically find your combined_mandi_master.csv file
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MASTER_CSV = os.path.join(BASE_DIR, "data", "combined_mandi_master.csv")
 
@@ -37,9 +36,100 @@ def _norm_crop(name: str) -> str:
     return re.sub(r"\s+", "", str(name).strip().lower())
 
 
-def _fetch_karnataka_records(commodity: str = None) -> list:
+def _standardize_and_aggregate(records: list, crop_name: str, source_label: str) -> pd.DataFrame:
+    """Standardizes raw mandi-level API records to match unified APMC district/market names."""
+    if not records:
+        return pd.DataFrame()
+
+    raw_df = pd.DataFrame(records)
+    col_map = {}
+    for c in raw_df.columns:
+        cl = c.lower().strip()
+        if cl in ("commodity", "crop"):
+            col_map[c] = "Commodity"
+        elif cl in ("district", "district_name"):
+            col_map[c] = "District"
+        elif cl in ("market", "market_name", "mandi"):
+            col_map[c] = "Market"
+        elif cl in ("arrival_date", "date", "price_date"):
+            col_map[c] = "Arrival_Date"
+        elif cl in ("min_price", "min"):
+            col_map[c] = "Min_Price"
+        elif cl in ("max_price", "max"):
+            col_map[c] = "Max_Price"
+        elif cl in ("modal_price", "modal", "price"):
+            col_map[c] = "Modal_Price"
+
+    live_df = raw_df.rename(columns=col_map)
+    required = {"Commodity", "District", "Market", "Arrival_Date", "Modal_Price"}
+    if not required.issubset(set(live_df.columns)):
+        return pd.DataFrame()
+
+    target_norm = _norm_crop(crop_name)
+    live_df = live_df[live_df["Commodity"].apply(_norm_crop) == target_norm].copy()
+    if live_df.empty:
+        return pd.DataFrame()
+
+    live_df["Commodity"] = crop_name.strip()
+    live_df["District"] = live_df["District"].apply(clean_district)
+    live_df["Market"] = live_df["Market"].apply(clean_market_name)
+    live_df.loc[live_df["Market"].isin(CHIKKABALLAPUR_MARKETS), "District"] = "Chikkaballapur"
+    live_df["Market"] = live_df.apply(
+        lambda r: UNIFIED_MARKET_MAP.get((r["District"], r["Market"]), r["Market"]),
+        axis=1,
+    )
+
+    for col in ["Min_Price", "Max_Price", "Modal_Price"]:
+        if col not in live_df.columns:
+            live_df[col] = None
+        live_df[col] = pd.to_numeric(live_df[col], errors="coerce")
+        live_df.loc[live_df[col] <= 0, col] = None
+
+    live_df = live_df.dropna(subset=["Modal_Price"])
+    live_df["Min_Price"] = live_df["Min_Price"].fillna(live_df["Modal_Price"])
+    live_df["Max_Price"] = live_df["Max_Price"].fillna(live_df["Modal_Price"])
+
+    if live_df.empty:
+        return pd.DataFrame()
+
+    clean_live = (
+        live_df.groupby(["Commodity", "District", "Market", "Arrival_Date"], as_index=False)
+        .agg({
+            "Min_Price": "min",
+            "Max_Price": "max",
+            "Modal_Price": "median",
+        })
+    )
+    clean_live["Data_Source"] = source_label
+    return clean_live
+
+
+def _fetch_render_records(crop_name: str = None) -> list:
+    """Tier 1: Fetches mandi-level Karnataka prices directly from keyless Render API."""
+    params = {"state": "Karnataka", "limit": 1000}
+    if crop_name:
+        params["commodity"] = crop_name.strip()
+
+    for attempt in range(2):
+        try:
+            response = requests.get(RENDER_PRICES_URL, params=params, timeout=(10, 40))
+            response.raise_for_status()
+            payload = response.json()
+            if isinstance(payload, list):
+                return payload
+            if isinstance(payload, dict):
+                return payload.get("data") or payload.get("records") or payload.get("prices") or []
+        except Exception as e:
+            if attempt == 0:
+                time.sleep(2.5)
+            else:
+                print(f"[Tier 1 Render API Warning]: {e}")
+    return []
+
+
+def _fetch_govt_records(commodity: str = None) -> list:
+    """Tier 2: Fetches paginated Karnataka records from data.gov.in using DATA_GOV_API_KEY."""
     if not API_KEY:
-        print("[API Warning]: DATA_GOV_API_KEY is missing in .env")
         return []
 
     all_records = []
@@ -61,7 +151,7 @@ def _fetch_karnataka_records(commodity: str = None) -> list:
         total = 0
         for attempt in range(2):
             try:
-                response = requests.get(API_URL, params=params, timeout=(10, 25))
+                response = requests.get(GOVT_API_URL, params=params, timeout=(10, 20))
                 response.raise_for_status()
                 payload = response.json()
                 page_records = payload.get("records", [])
@@ -71,7 +161,7 @@ def _fetch_karnataka_records(commodity: str = None) -> list:
                 if attempt == 0:
                     time.sleep(1.5)
                 else:
-                    print(f"[API Warning]: {e}")
+                    print(f"[Tier 2 Govt API Warning]: {e}")
 
         if not page_records:
             break
@@ -82,109 +172,39 @@ def _fetch_karnataka_records(commodity: str = None) -> list:
             break
 
     return all_records
-    """
-    Fetches live Karnataka records from data.gov.in with generous timeout and 1 retry
-    so slow government server responses do not fail at 10s.
-    """
-    if not API_KEY:
-        print("[API Warning]: DATA_GOV_API_KEY is missing in .env")
-        return []
-
-    params = {
-        "api-key": API_KEY,
-        "format": "json",
-        "limit": 500,
-        "filters[state]": "Karnataka",
-    }
-    if commodity:
-        params["filters[commodity]"] = commodity.strip()
-
-    for attempt in range(2):
-        try:
-            # (connect_timeout=10s, read_timeout=25s)
-            response = requests.get(API_URL, params=params, timeout=(10, 25))
-            response.raise_for_status()
-            return response.json().get("records", [])
-        except Exception as e:
-            if attempt == 0:
-                time.sleep(1.5)
-            else:
-                print(f"[API Warning]: {e}")
-    return []
-
-
-def _parse_records_for_crop(records: list, crop_name: str) -> pd.DataFrame:
-    """Filters and standardizes raw API records for a single crop."""
-    if not records:
-        return pd.DataFrame()
-
-    live_df = pd.DataFrame(records).rename(columns={
-        "commodity": "Commodity",
-        "district": "District",
-        "market": "Market",
-        "arrival_date": "Arrival_Date",
-        "min_price": "Min_Price",
-        "max_price": "Max_Price",
-        "modal_price": "Modal_Price",
-    })
-
-    target_norm = _norm_crop(crop_name)
-    live_df = live_df[live_df["Commodity"].apply(_norm_crop) == target_norm].copy()
-    if live_df.empty:
-        return pd.DataFrame()
-
-    live_df["Commodity"] = crop_name.strip()
-    live_df["District"] = live_df["District"].apply(clean_district)
-    live_df["Market"] = live_df["Market"].apply(clean_market_name)
-    live_df.loc[live_df["Market"].isin(CHIKKABALLAPUR_MARKETS), "District"] = "Chikkaballapur"
-    live_df["Market"] = live_df.apply(
-        lambda r: UNIFIED_MARKET_MAP.get((r["District"], r["Market"]), r["Market"]),
-        axis=1,
-    )
-
-    for col in ["Min_Price", "Max_Price", "Modal_Price"]:
-        live_df[col] = pd.to_numeric(live_df[col], errors="coerce")
-        live_df.loc[live_df[col] <= 0, col] = None
-
-    live_df = live_df.dropna(subset=["Modal_Price"])
-    live_df["Min_Price"] = live_df["Min_Price"].fillna(live_df["Modal_Price"])
-    live_df["Max_Price"] = live_df["Max_Price"].fillna(live_df["Modal_Price"])
-
-    if live_df.empty:
-        return pd.DataFrame()
-
-    clean_live = (
-        live_df.groupby(["Commodity", "District", "Market", "Arrival_Date"], as_index=False)
-        .agg({
-            "Min_Price": "min",
-            "Max_Price": "max",
-            "Modal_Price": "median",
-        })
-    )
-    clean_live["Data_Source"] = "LIVE_API"
-    return clean_live
 
 
 def get_current_prices(
-    crop_name: str, hist_df: pd.DataFrame = None, prefetched_records: list = None
+    crop_name: str,
+    hist_df: pd.DataFrame = None,
+    prefetched_render: list = None,
+    prefetched_govt: list = None,
 ) -> pd.DataFrame:
     """
-    Fetches live today prices for ONE crop from data.gov.in with unified APMC names.
-    Reuses prefetched_records when available; falls back to combined_mandi_master.csv if empty.
+    1. Tries keyless mandi-api.onrender.com/v1/prices FIRST (LIVE_API)
+    2. Tries data.gov.in SECOND using DATA_GOV_API_KEY (GOVT_BACKUP_API)
+    3. Falls back to combined_mandi_master.csv THIRD (HISTORICAL_FALLBACK)
     """
     if hist_df is None:
         hist_df = pd.read_csv(MASTER_CSV)
 
-    records = (
-        prefetched_records
-        if prefetched_records is not None
-        else _fetch_karnataka_records()
+    # Tier 1: Keyless Render API (Primary)
+    render_records = (
+        prefetched_render if prefetched_render is not None else _fetch_render_records()
     )
-    clean_live = _parse_records_for_crop(records, crop_name)
-    if not clean_live.empty:
-        return clean_live
+    clean_render = _standardize_and_aggregate(render_records, crop_name, "LIVE_API")
+    if not clean_render.empty:
+        return clean_render
 
-    # BACKUP PLAN: Grab the latest auction row per (District, Market) from combined_mandi_master.csv
+    # Tier 2: Govt data.gov.in API (Secondary)
+    govt_records = (
+        prefetched_govt if prefetched_govt is not None else _fetch_govt_records()
+    )
+    clean_govt = _standardize_and_aggregate(govt_records, crop_name, "GOVT_BACKUP_API")
+    if not clean_govt.empty:
+        return clean_govt
+
+    # Tier 3: Offline CSV Fallback (Tertiary)
     crop_df = hist_df[hist_df["Commodity"].str.lower() == crop_name.strip().lower()].copy()
     crop_df = crop_df.sort_values("Arrival_Date")
 
@@ -194,21 +214,34 @@ def get_current_prices(
 
 
 def get_all_crops_current_prices() -> pd.DataFrame:
-    """
-    Fetches Karnataka live prices ONCE and maps them across EVERY crop in combined_mandi_master.csv.
-    """
+    """Fetches current prices across all crops using Render first, Govt API second, CSV third."""
     hist_df = pd.read_csv(MASTER_CSV)
     all_crops = sorted(hist_df["Commodity"].dropna().unique())
     print(f"Found {len(all_crops)} crops in your master CSV: {all_crops}\n")
 
-    print("Fetching live Karnataka batch from data.gov.in (single fast call)...")
-    shared_records = _fetch_karnataka_records()
-    print(f"Received {len(shared_records)} total live Karnataka rows from API.\n")
+    print("1. Fetching Karnataka batch from keyless Render API (Primary)...")
+    render_records = _fetch_render_records()
+    print(f"   Received {len(render_records)} Karnataka rows from Render API.")
+
+    # Only call the Govt API if Render returned 0 rows OR missed any of your crops
+    render_crops = {_norm_crop(r.get("commodity") or r.get("crop") or "") for r in render_records}
+    missing_crops = [c for c in all_crops if _norm_crop(c) not in render_crops]
+
+    govt_records = []
+    if missing_crops and API_KEY:
+        print(f"2. Checking Govt data.gov.in API (Secondary) for {len(missing_crops)} remaining crop(s)...")
+        govt_records = _fetch_govt_records()
+        print(f"   Received {len(govt_records)} Karnataka rows from Govt API.\n")
+    else:
+        print("2. Skipping Govt API (Render covered all crops or no key set).\n")
 
     all_results = []
     for crop in all_crops:
         crop_prices = get_current_prices(
-            crop, hist_df=hist_df, prefetched_records=shared_records
+            crop,
+            hist_df=hist_df,
+            prefetched_render=render_records,
+            prefetched_govt=govt_records,
         )
         source = crop_prices["Data_Source"].iloc[0] if not crop_prices.empty else "NO_DATA"
         print(f"-> {crop}: {len(crop_prices)} mandis loaded ({source})")
@@ -218,20 +251,21 @@ def get_all_crops_current_prices() -> pd.DataFrame:
 
 
 def update_master_csv_with_live(new_prices_df: pd.DataFrame):
-    """
-    Appends any newly fetched LIVE_API rows into combined_mandi_master.csv
-    and removes duplicates so your main CSV stays up to date.
-    """
-    live_only = new_prices_df[new_prices_df["Data_Source"] == "LIVE_API"].copy()
+    """Appends newly fetched online rows (Render or Govt API) into combined_mandi_master.csv."""
+    live_only = new_prices_df[
+        new_prices_df["Data_Source"].isin(["LIVE_API", "GOVT_BACKUP_API"])
+    ].copy()
     if live_only.empty:
-        print("No new LIVE_API rows today — master CSV left unchanged.")
+        print("No new online rows today — master CSV left unchanged.")
         return
 
     hist_df = pd.read_csv(MASTER_CSV)
-    hist_df["Arrival_Date"] = pd.to_datetime(hist_df["Arrival_Date"]).dt.strftime("%Y-%m-%d")
+    hist_df["Arrival_Date"] = pd.to_datetime(
+        hist_df["Arrival_Date"], format="mixed", dayfirst=True, errors="coerce"
+    ).dt.strftime("%Y-%m-%d")
 
     live_only["Arrival_Date"] = pd.to_datetime(
-        live_only["Arrival_Date"], dayfirst=True, errors="coerce"
+        live_only["Arrival_Date"], format="mixed", dayfirst=True, errors="coerce"
     ).dt.strftime("%Y-%m-%d")
     live_only = live_only.dropna(subset=["Arrival_Date"])
 
@@ -243,10 +277,9 @@ def update_master_csv_with_live(new_prices_df: pd.DataFrame):
     )
     combined = combined.sort_values(["Commodity", "District", "Market", "Arrival_Date"]).reset_index(drop=True)
     combined.to_csv(MASTER_CSV, index=False)
-    print(f"Updated {MASTER_CSV} with {len(live_only)} new live price records!")
+    print(f"Updated {MASTER_CSV} with {len(live_only)} new online price records!")
 
 
-# --- TEST ALL CROPS AT ONCE ---
 if __name__ == "__main__":
     everything = get_all_crops_current_prices()
     print("\nPreview of all crops combined:")
