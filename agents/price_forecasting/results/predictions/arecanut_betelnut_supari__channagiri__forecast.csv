@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Arecanut(Betelnut/Supari),Channagiri,1,2026-12-16,47593.96,XGBoost,46795.0,2026-11-21,2,True,2026-12-14,23,6,6,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Channagiri,2,2026-12-19,47508.98,XGBoost,46795.0,2026-11-21,2,True,2026-12-14,23,6,6,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Channagiri,3,2026-12-23,47595.08,XGBoost,46795.0,2026-11-21,2,True,2026-12-14,23,6,6,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Channagiri,4,2026-12-26,47508.98,XGBoost,46795.0,2026-11-21,2,True,2026-12-14,23,6,6,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Channagiri,5,2026-12-30,47548.72,XGBoost,46795.0,2026-11-21,2,True,2026-12-14,23,6,6,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Channagiri,6,2027-01-02,47468.13,XGBoost,46795.0,2026-11-21,2,True,2026-12-14,23,6,6,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Channagiri,7,2027-01-06,47532.04,XGBoost,46795.0,2026-11-21,2,True,2026-12-14,23,6,6,PROVISIONAL,AFTER_TODAY,STALE

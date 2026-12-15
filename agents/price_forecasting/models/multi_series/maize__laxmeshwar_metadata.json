@@ -1,0 +1,50 @@
+{
+    "commodity": "Maize",
+    "market": "Laxmeshwar",
+    "observations": 495,
+    "start_date": "2020-01-06 00:00:00",
+    "end_date": "2026-11-20 00:00:00",
+    "selected_model": "XGBoost",
+    "development_cv": {
+        "XGBoost_Development_MAE": 192.67220594618058,
+        "Naive_Development_MAE": 206.83333333333334,
+        "Selected_Model": "XGBoost"
+    },
+    "holdout_xgboost": {
+        "MAE": 234.37043654316602,
+        "RMSE": 317.3624009393723,
+        "MAPE": 9.946267024156388
+    },
+    "holdout_naive": {
+        "MAE": 224.43434343434345,
+        "RMSE": 288.41438692592743,
+        "MAPE": 9.760808734749588
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\maize__laxmeshwar.joblib"
+}

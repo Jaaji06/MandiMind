@@ -1,0 +1,94 @@
+{
+    "status": "SUCCESS",
+    "agent": "Risk Assessment Agent",
+    "commodity": "Maize",
+    "market": "Nargund",
+    "generated_on": "2026-12-14",
+    "observation_count": 592,
+    "price_risk": "MEDIUM",
+    "data_risk": "MEDIUM",
+    "forecast_risk": "BASELINE_ONLY",
+    "overall_risk": "MEDIUM",
+    "volatility": {
+        "mean_price": 2653.7,
+        "standard_deviation": 248.63,
+        "coefficient_of_variation": 0.0937,
+        "p90_daily_absolute_log_return": 0.0606,
+        "volatility_level": "MEDIUM",
+        "observations_used": 60
+    },
+    "historical_volatility": {
+        "mean_price": 1784.95,
+        "standard_deviation": 470.77,
+        "coefficient_of_variation": 0.2637,
+        "p90_daily_absolute_log_return": 0.068,
+        "volatility_level": "MEDIUM"
+    },
+    "risk_policy": "max_60",
+    "trend": {
+        "trend": "INCREASING",
+        "recent_median_price": 2920.5,
+        "previous_median_price": 2495.0,
+        "percentage_change": 17.05
+    },
+    "data_reliability": {
+        "latest_observation_date": "2026-11-19",
+        "data_staleness_days": 25,
+        "expected_trade_sessions_since_latest": 7,
+        "maximum_observation_gap_days": 481,
+        "maximum_expected_trade_session_gap": 135,
+        "one_day_interval_percentage": 62.44,
+        "complete_trade_session_interval_percentage": 85.79,
+        "unchanged_price_percentage": 14.72,
+        "longest_repeated_price_run": 5,
+        "maximum_absolute_price_change_percentage": 29.75,
+        "price_changes_over_100_percent": 0,
+        "calendar_status": "PROVISIONAL",
+        "reliability_level": "MODERATE",
+        "warning_flags": [
+            "Several expected selling sessions have passed without new data.",
+            "Long gaps exist across expected mandi selling sessions."
+        ]
+    },
+    "forecast_reliability": {
+        "status": "AVAILABLE",
+        "evaluation_file": "multi_series_holdout_predictions.csv",
+        "evaluated_model": "Naive",
+        "evaluated_metrics": {
+            "observations": 119,
+            "mae": 258.563,
+            "rmse": 321.3665,
+            "mape": 10.1049
+        },
+        "holdout_observations": 119,
+        "model_metrics": {
+            "XGBoost": {
+                "observations": 119,
+                "mae": 241.8534,
+                "rmse": 304.1261,
+                "mape": 9.3571
+            },
+            "Naive": {
+                "observations": 119,
+                "mae": 258.563,
+                "rmse": 321.3665,
+                "mape": 10.1049
+            }
+        },
+        "best_model_by_mae": "XGBoost",
+        "best_model_mae": 241.8534,
+        "best_model_rmse": 304.1261,
+        "best_model_mape": 9.3571,
+        "naive_baseline_model": "Naive",
+        "mae_improvement_over_naive_percentage": null,
+        "reliability_level": "BASELINE_ONLY",
+        "interpretation": "The deployed model is the Naive baseline."
+    },
+    "warning_flags": [
+        "Several expected selling sessions have passed without new data.",
+        "Long gaps exist across expected mandi selling sessions.",
+        "Mandi operating calendar is provisional; session-based freshness and gap metrics are estimates.",
+        "The deployed model is the Naive baseline."
+    ],
+    "disclaimer": "This is a rule-based decision-support assessment, not a guarantee of future market prices. Holdout metrics describe historical test performance and do not guarantee future forecast accuracy. Price units and the provisional mandi operating calendar must be independently verified. Session-based data quality metrics are estimates until the calendar is confirmed."
+}

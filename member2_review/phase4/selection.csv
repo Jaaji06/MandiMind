@@ -1,0 +1,17 @@
+Crop,Market,Validation quotes,Test quotes,Selected,Selected MAE,Original MAE,Naive MAE,Gain pct,Evidence
+Beans,Bangarapet,29,17,ETS_ANN,549.899,664.738,717.647,17.276,Review
+Beans,Gauribidanur,21,13,Naive,346.154,371.813,346.154,6.901,Review
+Bengal Gram(Gram)(Whole),Laxmeshwar,31,17,ETS_ANN,424.437,745.022,385.882,43.03,Review
+Cauliflower,Kolar,27,16,Naive,218.75,248.86,218.75,12.099,Review
+Garlic,Bandipalya,12,6,ExtraTrees,1271.02,2201.7,1342.833,42.271,Limited
+Maize,Amaragol,15,15,ETS_ANN,134.166,383.777,88.533,65.041,Review
+Maize,Dharwad,13,11,ETS_ANN,256.547,273.017,245.636,6.033,Limited
+Maize,Harihara,12,9,ARIMA_110,388.103,417.823,395.778,7.113,Limited
+Maize,Haveri,34,19,ARIMA_110,123.579,94.783,134.474,-30.382,Review
+Maize,Kalaghatagi,32,19,ETS_ANN,103.277,222.577,92.526,53.599,Review
+Onion,Chintamani,8,0,ARIMA_110,,,,,Limited
+Onion,Davangere,32,17,Naive,388.235,393.592,388.235,1.361,Review
+Onion,Shivamogga,29,16,ExtraTrees,518.83,544.752,468.75,4.759,Review
+Onion,T. Narasipura,20,10,ETS_ANN,986.72,1082.596,900.0,8.856,Review
+Tomato,Channapatna,34,17,Original,420.325,420.325,485.294,0.0,Review
+Tomato,Chikkaballapur,35,20,Naive,53.1,99.986,53.1,46.893,Review

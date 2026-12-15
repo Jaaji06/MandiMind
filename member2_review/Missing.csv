@@ -1,0 +1,153 @@
+Crop,Market,District,Days,First,Latest,Span,Eligible,Model,Actionable,Reliability,Days short,Span short,Age days
+Onion,Gadag,Gadag,297,2020-01-01,2026-12-12,2537,False,,,,3,0,2
+Beans,Mulbagal,Kolar,285,2020-11-30,2026-11-23,2184,False,,,,15,0,21
+Maize,Channagiri,Davanagere,283,2020-01-02,2026-11-21,2515,False,,,,17,0,23
+Maize,Holalkere,Chitradurga,278,2020-01-04,2026-11-21,2513,False,,,,22,0,23
+Cotton,Amaragol,Hubballi,250,2020-01-02,2026-11-21,2515,False,,,,50,0,23
+Maize,Hunsur,Mysuru,233,2020-01-01,2026-11-16,2511,False,,,,67,0,28
+Maize,Vijayapura,Vijayapura,226,2026-04-01,2026-11-21,234,False,,,,74,131,23
+Maize,Chikkaballapur,Chikkaballapur,217,2021-07-07,2026-11-17,1959,False,,,,83,0,27
+Maize,K.R. Nagar,Mysuru,213,2020-01-06,2026-11-17,2507,False,,,,87,0,27
+Onion,Nanjangud,Mysuru,213,2020-04-02,2020-12-23,265,False,,,,87,100,2182
+Maize,Jagalur,Davanagere,208,2020-04-09,2026-11-20,2416,False,,,,92,0,24
+Coconut,Bandipalya,Mysuru,205,2020-01-18,2026-11-19,2497,False,,,,95,0,25
+Bengal Gram(Gram)(Whole),Vijayapura,Vijayapura,205,2026-04-01,2026-11-22,235,False,,,,95,130,22
+Maize,Santhesargur,Mysuru,204,2020-01-23,2026-11-23,2496,False,,,,96,0,21
+Onion,Malur,Kolar,202,2020-01-06,2026-10-27,2486,False,,,,98,0,48
+Tomato,K.R. Nagar,Mysuru,202,2020-01-15,2026-09-04,2424,False,,,,98,0,101
+Coconut,Doddaballapur,Bengaluru,201,2020-12-19,2026-05-04,1962,False,,,,99,0,224
+Tomato,Malur,Kolar,198,2020-01-01,2026-09-11,2445,False,,,,102,0,94
+Beans,Bagepalli,Chikkaballapur,181,2026-04-18,2026-11-22,218,False,,,,119,147,22
+Beans,Nanjangud,Mysuru,180,2020-11-17,2026-05-16,2006,False,,,,120,0,212
+Coconut,Hunsur,Mysuru,179,2020-01-01,2026-11-20,2515,False,,,,121,0,24
+Coconut,Bangarapet,Kolar,175,2022-05-31,2026-10-29,1612,False,,,,125,0,46
+Maize,Gauribidanur,Chikkaballapur,170,2020-01-01,2026-10-27,2491,False,,,,130,0,48
+Coconut,Santhesargur,Mysuru,169,2020-01-21,2026-11-17,2492,False,,,,131,0,27
+Cotton,Vijayapura,Vijayapura,157,2026-04-01,2026-11-23,236,False,,,,143,129,21
+Maize,Kundagol,Hubballi,155,2020-04-01,2026-11-19,2423,False,,,,145,0,25
+Onion,Kolar,Kolar,154,2020-01-02,2024-06-27,1638,False,,,,146,0,900
+Cotton,Savadatti,Belagavi,152,2026-04-02,2026-11-23,235,False,,,,148,130,21
+Arecanut(Betelnut/Supari),Sorabha,Shivamogga,151,2022-06-07,2026-03-23,1385,False,,,,149,0,266
+Onion,Belagavi,Belagavi,150,2026-04-01,2026-12-12,255,False,,,,150,110,2
+Maize,Gokak,Belagavi,150,2026-04-01,2026-11-17,230,False,,,,150,135,27
+Sweet Potato,Belagavi,Belagavi,147,2026-04-01,2026-12-12,255,False,,,,153,110,2
+Tomato,Honnali,Davanagere,146,2020-03-04,2021-07-06,489,False,,,,154,0,1987
+Coconut,K.R. Nagar,Mysuru,139,2020-01-01,2026-11-16,2511,False,,,,161,0,28
+Arecanut(Betelnut/Supari),Hosanagar,Shivamogga,139,2021-11-12,2026-05-22,1652,False,,,,161,0,206
+Maize,Ramdurg,Belagavi,127,2026-04-01,2026-12-13,256,False,,,,173,109,1
+Maize,Annigeri,Hubballi,122,2020-01-22,2026-11-20,2494,False,,,,178,0,24
+Maize,Hiriyur,Chitradurga,116,2020-01-09,2026-11-14,2501,False,,,,184,0,30
+Maize,Sankeshwar,Belagavi,111,2026-04-01,2026-11-17,230,False,,,,189,135,27
+Maize,Bangarapet,Kolar,108,2020-01-10,2026-09-30,2455,False,,,,192,0,75
+Onion,Dharwad,Hubballi,106,2020-04-02,2020-08-26,146,False,,,,194,219,2301
+Maize,Doddaballapur,Bengaluru,105,2020-01-02,2026-11-16,2510,False,,,,195,0,28
+Maize,Savadatti,Belagavi,103,2026-04-01,2026-11-20,233,False,,,,197,132,24
+Maize,Byadagi,Haveri,101,2024-12-20,2026-11-22,702,False,,,,199,0,22
+Maize,Hosadurga,Chitradurga,101,2020-01-02,2026-11-19,2513,False,,,,199,0,25
+Coconut,Channapatna,Bengaluru,99,2020-12-17,2025-09-25,1743,False,,,,201,0,445
+Bengal Gram(Gram)(Whole),Talikot,Vijayapura,96,2026-04-01,2026-11-17,230,False,,,,204,135,27
+Potato,Dharwad,Hubballi,96,2020-04-02,2020-08-26,146,False,,,,204,219,2301
+Maize,Chintamani,Chikkaballapur,90,2020-01-21,2026-10-22,2466,False,,,,210,0,53
+Maize,Kudchi,Belagavi,86,2026-04-02,2026-11-18,230,False,,,,214,135,26
+Cotton,Talikot,Vijayapura,86,2026-04-01,2026-12-12,255,False,,,,214,110,2
+Arecanut(Betelnut/Supari),Shikaripura,Shivamogga,73,2021-11-15,2026-05-25,1652,False,,,,227,0,203
+Beans,Hoskote,Bengaluru,73,2024-06-27,2026-05-25,697,False,,,,227,0,203
+Coconut,Chintamani,Chikkaballapur,72,2021-02-22,2026-04-23,1886,False,,,,228,0,235
+Maize,T. Narasipura,Mysuru,68,2020-02-19,2026-11-15,2461,False,,,,232,0,29
+Onion,Vijayapura,Vijayapura,68,2026-04-01,2026-11-16,229,False,,,,232,136,28
+Beans,Santhesargur,Mysuru,67,2021-02-08,2025-01-18,1440,False,,,,233,0,695
+Arecanut(Betelnut/Supari),Hiriyur,Chitradurga,65,2020-10-19,2026-12-12,2245,False,,,,235,0,2
+Maize,Talikot,Vijayapura,64,2026-04-04,2026-12-12,252,False,,,,236,113,2
+Beans,Hunsur,Mysuru,61,2020-12-01,2024-12-30,1490,False,,,,239,0,714
+Tomato,Haveri,Haveri,59,2020-04-01,2026-09-05,2348,False,,,,241,0,100
+Tomato,Belagavi,Belagavi,58,2026-04-06,2026-12-12,250,False,,,,242,115,2
+Maize,Rampura,Chitradurga,55,2025-12-12,2026-11-17,340,False,,,,245,25,27
+Cotton,Kundagol,Hubballi,55,2020-04-06,2026-11-16,2415,False,,,,245,0,28
+Onion,Haveri,Haveri,54,2020-04-01,2026-09-05,2348,False,,,,246,0,100
+Maize,Bailahongal,Belagavi,51,2026-04-01,2026-11-16,229,False,,,,249,136,28
+Cotton,Bailahongal,Belagavi,47,2026-04-02,2026-11-23,235,False,,,,253,130,21
+Cotton,Gokak,Belagavi,45,2026-04-01,2026-11-20,233,False,,,,255,132,24
+Onion,K.R. Nagar,Mysuru,44,2023-09-27,2026-02-18,875,False,,,,256,0,299
+Coconut,T. Narasipura,Mysuru,43,2020-06-03,2026-11-19,2360,False,,,,257,0,25
+Arecanut(Betelnut/Supari),Byadagi,Haveri,40,2025-01-07,2026-11-20,682,False,,,,260,0,24
+Coconut,Malur,Kolar,39,2021-01-30,2026-11-07,2107,False,,,,261,0,37
+Dry Chillies,Shiggaon,Haveri,39,2020-02-20,2026-11-09,2454,False,,,,261,0,35
+Maize,Athani,Belagavi,38,2026-05-06,2026-11-16,194,False,,,,262,171,28
+Onion,Hunsur,Mysuru,37,2020-08-25,2026-11-13,2271,False,,,,263,0,31
+Cauliflower,Bagepalli,Chikkaballapur,37,2025-11-06,2026-05-27,202,False,,,,263,163,201
+Cotton,Sindagi,Vijayapura,35,2026-05-02,2026-11-22,204,False,,,,265,161,22
+Garlic,T. Narasipura,Mysuru,33,2021-01-09,2026-04-16,1923,False,,,,267,0,242
+Maize,Malur,Kolar,33,2020-02-06,2026-10-31,2459,False,,,,267,0,44
+Cauliflower,Malur,Kolar,31,2020-02-15,2026-11-02,2452,False,,,,269,0,42
+Cauliflower,Nanjangud,Mysuru,30,2020-11-13,2021-01-14,62,False,,,,270,303,2160
+Maize,Nandagada,Belagavi,30,2026-09-23,2026-11-21,59,False,,,,270,306,23
+Onion,Hoskote,Bengaluru,29,2026-06-17,2026-11-17,153,False,,,,271,212,27
+Garlic,Kolar,Kolar,28,2021-01-15,2023-09-26,984,False,,,,272,0,1175
+Maize,Kolar,Kolar,27,2020-01-03,2026-03-25,2273,False,,,,273,0,264
+Cotton,Ron,Gadag,27,2020-05-23,2026-11-21,2373,False,,,,273,0,23
+Cauliflower,Hoskote,Bengaluru,25,2024-10-16,2026-05-13,574,False,,,,275,0,215
+Maize,Indi,Vijayapura,22,2026-04-13,2026-11-21,222,False,,,,278,143,23
+Dry Chillies,Kundagol,Hubballi,21,2020-04-18,2026-10-15,2371,False,,,,279,0,60
+Maize,Yaragatti,Belagavi,21,2026-07-17,2026-11-15,121,False,,,,279,244,29
+Maize,Hoskote,Bengaluru,20,2020-01-31,2026-08-13,2386,False,,,,280,0,123
+Garlic,Nanjangud,Mysuru,19,2020-11-12,2020-12-22,40,False,,,,281,325,2183
+Bengal Gram(Gram)(Whole),Indi,Vijayapura,17,2026-04-08,2026-07-28,111,False,,,,283,254,139
+Bengal Gram(Gram)(Whole),Sindagi,Vijayapura,16,2026-04-05,2026-10-08,186,False,,,,284,179,67
+Maize,Mulbagal,Kolar,14,2021-03-31,2023-03-31,730,False,,,,286,0,1354
+Cauliflower,Hunsur,Mysuru,14,2021-01-20,2024-08-14,1302,False,,,,286,0,852
+Maize,Nippani,Belagavi,13,2026-04-23,2026-08-28,127,False,,,,287,238,108
+Coconut,Kolar,Kolar,13,2020-12-11,2025-11-19,1804,False,,,,287,0,390
+Coconut,Nanjangud,Mysuru,12,2020-05-28,2025-01-13,1691,False,,,,288,0,700
+Maize,Thirthahalli,Shivamogga,12,2026-06-08,2026-10-27,141,False,,,,288,224,48
+Arecanut(Betelnut/Supari),Hangal,Haveri,11,2020-01-24,2026-11-12,2484,False,,,,289,0,32
+Cotton,Ramdurg,Belagavi,11,2026-07-22,2026-12-13,144,False,,,,289,221,1
+Cauliflower,Santhesargur,Mysuru,11,2021-01-04,2024-08-06,1310,False,,,,289,0,860
+Arecanut(Betelnut/Supari),Hosadurga,Chitradurga,11,2026-04-08,2026-10-29,204,False,,,,289,161,46
+Cotton,Indi,Vijayapura,8,2026-10-15,2026-11-21,37,False,,,,292,328,23
+Onion,Bhadravathi,Shivamogga,8,2020-01-06,2022-09-14,982,False,,,,292,0,1552
+Maize,Nanjangud,Mysuru,7,2023-09-29,2024-12-07,435,False,,,,293,0,737
+Dry Chillies,Savanur,Haveri,7,2020-03-24,2026-08-29,2349,False,,,,293,0,107
+Garlic,Hunsur,Mysuru,6,2020-12-07,2022-01-14,403,False,,,,294,0,1795
+Maize,Ramanagara,Bengaluru,4,2024-10-23,2024-12-05,43,False,,,,296,322,739
+Coconut,Kanakapura,Bengaluru,4,2020-11-12,2020-12-29,47,False,,,,296,318,2176
+Coconut,Periyapatna,Mysuru,4,2025-09-19,2026-06-20,274,False,,,,296,91,177
+Onion,Bagepalli,Chikkaballapur,4,2025-11-12,2025-11-27,15,False,,,,296,350,382
+Cotton,Sankeshwar,Belagavi,3,2026-10-03,2026-11-24,52,False,,,,297,313,20
+Arecanut(Betelnut/Supari),Challakere,Chitradurga,3,2026-04-02,2026-05-03,31,False,,,,297,334,225
+Maize,Hosanagar,Shivamogga,3,2020-01-18,2020-03-09,51,False,,,,297,314,2471
+Garlic,Gauribidanur,Chikkaballapur,2,2021-06-29,2021-07-15,16,False,,,,298,349,1978
+Arecanut(Betelnut/Supari),Ranebennur,Haveri,2,2020-01-24,2020-06-29,157,False,,,,298,208,2359
+Maize,Srinivasapur,Kolar,2,2026-03-06,2026-03-27,21,False,,,,298,344,262
+Cauliflower,T. Narasipura,Mysuru,2,2022-05-24,2022-06-07,14,False,,,,298,351,1651
+Dry Chillies,Ranebennur,Haveri,2,2026-04-01,2026-11-12,225,False,,,,298,140,32
+Cotton,Kudchi,Belagavi,2,2026-10-12,2026-10-13,1,False,,,,298,364,62
+Beans,K.R. Nagar,Mysuru,1,2024-02-13,2024-02-13,0,False,,,,299,365,1035
+Beans,Chamarajanagar,Chamarajanagar,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Arecanut(Betelnut/Supari),Kundapura,Udupi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Arecanut(Betelnut/Supari),Rampura,Chitradurga,1,2026-09-16,2026-09-16,0,False,,,,299,365,89
+Beans,Belagavi,Belagavi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Arecanut(Betelnut/Supari),Haveri,Haveri,1,2026-05-05,2026-05-05,0,False,,,,299,365,223
+Arecanut(Betelnut/Supari),Chamarajanagar,Chamarajanagar,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Beans,Hospet,Vijayanagara,1,2026-12-13,2026-12-13,0,False,,,,299,365,1
+Beans,Channapatna,Bengaluru,1,2020-12-02,2020-12-02,0,False,,,,299,365,2203
+Bengal Gram(Gram)(Whole),Raichur,Raichur,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Cauliflower,K.R. Nagar,Mysuru,1,2024-06-10,2024-06-10,0,False,,,,299,365,917
+Cauliflower,Belagavi,Belagavi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Bengal Gram(Gram)(Whole),Amaragol,Hubballi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Coconut,Kundapura,Udupi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Maize,Bagalkot,Bagalkot,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Dry Chillies,Gadag,Gadag,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Cotton,Raichur,Raichur,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Dry Chillies,Annigeri,Hubballi,1,2022-01-20,2022-01-20,0,False,,,,299,365,1789
+Bengal Gram(Gram)(Whole),Hospet,Vijayanagara,1,2026-12-13,2026-12-13,0,False,,,,299,365,1
+Bengal Gram(Gram)(Whole),Bidar,Bidar,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Coconut,Chamarajanagar,Chamarajanagar,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Maize,Kustagi,Koppal,1,2026-12-13,2026-12-13,0,False,,,,299,365,1
+Maize,Sindagi,Vijayapura,1,2026-04-09,2026-04-09,0,False,,,,299,365,249
+Onion,Gokak,Belagavi,1,2026-08-04,2026-08-04,0,False,,,,299,365,132
+Onion,Channapatna,Bengaluru,1,2020-04-21,2020-04-21,0,False,,,,299,365,2428
+Onion,Mulbagal,Kolar,1,2020-10-30,2020-10-30,0,False,,,,299,365,2236
+Potato,Belagavi,Belagavi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Onion,Srinivasapur,Kolar,1,2020-07-02,2020-07-02,0,False,,,,299,365,2356
+Tomato,Chamarajanagar,Chamarajanagar,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Potato,Ranebennur,Haveri,1,2026-12-12,2026-12-12,0,False,,,,299,365,2

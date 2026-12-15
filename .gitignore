@@ -1,4 +1,44 @@
-.env
-# Python cache files
+.venv/
+venv/
 __pycache__/
-*.py[cod]
+*.pyc
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
+.pytest_cache/
+.vscode/
+.idea/
+*.log
+*.zip
+# Python environments
+.venv/
+.venv_old/
+venv/
+__pycache__/
+*.pyc
+
+# Frontend dependencies
+node_modules/
+dist/
+build/
+
+# Private credentials
+.env
+.env.*
+!.env.example
+
+# Testing
+test-results/
+playwright-report/
+.pytest_cache/
+
+# Temporary files
+.vscode/
+.idea/
+*.log
+*.zip

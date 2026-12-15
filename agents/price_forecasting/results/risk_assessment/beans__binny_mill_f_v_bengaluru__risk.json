@@ -1,0 +1,93 @@
+{
+    "status": "SUCCESS",
+    "agent": "Risk Assessment Agent",
+    "commodity": "Beans",
+    "market": "Binny Mill (F&V) Bengaluru",
+    "generated_on": "2026-12-14",
+    "observation_count": 1395,
+    "price_risk": "HIGH",
+    "data_risk": "MEDIUM",
+    "forecast_risk": "GOOD",
+    "overall_risk": "HIGH",
+    "volatility": {
+        "mean_price": 5848.33,
+        "standard_deviation": 1897.32,
+        "coefficient_of_variation": 0.3244,
+        "p90_daily_absolute_log_return": 0.2034,
+        "volatility_level": "HIGH",
+        "observations_used": 60
+    },
+    "historical_volatility": {
+        "mean_price": 4782.01,
+        "standard_deviation": 2333.94,
+        "coefficient_of_variation": 0.4881,
+        "p90_daily_absolute_log_return": 0.2231,
+        "volatility_level": "HIGH"
+    },
+    "risk_policy": "max_60",
+    "trend": {
+        "trend": "INCREASING",
+        "recent_median_price": 6800.0,
+        "previous_median_price": 4400.0,
+        "percentage_change": 54.55
+    },
+    "data_reliability": {
+        "latest_observation_date": "2026-05-27",
+        "data_staleness_days": 201,
+        "expected_trade_sessions_since_latest": 166,
+        "maximum_observation_gap_days": 23,
+        "maximum_expected_trade_session_gap": 19,
+        "one_day_interval_percentage": 74.82,
+        "complete_trade_session_interval_percentage": 83.57,
+        "unchanged_price_percentage": 31.42,
+        "longest_repeated_price_run": 10,
+        "maximum_absolute_price_change_percentage": 966.67,
+        "price_changes_over_100_percent": 12,
+        "calendar_status": "PROVISIONAL",
+        "reliability_level": "MODERATE",
+        "warning_flags": [
+            "Several expected selling sessions have passed without new data.",
+            "Extreme percentage price changes require source verification."
+        ]
+    },
+    "forecast_reliability": {
+        "status": "AVAILABLE",
+        "evaluation_file": "multi_series_holdout_predictions.csv",
+        "evaluated_model": "XGBoost",
+        "evaluated_metrics": {
+            "observations": 279,
+            "mae": 964.1805,
+            "rmse": 1280.7733,
+            "mape": 23.6901
+        },
+        "holdout_observations": 279,
+        "model_metrics": {
+            "XGBoost": {
+                "observations": 279,
+                "mae": 964.1805,
+                "rmse": 1280.7733,
+                "mape": 23.6901
+            },
+            "Naive": {
+                "observations": 279,
+                "mae": 1038.3513,
+                "rmse": 1470.6568,
+                "mape": 23.5563
+            }
+        },
+        "best_model_by_mae": "XGBoost",
+        "best_model_mae": 964.1805,
+        "best_model_rmse": 1280.7733,
+        "best_model_mape": 23.6901,
+        "naive_baseline_model": "Naive",
+        "mae_improvement_over_naive_percentage": 7.14,
+        "reliability_level": "GOOD",
+        "interpretation": "Selected model outperforms the Naive baseline."
+    },
+    "warning_flags": [
+        "Several expected selling sessions have passed without new data.",
+        "Extreme percentage price changes require source verification.",
+        "Mandi operating calendar is provisional; session-based freshness and gap metrics are estimates."
+    ],
+    "disclaimer": "This is a rule-based decision-support assessment, not a guarantee of future market prices. Holdout metrics describe historical test performance and do not guarantee future forecast accuracy. Price units and the provisional mandi operating calendar must be independently verified. Session-based data quality metrics are estimates until the calendar is confirmed."
+}

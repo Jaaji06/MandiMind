@@ -1,3 +1,7 @@
+from datetime import datetime, timezone, timedelta
+import math
+from pathlib import Path
+import tempfile
 import os
 import re
 import time
@@ -41,7 +45,9 @@ def _standardize_and_aggregate(records: list, crop_name: str, source_label: str)
     if not records:
         return pd.DataFrame()
 
-    raw_df = pd.DataFrame(records)
+    raw_df = pd.DataFrame([r for r in records if isinstance(r,dict)
+         and str(r.get("state","Karnataka")).strip().casefold()=="karnataka"])
+    if raw_df.empty: return pd.DataFrame()
     col_map = {}
     for c in raw_df.columns:
         cl = c.lower().strip()
@@ -65,6 +71,11 @@ def _standardize_and_aggregate(records: list, crop_name: str, source_label: str)
     if not required.issubset(set(live_df.columns)):
         return pd.DataFrame()
 
+    live_df = live_df.dropna(subset=list(required)).copy()
+    live_df["Arrival_Date"] = live_df["Arrival_Date"].map(iso_day)
+    live_df = live_df[live_df["Arrival_Date"].between("2000-01-01", today())]
+    for key in ["District","Market"]:
+        live_df=live_df[live_df[key].astype(str).str.strip().ne("")]
     target_norm = _norm_crop(crop_name)
     live_df = live_df[live_df["Commodity"].apply(_norm_crop) == target_norm].copy()
     if live_df.empty:
@@ -83,12 +94,11 @@ def _standardize_and_aggregate(records: list, crop_name: str, source_label: str)
         if col not in live_df.columns:
             live_df[col] = None
         live_df[col] = pd.to_numeric(live_df[col], errors="coerce")
-        live_df.loc[live_df[col] <= 0, col] = None
+        live_df.loc[~live_df[col].map(math.isfinite) | (live_df[col] <= 0), col] = None
 
     live_df = live_df.dropna(subset=["Modal_Price"])
-    live_df["Min_Price"] = live_df["Min_Price"].fillna(live_df["Modal_Price"])
-    live_df["Max_Price"] = live_df["Max_Price"].fillna(live_df["Modal_Price"])
-
+    # Preserve missing bounds rather than inventing them.
+    live_df = live_df[~((live_df.Min_Price>live_df.Modal_Price)|(live_df.Max_Price<live_df.Modal_Price))]
     if live_df.empty:
         return pd.DataFrame()
 
@@ -112,7 +122,7 @@ def _fetch_render_records(crop_name: str = None) -> list:
 
     for attempt in range(2):
         try:
-            response = requests.get(RENDER_PRICES_URL, params=params, timeout=(10, 40))
+            response = requests.get(RENDER_PRICES_URL, params=params, headers={"Accept":"application/json","User-Agent":"MandiMind/1.0"}, timeout=(12, 35) if __name__=="__main__" else (5, 12))
             response.raise_for_status()
             payload = response.json()
             if isinstance(payload, list):
@@ -136,7 +146,9 @@ def _fetch_govt_records(commodity: str = None) -> list:
     offset = 0
     limit = 500
 
-    while True:
+    deadline=time.monotonic()+45
+    for _ in range(10):
+        if time.monotonic()>deadline: break
         params = {
             "api-key": API_KEY,
             "format": "json",
@@ -151,7 +163,7 @@ def _fetch_govt_records(commodity: str = None) -> list:
         total = 0
         for attempt in range(2):
             try:
-                response = requests.get(GOVT_API_URL, params=params, timeout=(10, 20))
+                response = requests.get(GOVT_API_URL, params=params, timeout=(4, 10))
                 response.raise_for_status()
                 payload = response.json()
                 page_records = payload.get("records", [])
@@ -161,7 +173,7 @@ def _fetch_govt_records(commodity: str = None) -> list:
                 if attempt == 0:
                     time.sleep(1.5)
                 else:
-                    print(f"[Tier 2 Govt API Warning]: {e}")
+                    print("[Govt backup] request failed")
 
         if not page_records:
             break
@@ -174,114 +186,111 @@ def _fetch_govt_records(commodity: str = None) -> list:
     return all_records
 
 
-def get_current_prices(
-    crop_name: str,
-    hist_df: pd.DataFrame = None,
-    prefetched_render: list = None,
-    prefetched_govt: list = None,
-) -> pd.DataFrame:
-    """
-    1. Tries keyless mandi-api.onrender.com/v1/prices FIRST (LIVE_API)
-    2. Tries data.gov.in SECOND using DATA_GOV_API_KEY (GOVT_BACKUP_API)
-    3. Falls back to combined_mandi_master.csv THIRD (HISTORICAL_FALLBACK)
-    """
+FIELDS = ["Commodity","District","Market","Arrival_Date","Min_Price","Max_Price","Modal_Price"]
+KEY = FIELDS[:4]
+
+
+def today():
+    return datetime.now(timezone(timedelta(hours=5,minutes=30))).date().isoformat()
+
+
+def iso_day(value):
+    """Recognize provider ISO and legacy Indian dates without guessing month order."""
+    raw=str(value).strip()
+    for fmt in ("%Y-%m-%d","%d/%m/%Y","%d-%m-%Y"):
+        try:
+            return datetime.strptime(raw,fmt).date().isoformat()
+        except ValueError:
+            continue
+    return ""
+
+
+def online(crop, render, govt):
+    frames=[]
+    for records,provider in ((render,"Render"),(govt,"Data.gov.in")):
+        rows=_standardize_and_aggregate(records,crop,"LIVE_API")
+        if not rows.empty:
+            rows["Provider"]=provider
+            frames.append(rows)
+    if not frames:
+        return pd.DataFrame(columns=FIELDS+["Data_Source","Provider"])
+    return pd.concat(frames,ignore_index=True).drop_duplicates(KEY,keep="first")
+
+
+def validated_csv(frame, day=None):
+    """Filter unusable observations before selecting a market's latest day."""
+    day = day or today()
+    df = frame.dropna(subset=KEY).copy()
+    dates = {d: iso_day(d) for d in df.Arrival_Date.unique()}
+    df["Arrival_Date"] = df.Arrival_Date.map(dates)
+    price = pd.to_numeric(df.Modal_Price, errors="coerce")
+    valid = df.Arrival_Date.between("2000-01-01", day) & price.gt(0) & price.lt(math.inf)
+    for col in ("Commodity", "Market", "District"):
+        df[col] = df[col].astype(str).str.strip()
+        valid &= df[col].ne("")
+    for col in ("Min_Price", "Max_Price"):
+        if col in df:
+            bound = pd.to_numeric(df[col], errors="coerce")
+            inside = price.ge(bound) if col == "Min_Price" else price.le(bound)
+            valid &= ~df.Arrival_Date.eq(day) | bound.isna() | bound.eq(0) | inside
+    df["Modal_Price"] = price
+    df = df.loc[valid].sort_values("Arrival_Date").copy()
+    # Never choose arbitrarily between conflicting observations for today.
+    df = df.loc[~(df.Arrival_Date.eq(day) & df.duplicated(KEY, keep=False))].copy()
+    df["Data_Source"] = df.Arrival_Date.eq(day).map({True: "DAILY_CSV", False: "HISTORICAL_FALLBACK"})
+    df["Provider"] = "CSV"
+    return df
+
+
+def get_current_prices(crop_name, hist_df=None):
+    """Interactive analysis only reads the master. Network access belongs to sync."""
     if hist_df is None:
         hist_df = pd.read_csv(MASTER_CSV)
-
-    # Tier 1: Keyless Render API (Primary)
-    render_records = (
-        prefetched_render if prefetched_render is not None else _fetch_render_records()
-    )
-    clean_render = _standardize_and_aggregate(render_records, crop_name, "LIVE_API")
-    if not clean_render.empty:
-        return clean_render
-
-    # Tier 2: Govt data.gov.in API (Secondary)
-    govt_records = (
-        prefetched_govt if prefetched_govt is not None else _fetch_govt_records()
-    )
-    clean_govt = _standardize_and_aggregate(govt_records, crop_name, "GOVT_BACKUP_API")
-    if not clean_govt.empty:
-        return clean_govt
-
-    # Tier 3: Offline CSV Fallback (Tertiary)
-    crop_df = hist_df[hist_df["Commodity"].str.lower() == crop_name.strip().lower()].copy()
-    crop_df = crop_df.sort_values("Arrival_Date")
-
-    latest_backup = crop_df.groupby(["District", "Market"], as_index=False).tail(1).copy()
-    latest_backup["Data_Source"] = "HISTORICAL_FALLBACK"
-    return latest_backup
+    hist = hist_df[hist_df.Commodity.map(_norm_crop) == _norm_crop(crop_name)]
+    return validated_csv(hist).drop_duplicates(["District", "Market"], keep="last")
 
 
-def get_all_crops_current_prices() -> pd.DataFrame:
-    """Fetches current prices across all crops using Render first, Govt API second, CSV third."""
-    hist_df = pd.read_csv(MASTER_CSV)
-    all_crops = sorted(hist_df["Commodity"].dropna().unique())
-    print(f"Found {len(all_crops)} crops in your master CSV: {all_crops}\n")
-
-    print("1. Fetching Karnataka batch from keyless Render API (Primary)...")
-    render_records = _fetch_render_records()
-    print(f"   Received {len(render_records)} Karnataka rows from Render API.")
-
-    # Only call the Govt API if Render returned 0 rows OR missed any of your crops
-    render_crops = {_norm_crop(r.get("commodity") or r.get("crop") or "") for r in render_records}
-    missing_crops = [c for c in all_crops if _norm_crop(c) not in render_crops]
-
-    govt_records = []
-    if missing_crops and API_KEY:
-        print(f"2. Checking Govt data.gov.in API (Secondary) for {len(missing_crops)} remaining crop(s)...")
-        govt_records = _fetch_govt_records()
-        print(f"   Received {len(govt_records)} Karnataka rows from Govt API.\n")
-    else:
-        print("2. Skipping Govt API (Render covered all crops or no key set).\n")
-
-    all_results = []
-    for crop in all_crops:
-        crop_prices = get_current_prices(
-            crop,
-            hist_df=hist_df,
-            prefetched_render=render_records,
-            prefetched_govt=govt_records,
-        )
-        source = crop_prices["Data_Source"].iloc[0] if not crop_prices.empty else "NO_DATA"
-        print(f"-> {crop}: {len(crop_prices)} mandis loaded ({source})")
-        all_results.append(crop_prices)
-
-    return pd.concat(all_results, ignore_index=True)
+def get_all_crops_current_prices():
+    """Scheduled ingestion uses all actual observation dates, never backfills from CSV."""
+    crops=sorted(pd.read_csv(MASTER_CSV,usecols=["Commodity"]).Commodity.dropna().unique())
+    render=_fetch_render_records()
+    frames=[online(c,render,[]) for c in crops]
+    if API_KEY and any(df.empty for df in frames):
+        govt=_fetch_govt_records()
+        frames=[online(c,render,govt) for c in crops]
+    return pd.concat([x for x in frames if not x.empty],ignore_index=True) if any(not x.empty for x in frames) else pd.DataFrame(columns=FIELDS+["Data_Source"])
 
 
-def update_master_csv_with_live(new_prices_df: pd.DataFrame):
-    """Appends newly fetched online rows (Render or Govt API) into combined_mandi_master.csv."""
-    live_only = new_prices_df[
-        new_prices_df["Data_Source"].isin(["LIVE_API", "GOVT_BACKUP_API"])
-    ].copy()
-    if live_only.empty:
-        print("No new online rows today — master CSV left unchanged.")
-        return
-
-    hist_df = pd.read_csv(MASTER_CSV)
-    hist_df["Arrival_Date"] = pd.to_datetime(
-        hist_df["Arrival_Date"], format="mixed", dayfirst=True, errors="coerce"
-    ).dt.strftime("%Y-%m-%d")
-
-    live_only["Arrival_Date"] = pd.to_datetime(
-        live_only["Arrival_Date"], format="mixed", dayfirst=True, errors="coerce"
-    ).dt.strftime("%Y-%m-%d")
-    live_only = live_only.dropna(subset=["Arrival_Date"])
-
-    cols = ["Commodity", "District", "Market", "Arrival_Date", "Min_Price", "Max_Price", "Modal_Price"]
-    combined = pd.concat([hist_df[cols], live_only[cols]], ignore_index=True)
-
-    combined = combined.drop_duplicates(
-        subset=["Commodity", "District", "Market", "Arrival_Date"], keep="last"
-    )
-    combined = combined.sort_values(["Commodity", "District", "Market", "Arrival_Date"]).reset_index(drop=True)
-    combined.to_csv(MASTER_CSV, index=False)
-    print(f"Updated {MASTER_CSV} with {len(live_only)} new online price records!")
+def update_master_csv_with_live(new_prices_df):
+    """Append missing market days atomically. Preserve original data and date format."""
+    path=Path(MASTER_CSV)
+    hist=pd.read_csv(path,dtype=str,keep_default_na=False)
+    if list(hist)!=FIELDS: raise ValueError("Unexpected master schema")
+    known={d:iso_day(d) for d in hist.Arrival_Date.unique()}
+    if "" in known.values(): raise ValueError("Unrecognized historical date")
+    history=hist.assign(Arrival_Date=hist.Arrival_Date.map(known))
+    if history.duplicated(KEY).any():raise ValueError("Duplicate historical market days")
+    fresh=new_prices_df[new_prices_df.Data_Source.isin(["LIVE_API","GOVT_BACKUP_API"])][FIELDS].copy()
+    fresh["Arrival_Date"]=fresh.Arrival_Date.map(iso_day)
+    price=pd.to_numeric(fresh.Modal_Price,errors="coerce")
+    fresh=fresh[fresh.Arrival_Date.between("2000-01-01",today()) & price.gt(0) & price.map(math.isfinite)]
+    if fresh.empty:return 0
+    fresh=fresh.drop_duplicates(KEY)
+    new=fresh[~pd.MultiIndex.from_frame(fresh[KEY]).isin(pd.MultiIndex.from_frame(history[KEY]))].copy()
+    if new.empty:return 0
+    new["Arrival_Date"]=pd.to_datetime(new.Arrival_Date,format="%Y-%m-%d").dt.strftime("%d/%m/%Y")
+    with tempfile.NamedTemporaryFile(dir=path.parent,delete=False) as out:
+        tmp=Path(out.name)
+    try:
+        pd.concat([hist,new],ignore_index=True).to_csv(tmp,index=False)
+        os.replace(tmp,path)
+    finally:
+        tmp.unlink(missing_ok=True)
+    return len(new)
 
 
-if __name__ == "__main__":
-    everything = get_all_crops_current_prices()
-    print("\nPreview of all crops combined:")
-    print(everything[["Commodity", "District", "Market", "Arrival_Date", "Modal_Price", "Data_Source"]].head(20))
-    update_master_csv_with_live(everything)
+if __name__=="__main__":
+    rows=get_all_crops_current_prices()
+    if rows.empty:raise SystemExit("No online observations received. Existing master preserved.")
+    print(rows.groupby(["Provider","Arrival_Date"]).size())
+    print("New market days:",update_master_csv_with_live(rows))

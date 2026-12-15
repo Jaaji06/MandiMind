@@ -1,0 +1,94 @@
+{
+    "status": "SUCCESS",
+    "agent": "Risk Assessment Agent",
+    "commodity": "Onion",
+    "market": "Shivamogga",
+    "generated_on": "2026-12-14",
+    "observation_count": 1570,
+    "price_risk": "MEDIUM",
+    "data_risk": "MEDIUM",
+    "forecast_risk": "POOR",
+    "overall_risk": "HIGH",
+    "volatility": {
+        "mean_price": 4939.17,
+        "standard_deviation": 423.47,
+        "coefficient_of_variation": 0.0857,
+        "p90_daily_absolute_log_return": 0.0578,
+        "volatility_level": "MEDIUM",
+        "observations_used": 60
+    },
+    "historical_volatility": {
+        "mean_price": 2519.05,
+        "standard_deviation": 1152.62,
+        "coefficient_of_variation": 0.4576,
+        "p90_daily_absolute_log_return": 0.1178,
+        "volatility_level": "HIGH"
+    },
+    "risk_policy": "max_60",
+    "trend": {
+        "trend": "DECREASING",
+        "recent_median_price": 4500.0,
+        "previous_median_price": 5200.0,
+        "percentage_change": -13.46
+    },
+    "data_reliability": {
+        "latest_observation_date": "2026-11-20",
+        "data_staleness_days": 24,
+        "expected_trade_sessions_since_latest": 7,
+        "maximum_observation_gap_days": 42,
+        "maximum_expected_trade_session_gap": 11,
+        "one_day_interval_percentage": 73.55,
+        "complete_trade_session_interval_percentage": 95.98,
+        "unchanged_price_percentage": 59.66,
+        "longest_repeated_price_run": 22,
+        "maximum_absolute_price_change_percentage": 13788.89,
+        "price_changes_over_100_percent": 13,
+        "calendar_status": "PROVISIONAL",
+        "reliability_level": "MODERATE",
+        "warning_flags": [
+            "Several expected selling sessions have passed without new data.",
+            "Extreme percentage price changes require source verification."
+        ]
+    },
+    "forecast_reliability": {
+        "status": "AVAILABLE",
+        "evaluation_file": "multi_series_holdout_predictions.csv",
+        "evaluated_model": "XGBoost",
+        "evaluated_metrics": {
+            "observations": 314,
+            "mae": 480.1281,
+            "rmse": 783.3256,
+            "mape": 15.0057
+        },
+        "holdout_observations": 314,
+        "model_metrics": {
+            "XGBoost": {
+                "observations": 314,
+                "mae": 480.1281,
+                "rmse": 783.3256,
+                "mape": 15.0057
+            },
+            "Naive": {
+                "observations": 314,
+                "mae": 388.8535,
+                "rmse": 632.8079,
+                "mape": 13.2704
+            }
+        },
+        "best_model_by_mae": "Naive",
+        "best_model_mae": 388.8535,
+        "best_model_rmse": 632.8079,
+        "best_model_mape": 13.2704,
+        "naive_baseline_model": "Naive",
+        "mae_improvement_over_naive_percentage": -23.47,
+        "reliability_level": "POOR",
+        "interpretation": "Forecast model does not outperform the Naive baseline."
+    },
+    "warning_flags": [
+        "Several expected selling sessions have passed without new data.",
+        "Extreme percentage price changes require source verification.",
+        "Mandi operating calendar is provisional; session-based freshness and gap metrics are estimates.",
+        "Forecast model performs worse than the Naive baseline."
+    ],
+    "disclaimer": "This is a rule-based decision-support assessment, not a guarantee of future market prices. Holdout metrics describe historical test performance and do not guarantee future forecast accuracy. Price units and the provisional mandi operating calendar must be independently verified. Session-based data quality metrics are estimates until the calendar is confirmed."
+}

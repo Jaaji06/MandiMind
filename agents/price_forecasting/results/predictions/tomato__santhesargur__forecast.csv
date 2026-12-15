@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Tomato,Santhesargur,1,2026-09-26,1383.0,Naive,1383.0,2026-09-25,1,True,2026-12-14,80,64,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Tomato,Santhesargur,2,2026-09-28,1383.0,Naive,1383.0,2026-09-25,1,True,2026-12-14,80,64,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Tomato,Santhesargur,3,2026-09-29,1383.0,Naive,1383.0,2026-09-25,1,True,2026-12-14,80,64,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Tomato,Santhesargur,4,2026-09-30,1383.0,Naive,1383.0,2026-09-25,1,True,2026-12-14,80,64,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Tomato,Santhesargur,5,2026-10-01,1383.0,Naive,1383.0,2026-09-25,1,True,2026-12-14,80,64,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Tomato,Santhesargur,6,2026-10-03,1383.0,Naive,1383.0,2026-09-25,1,True,2026-12-14,80,64,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Tomato,Santhesargur,7,2026-10-05,1383.0,Naive,1383.0,2026-09-25,1,True,2026-12-14,80,64,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE

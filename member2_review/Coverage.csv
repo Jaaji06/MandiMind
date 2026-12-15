@@ -1,0 +1,265 @@
+Crop,Market,District,Days,First,Latest,Span,Eligible,Model,Actionable,Reliability,Days short,Span short,Age days
+Arecanut(Betelnut/Supari),Bhadravathi,Shivamogga,480,2021-11-09,2026-05-26,1659,True,Naive,False,BASELINE_ONLY,0,0,202
+Arecanut(Betelnut/Supari),Byadagi,Haveri,40,2025-01-07,2026-11-20,682,False,,,,260,0,24
+Arecanut(Betelnut/Supari),Challakere,Chitradurga,3,2026-04-02,2026-05-03,31,False,,,,297,334,225
+Arecanut(Betelnut/Supari),Chamarajanagar,Chamarajanagar,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Arecanut(Betelnut/Supari),Channagiri,Davanagere,823,2020-01-02,2026-11-21,2515,True,XGBoost,False,GOOD,0,0,23
+Arecanut(Betelnut/Supari),Chitradurga,Chitradurga,856,2020-01-04,2026-11-19,2511,True,Naive,False,BASELINE_ONLY,0,0,25
+Arecanut(Betelnut/Supari),Davangere,Davanagere,493,2020-01-03,2026-11-21,2514,True,Naive,False,BASELINE_ONLY,0,0,23
+Arecanut(Betelnut/Supari),Hangal,Haveri,11,2020-01-24,2026-11-12,2484,False,,,,289,0,32
+Arecanut(Betelnut/Supari),Haveri,Haveri,1,2026-05-05,2026-05-05,0,False,,,,299,365,223
+Arecanut(Betelnut/Supari),Hiriyur,Chitradurga,65,2020-10-19,2026-12-12,2245,False,,,,235,0,2
+Arecanut(Betelnut/Supari),Holalkere,Chitradurga,518,2020-01-09,2026-11-21,2508,True,XGBoost,False,GOOD,0,0,23
+Arecanut(Betelnut/Supari),Honnali,Davanagere,438,2020-01-20,2026-11-21,2497,True,XGBoost,False,GOOD,0,0,23
+Arecanut(Betelnut/Supari),Hosadurga,Chitradurga,11,2026-04-08,2026-10-29,204,False,,,,289,161,46
+Arecanut(Betelnut/Supari),Hosanagar,Shivamogga,139,2021-11-12,2026-05-22,1652,False,,,,161,0,206
+Arecanut(Betelnut/Supari),Kundapura,Udupi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Arecanut(Betelnut/Supari),Rampura,Chitradurga,1,2026-09-16,2026-09-16,0,False,,,,299,365,89
+Arecanut(Betelnut/Supari),Ranebennur,Haveri,2,2020-01-24,2020-06-29,157,False,,,,298,208,2359
+Arecanut(Betelnut/Supari),Sagar,Shivamogga,651,2021-11-08,2026-05-27,1661,True,Naive,False,BASELINE_ONLY,0,0,201
+Arecanut(Betelnut/Supari),Shikaripura,Shivamogga,73,2021-11-15,2026-05-25,1652,False,,,,227,0,203
+Arecanut(Betelnut/Supari),Shivamogga,Shivamogga,1046,2021-11-08,2026-05-26,1660,True,Naive,False,BASELINE_ONLY,0,0,202
+Arecanut(Betelnut/Supari),Sorabha,Shivamogga,151,2022-06-07,2026-03-23,1385,False,,,,149,0,266
+Arecanut(Betelnut/Supari),Thirthahalli,Shivamogga,515,2021-11-07,2026-12-12,1861,True,XGBoost,True,GOOD,0,0,2
+Beans,Bagepalli,Chikkaballapur,181,2026-04-18,2026-11-22,218,False,,,,119,147,22
+Beans,Bandipalya,Mysuru,1414,2020-11-17,2026-05-26,2016,True,Naive,False,BASELINE_ONLY,0,0,202
+Beans,Bangarapet,Kolar,1610,2020-11-17,2026-11-24,2198,True,XGBoost,False,POOR,0,0,20
+Beans,Belagavi,Belagavi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Beans,Binny Mill (F&V) Bengaluru,Bengaluru,1395,2020-11-17,2026-05-27,2017,True,XGBoost,False,GOOD,0,0,201
+Beans,Chamarajanagar,Chamarajanagar,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Beans,Channapatna,Bengaluru,1,2020-12-02,2020-12-02,0,False,,,,299,365,2203
+Beans,Chikkaballapur,Chikkaballapur,1415,2020-11-17,2026-11-18,2192,True,Naive,False,BASELINE_ONLY,0,0,26
+Beans,Chintamani,Chikkaballapur,1254,2020-11-20,2026-11-23,2194,True,XGBoost,False,MODERATE,0,0,21
+Beans,Doddaballapur,Bengaluru,799,2020-11-17,2026-05-26,2016,True,Naive,False,BASELINE_ONLY,0,0,202
+Beans,Gauribidanur,Chikkaballapur,1003,2020-11-18,2026-11-21,2194,True,XGBoost,False,POOR,0,0,23
+Beans,Hoskote,Bengaluru,73,2024-06-27,2026-05-25,697,False,,,,227,0,203
+Beans,Hospet,Vijayanagara,1,2026-12-13,2026-12-13,0,False,,,,299,365,1
+Beans,Hunsur,Mysuru,61,2020-12-01,2024-12-30,1490,False,,,,239,0,714
+Beans,K.R. Nagar,Mysuru,1,2024-02-13,2024-02-13,0,False,,,,299,365,1035
+Beans,Kolar,Kolar,1716,2020-11-17,2026-11-24,2198,True,XGBoost,False,GOOD,0,0,20
+Beans,Malur,Kolar,1442,2020-11-17,2026-11-24,2198,True,Naive,False,BASELINE_ONLY,0,0,20
+Beans,Mulbagal,Kolar,285,2020-11-30,2026-11-23,2184,False,,,,15,0,21
+Beans,Nanjangud,Mysuru,180,2020-11-17,2026-05-16,2006,False,,,,120,0,212
+Beans,Ramanagara,Bengaluru,1887,2020-11-17,2026-12-13,2217,True,Naive,True,BASELINE_ONLY,0,0,1
+Beans,Santhesargur,Mysuru,67,2021-02-08,2025-01-18,1440,False,,,,233,0,695
+Beans,T. Narasipura,Mysuru,808,2020-11-17,2026-04-16,1976,True,XGBoost,False,GOOD,0,0,242
+Bengal Gram(Gram)(Whole),Amaragol,Hubballi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Bengal Gram(Gram)(Whole),Bidar,Bidar,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Bengal Gram(Gram)(Whole),Gadag,Gadag,1409,2020-01-01,2026-12-12,2537,True,Naive,True,BASELINE_ONLY,0,0,2
+Bengal Gram(Gram)(Whole),Hospet,Vijayanagara,1,2026-12-13,2026-12-13,0,False,,,,299,365,1
+Bengal Gram(Gram)(Whole),Indi,Vijayapura,17,2026-04-08,2026-07-28,111,False,,,,283,254,139
+Bengal Gram(Gram)(Whole),Laxmeshwar,Gadag,1280,2020-01-03,2026-12-12,2535,True,XGBoost,True,POOR,0,0,2
+Bengal Gram(Gram)(Whole),Mundargi,Gadag,396,2020-01-13,2026-11-11,2494,True,Naive,False,BASELINE_ONLY,0,0,33
+Bengal Gram(Gram)(Whole),Nargund,Gadag,448,2020-01-01,2026-11-18,2513,True,Naive,False,BASELINE_ONLY,0,0,26
+Bengal Gram(Gram)(Whole),Raichur,Raichur,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Bengal Gram(Gram)(Whole),Ron,Gadag,450,2020-01-06,2026-11-21,2511,True,XGBoost,False,GOOD,0,0,23
+Bengal Gram(Gram)(Whole),Sindagi,Vijayapura,16,2026-04-05,2026-10-08,186,False,,,,284,179,67
+Bengal Gram(Gram)(Whole),Talikot,Vijayapura,96,2026-04-01,2026-11-17,230,False,,,,204,135,27
+Bengal Gram(Gram)(Whole),Vijayapura,Vijayapura,205,2026-04-01,2026-11-22,235,False,,,,95,130,22
+Cauliflower,Bagepalli,Chikkaballapur,37,2025-11-06,2026-05-27,202,False,,,,263,163,201
+Cauliflower,Bandipalya,Mysuru,1417,2020-11-12,2026-05-26,2021,True,Naive,False,BASELINE_ONLY,0,0,202
+Cauliflower,Bangarapet,Kolar,957,2020-01-06,2026-11-21,2511,True,Naive,False,BASELINE_ONLY,0,0,23
+Cauliflower,Belagavi,Belagavi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Cauliflower,Binny Mill (F&V) Bengaluru,Bengaluru,1402,2020-11-12,2026-05-27,2022,True,XGBoost,False,GOOD,0,0,201
+Cauliflower,Chikkaballapur,Chikkaballapur,1437,2020-01-01,2026-05-26,2337,True,Naive,False,BASELINE_ONLY,0,0,202
+Cauliflower,Chintamani,Chikkaballapur,627,2020-03-31,2025-05-23,1879,True,Naive,False,BASELINE_ONLY,0,0,570
+Cauliflower,Doddaballapur,Bengaluru,862,2020-11-13,2026-05-26,2020,True,Naive,False,BASELINE_ONLY,0,0,202
+Cauliflower,Gauribidanur,Chikkaballapur,904,2020-04-03,2026-05-27,2245,True,Naive,False,BASELINE_ONLY,0,0,201
+Cauliflower,Hoskote,Bengaluru,25,2024-10-16,2026-05-13,574,False,,,,275,0,215
+Cauliflower,Hunsur,Mysuru,14,2021-01-20,2024-08-14,1302,False,,,,286,0,852
+Cauliflower,K.R. Nagar,Mysuru,1,2024-06-10,2024-06-10,0,False,,,,299,365,917
+Cauliflower,Kolar,Kolar,1961,2020-01-01,2026-11-20,2515,True,XGBoost,False,POOR,0,0,24
+Cauliflower,Malur,Kolar,31,2020-02-15,2026-11-02,2452,False,,,,269,0,42
+Cauliflower,Nanjangud,Mysuru,30,2020-11-13,2021-01-14,62,False,,,,270,303,2160
+Cauliflower,Ramanagara,Bengaluru,919,2020-11-12,2026-12-13,2222,True,Naive,True,BASELINE_ONLY,0,0,1
+Cauliflower,Santhesargur,Mysuru,11,2021-01-04,2024-08-06,1310,False,,,,289,0,860
+Cauliflower,T. Narasipura,Mysuru,2,2022-05-24,2022-06-07,14,False,,,,298,351,1651
+Coconut,Bandipalya,Mysuru,205,2020-01-18,2026-11-19,2497,False,,,,95,0,25
+Coconut,Bangarapet,Kolar,175,2022-05-31,2026-10-29,1612,False,,,,125,0,46
+Coconut,Chamarajanagar,Chamarajanagar,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Coconut,Channapatna,Bengaluru,99,2020-12-17,2025-09-25,1743,False,,,,201,0,445
+Coconut,Chikkaballapur,Chikkaballapur,375,2020-11-14,2026-05-02,1995,True,Naive,False,BASELINE_ONLY,0,0,226
+Coconut,Chintamani,Chikkaballapur,72,2021-02-22,2026-04-23,1886,False,,,,228,0,235
+Coconut,Doddaballapur,Bengaluru,201,2020-12-19,2026-05-04,1962,False,,,,99,0,224
+Coconut,Hunsur,Mysuru,179,2020-01-01,2026-11-20,2515,False,,,,121,0,24
+Coconut,K.R. Nagar,Mysuru,139,2020-01-01,2026-11-16,2511,False,,,,161,0,28
+Coconut,Kanakapura,Bengaluru,4,2020-11-12,2020-12-29,47,False,,,,296,318,2176
+Coconut,Kolar,Kolar,13,2020-12-11,2025-11-19,1804,False,,,,287,0,390
+Coconut,Kundapura,Udupi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Coconut,Malur,Kolar,39,2021-01-30,2026-11-07,2107,False,,,,261,0,37
+Coconut,Nanjangud,Mysuru,12,2020-05-28,2025-01-13,1691,False,,,,288,0,700
+Coconut,Periyapatna,Mysuru,4,2025-09-19,2026-06-20,274,False,,,,296,91,177
+Coconut,Ramanagara,Bengaluru,353,2020-11-12,2026-05-02,1997,True,Naive,False,BASELINE_ONLY,0,0,226
+Coconut,Santhesargur,Mysuru,169,2020-01-21,2026-11-17,2492,False,,,,131,0,27
+Coconut,T. Narasipura,Mysuru,43,2020-06-03,2026-11-19,2360,False,,,,257,0,25
+Coconut,Yeshwanthpur,Bengaluru,1009,2020-11-12,2026-05-06,2001,True,Naive,False,BASELINE_ONLY,0,0,222
+Cotton,Amaragol,Hubballi,250,2020-01-02,2026-11-21,2515,False,,,,50,0,23
+Cotton,Annigeri,Hubballi,499,2020-01-01,2026-11-23,2518,True,Naive,False,BASELINE_ONLY,0,0,21
+Cotton,Bailahongal,Belagavi,47,2026-04-02,2026-11-23,235,False,,,,253,130,21
+Cotton,Chitradurga,Chitradurga,777,2020-01-02,2026-11-21,2515,True,Naive,False,BASELINE_ONLY,0,0,23
+Cotton,Dharwad,Hubballi,306,2020-01-03,2026-11-23,2516,True,Naive,False,BASELINE_ONLY,0,0,21
+Cotton,Gadag,Gadag,344,2020-01-01,2026-11-16,2511,True,XGBoost,False,GOOD,0,0,28
+Cotton,Gokak,Belagavi,45,2026-04-01,2026-11-20,233,False,,,,255,132,24
+Cotton,Indi,Vijayapura,8,2026-10-15,2026-11-21,37,False,,,,292,328,23
+Cotton,Kudchi,Belagavi,2,2026-10-12,2026-10-13,1,False,,,,298,364,62
+Cotton,Kundagol,Hubballi,55,2020-04-06,2026-11-16,2415,False,,,,245,0,28
+Cotton,Nargund,Gadag,587,2020-01-01,2026-11-19,2514,True,Naive,False,BASELINE_ONLY,0,0,25
+Cotton,Raichur,Raichur,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Cotton,Ramdurg,Belagavi,11,2026-07-22,2026-12-13,144,False,,,,289,221,1
+Cotton,Ron,Gadag,27,2020-05-23,2026-11-21,2373,False,,,,273,0,23
+Cotton,Sankeshwar,Belagavi,3,2026-10-03,2026-11-24,52,False,,,,297,313,20
+Cotton,Savadatti,Belagavi,152,2026-04-02,2026-11-23,235,False,,,,148,130,21
+Cotton,Sindagi,Vijayapura,35,2026-05-02,2026-11-22,204,False,,,,265,161,22
+Cotton,Talikot,Vijayapura,86,2026-04-01,2026-12-12,255,False,,,,214,110,2
+Cotton,Vijayapura,Vijayapura,157,2026-04-01,2026-11-23,236,False,,,,143,129,21
+Dry Chillies,Amaragol,Hubballi,1369,2020-01-01,2026-12-12,2537,True,XGBoost,True,MODERATE,0,0,2
+Dry Chillies,Annigeri,Hubballi,1,2022-01-20,2022-01-20,0,False,,,,299,365,1789
+Dry Chillies,Byadagi,Haveri,946,2020-01-02,2026-11-23,2517,True,Naive,False,BASELINE_ONLY,0,0,21
+Dry Chillies,Gadag,Gadag,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Dry Chillies,Kundagol,Hubballi,21,2020-04-18,2026-10-15,2371,False,,,,279,0,60
+Dry Chillies,Ranebennur,Haveri,2,2026-04-01,2026-11-12,225,False,,,,298,140,32
+Dry Chillies,Savanur,Haveri,7,2020-03-24,2026-08-29,2349,False,,,,293,0,107
+Dry Chillies,Shiggaon,Haveri,39,2020-02-20,2026-11-09,2454,False,,,,261,0,35
+Garlic,Bandipalya,Mysuru,645,2021-07-01,2026-05-18,1782,True,XGBoost,False,POOR,0,0,210
+Garlic,Bangarapet,Kolar,614,2021-08-14,2026-11-24,1928,True,Naive,False,BASELINE_ONLY,0,0,20
+Garlic,Chikkaballapur,Chikkaballapur,333,2021-02-27,2026-05-24,1912,True,Naive,False,BASELINE_ONLY,0,0,204
+Garlic,Chintamani,Chikkaballapur,617,2020-11-13,2026-04-16,1980,True,Naive,False,BASELINE_ONLY,0,0,242
+Garlic,Doddaballapur,Bengaluru,378,2020-04-16,2026-11-06,2395,True,Naive,False,BASELINE_ONLY,0,0,38
+Garlic,Gauribidanur,Chikkaballapur,2,2021-06-29,2021-07-15,16,False,,,,298,349,1978
+Garlic,Hunsur,Mysuru,6,2020-12-07,2022-01-14,403,False,,,,294,0,1795
+Garlic,Kolar,Kolar,28,2021-01-15,2023-09-26,984,False,,,,272,0,1175
+Garlic,Nanjangud,Mysuru,19,2020-11-12,2020-12-22,40,False,,,,281,325,2183
+Garlic,T. Narasipura,Mysuru,33,2021-01-09,2026-04-16,1923,False,,,,267,0,242
+Garlic,Yeshwanthpur,Bengaluru,1381,2020-01-01,2026-11-21,2516,True,Naive,False,BASELINE_ONLY,0,0,23
+Maize,Amaragol,Hubballi,1108,2020-01-01,2026-12-12,2537,True,XGBoost,True,POOR,0,0,2
+Maize,Annigeri,Hubballi,122,2020-01-22,2026-11-20,2494,False,,,,178,0,24
+Maize,Athani,Belagavi,38,2026-05-06,2026-11-16,194,False,,,,262,171,28
+Maize,Bagalkot,Bagalkot,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Maize,Bailahongal,Belagavi,51,2026-04-01,2026-11-16,229,False,,,,249,136,28
+Maize,Bandipalya,Mysuru,774,2020-01-08,2026-11-22,2510,True,Naive,False,BASELINE_ONLY,0,0,22
+Maize,Bangarapet,Kolar,108,2020-01-10,2026-09-30,2455,False,,,,192,0,75
+Maize,Bhadravathi,Shivamogga,303,2020-01-02,2026-11-23,2517,True,Naive,False,BASELINE_ONLY,0,0,21
+Maize,Byadagi,Haveri,101,2024-12-20,2026-11-22,702,False,,,,199,0,22
+Maize,Challakere,Chitradurga,571,2020-01-03,2026-11-20,2513,True,Naive,False,BASELINE_ONLY,0,0,24
+Maize,Channagiri,Davanagere,283,2020-01-02,2026-11-21,2515,False,,,,17,0,23
+Maize,Chikkaballapur,Chikkaballapur,217,2021-07-07,2026-11-17,1959,False,,,,83,0,27
+Maize,Chintamani,Chikkaballapur,90,2020-01-21,2026-10-22,2466,False,,,,210,0,53
+Maize,Chitradurga,Chitradurga,858,2020-01-01,2026-11-20,2515,True,Naive,False,BASELINE_ONLY,0,0,24
+Maize,Davangere,Davanagere,1491,2020-01-01,2026-11-23,2518,True,XGBoost,False,GOOD,0,0,21
+Maize,Dharwad,Hubballi,491,2020-01-01,2026-11-20,2515,True,XGBoost,False,POOR,0,0,24
+Maize,Doddaballapur,Bengaluru,105,2020-01-02,2026-11-16,2510,False,,,,195,0,28
+Maize,Gadag,Gadag,1104,2020-01-01,2026-12-12,2537,True,Naive,True,BASELINE_ONLY,0,0,2
+Maize,Gauribidanur,Chikkaballapur,170,2020-01-01,2026-10-27,2491,False,,,,130,0,48
+Maize,Gokak,Belagavi,150,2026-04-01,2026-11-17,230,False,,,,150,135,27
+Maize,Hangal,Haveri,460,2020-01-01,2026-11-21,2516,True,Naive,False,BASELINE_ONLY,0,0,23
+Maize,Harappanahalli,Davanagere,887,2020-01-01,2026-11-23,2518,True,Naive,False,BASELINE_ONLY,0,0,21
+Maize,Harihara,Davanagere,315,2020-01-01,2026-11-21,2516,True,XGBoost,False,POOR,0,0,23
+Maize,Haveri,Haveri,786,2020-01-01,2026-12-13,2538,True,XGBoost,True,POOR,0,0,1
+Maize,Hirekerur,Haveri,451,2020-01-01,2026-11-21,2516,True,Naive,False,BASELINE_ONLY,0,0,23
+Maize,Hiriyur,Chitradurga,116,2020-01-09,2026-11-14,2501,False,,,,184,0,30
+Maize,Holalkere,Chitradurga,278,2020-01-04,2026-11-21,2513,False,,,,22,0,23
+Maize,Honnali,Davanagere,566,2020-01-01,2026-11-23,2518,True,Naive,False,BASELINE_ONLY,0,0,21
+Maize,Hosadurga,Chitradurga,101,2020-01-02,2026-11-19,2513,False,,,,199,0,25
+Maize,Hosanagar,Shivamogga,3,2020-01-18,2020-03-09,51,False,,,,297,314,2471
+Maize,Hoskote,Bengaluru,20,2020-01-31,2026-08-13,2386,False,,,,280,0,123
+Maize,Hunsur,Mysuru,233,2020-01-01,2026-11-16,2511,False,,,,67,0,28
+Maize,Indi,Vijayapura,22,2026-04-13,2026-11-21,222,False,,,,278,143,23
+Maize,Jagalur,Davanagere,208,2020-04-09,2026-11-20,2416,False,,,,92,0,24
+Maize,K.R. Nagar,Mysuru,213,2020-01-06,2026-11-17,2507,False,,,,87,0,27
+Maize,Kalaghatagi,Hubballi,800,2020-01-01,2026-11-20,2515,True,XGBoost,False,POOR,0,0,24
+Maize,Kolar,Kolar,27,2020-01-03,2026-03-25,2273,False,,,,273,0,264
+Maize,Kudchi,Belagavi,86,2026-04-02,2026-11-18,230,False,,,,214,135,26
+Maize,Kundagol,Hubballi,155,2020-04-01,2026-11-19,2423,False,,,,145,0,25
+Maize,Kustagi,Koppal,1,2026-12-13,2026-12-13,0,False,,,,299,365,1
+Maize,Laxmeshwar,Gadag,496,2020-01-06,2026-12-12,2532,True,XGBoost,True,MODERATE,0,0,2
+Maize,Malur,Kolar,33,2020-02-06,2026-10-31,2459,False,,,,267,0,44
+Maize,Mulbagal,Kolar,14,2021-03-31,2023-03-31,730,False,,,,286,0,1354
+Maize,Mundargi,Gadag,1114,2020-01-01,2026-12-12,2537,True,Naive,True,BASELINE_ONLY,0,0,2
+Maize,Nandagada,Belagavi,30,2026-09-23,2026-11-21,59,False,,,,270,306,23
+Maize,Nanjangud,Mysuru,7,2023-09-29,2024-12-07,435,False,,,,293,0,737
+Maize,Nargund,Gadag,592,2020-01-01,2026-11-19,2514,True,Naive,False,BASELINE_ONLY,0,0,25
+Maize,Nippani,Belagavi,13,2026-04-23,2026-08-28,127,False,,,,287,238,108
+Maize,Periyapatna,Mysuru,308,2020-01-01,2026-11-21,2516,True,Naive,False,BASELINE_ONLY,0,0,23
+Maize,Ramanagara,Bengaluru,4,2024-10-23,2024-12-05,43,False,,,,296,322,739
+Maize,Ramdurg,Belagavi,127,2026-04-01,2026-12-13,256,False,,,,173,109,1
+Maize,Rampura,Chitradurga,55,2025-12-12,2026-11-17,340,False,,,,245,25,27
+Maize,Ranebennur,Haveri,728,2020-01-01,2026-12-12,2537,True,Naive,True,BASELINE_ONLY,0,0,2
+Maize,Ron,Gadag,767,2020-01-01,2026-12-12,2537,True,Naive,True,BASELINE_ONLY,0,0,2
+Maize,Sankeshwar,Belagavi,111,2026-04-01,2026-11-17,230,False,,,,189,135,27
+Maize,Santhesargur,Mysuru,204,2020-01-23,2026-11-23,2496,False,,,,96,0,21
+Maize,Savadatti,Belagavi,103,2026-04-01,2026-11-20,233,False,,,,197,132,24
+Maize,Savanur,Haveri,352,2020-01-01,2026-11-22,2517,True,Naive,False,BASELINE_ONLY,0,0,22
+Maize,Shiggaon,Haveri,567,2020-01-01,2026-11-22,2517,True,Naive,False,BASELINE_ONLY,0,0,22
+Maize,Shikaripura,Shivamogga,366,2020-01-01,2026-11-21,2516,True,Naive,False,BASELINE_ONLY,0,0,23
+Maize,Shivamogga,Shivamogga,832,2020-01-02,2026-11-21,2515,True,Naive,False,BASELINE_ONLY,0,0,23
+Maize,Sindagi,Vijayapura,1,2026-04-09,2026-04-09,0,False,,,,299,365,249
+Maize,Sorabha,Shivamogga,449,2020-01-07,2026-11-21,2510,True,Naive,False,BASELINE_ONLY,0,0,23
+Maize,Srinivasapur,Kolar,2,2026-03-06,2026-03-27,21,False,,,,298,344,262
+Maize,T. Narasipura,Mysuru,68,2020-02-19,2026-11-15,2461,False,,,,232,0,29
+Maize,Talikot,Vijayapura,64,2026-04-04,2026-12-12,252,False,,,,236,113,2
+Maize,Thirthahalli,Shivamogga,12,2026-06-08,2026-10-27,141,False,,,,288,224,48
+Maize,Vijayapura,Vijayapura,226,2026-04-01,2026-11-21,234,False,,,,74,131,23
+Maize,Yaragatti,Belagavi,21,2026-07-17,2026-11-15,121,False,,,,279,244,29
+Maize,Yeshwanthpur,Bengaluru,1263,2020-01-02,2026-11-21,2515,True,Naive,False,BASELINE_ONLY,0,0,23
+Onion,Amaragol,Hubballi,1849,2020-01-01,2026-12-12,2537,True,XGBoost,True,GOOD,0,0,2
+Onion,Bagepalli,Chikkaballapur,4,2025-11-12,2025-11-27,15,False,,,,296,350,382
+Onion,Bandipalya,Mysuru,1128,2020-01-01,2026-11-17,2512,True,Naive,False,BASELINE_ONLY,0,0,27
+Onion,Bangarapet,Kolar,994,2020-01-01,2026-11-21,2516,True,Naive,False,BASELINE_ONLY,0,0,23
+Onion,Belagavi,Belagavi,150,2026-04-01,2026-12-12,255,False,,,,150,110,2
+Onion,Bhadravathi,Shivamogga,8,2020-01-06,2022-09-14,982,False,,,,292,0,1552
+Onion,Channapatna,Bengaluru,1,2020-04-21,2020-04-21,0,False,,,,299,365,2428
+Onion,Chikkaballapur,Chikkaballapur,840,2020-01-07,2026-11-18,2507,True,Naive,False,BASELINE_ONLY,0,0,26
+Onion,Chintamani,Chikkaballapur,1000,2020-01-05,2026-10-15,2475,True,XGBoost,False,POOR,0,0,60
+Onion,Davangere,Davanagere,1703,2020-01-01,2026-11-21,2516,True,XGBoost,False,POOR,0,0,23
+Onion,Dharwad,Hubballi,106,2020-04-02,2020-08-26,146,False,,,,194,219,2301
+Onion,Doddaballapur,Bengaluru,1286,2020-01-01,2026-11-13,2508,True,Naive,False,BASELINE_ONLY,0,0,31
+Onion,Gadag,Gadag,297,2020-01-01,2026-12-12,2537,False,,,,3,0,2
+Onion,Gauribidanur,Chikkaballapur,1207,2020-01-04,2026-11-21,2513,True,Naive,False,BASELINE_ONLY,0,0,23
+Onion,Gokak,Belagavi,1,2026-08-04,2026-08-04,0,False,,,,299,365,132
+Onion,Haveri,Haveri,54,2020-04-01,2026-09-05,2348,False,,,,246,0,100
+Onion,Hoskote,Bengaluru,29,2026-06-17,2026-11-17,153,False,,,,271,212,27
+Onion,Hunsur,Mysuru,37,2020-08-25,2026-11-13,2271,False,,,,263,0,31
+Onion,K.R. Nagar,Mysuru,44,2023-09-27,2026-02-18,875,False,,,,256,0,299
+Onion,Kolar,Kolar,154,2020-01-02,2024-06-27,1638,False,,,,146,0,900
+Onion,Malur,Kolar,202,2020-01-06,2026-10-27,2486,False,,,,98,0,48
+Onion,Mulbagal,Kolar,1,2020-10-30,2020-10-30,0,False,,,,299,365,2236
+Onion,Nanjangud,Mysuru,213,2020-04-02,2020-12-23,265,False,,,,87,100,2182
+Onion,Ramanagara,Bengaluru,514,2020-04-07,2026-11-14,2412,True,Naive,False,BASELINE_ONLY,0,0,30
+Onion,Ranebennur,Haveri,303,2020-01-01,2026-11-22,2517,True,XGBoost,False,GOOD,0,0,22
+Onion,Shivamogga,Shivamogga,1570,2020-04-08,2026-11-20,2417,True,XGBoost,False,POOR,0,0,24
+Onion,Srinivasapur,Kolar,1,2020-07-02,2020-07-02,0,False,,,,299,365,2356
+Onion,T. Narasipura,Mysuru,695,2020-04-03,2026-11-16,2418,True,XGBoost,False,POOR,0,0,28
+Onion,Vijayapura,Vijayapura,68,2026-04-01,2026-11-16,229,False,,,,232,136,28
+Onion,Yeshwanthpur,Bengaluru,1558,2020-01-01,2026-11-23,2518,True,Naive,False,BASELINE_ONLY,0,0,21
+Potato,Amaragol,Hubballi,1824,2020-01-01,2026-12-12,2537,True,Naive,True,BASELINE_ONLY,0,0,2
+Potato,Belagavi,Belagavi,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Potato,Dharwad,Hubballi,96,2020-04-02,2020-08-26,146,False,,,,204,219,2301
+Potato,Ranebennur,Haveri,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Sweet Potato,Belagavi,Belagavi,147,2026-04-01,2026-12-12,255,False,,,,153,110,2
+Tomato,Bagepalli,Chikkaballapur,319,2025-11-06,2026-11-21,380,True,Naive,False,BASELINE_ONLY,0,0,23
+Tomato,Bandipalya,Mysuru,1822,2020-01-01,2026-11-16,2511,True,Naive,False,BASELINE_ONLY,0,0,28
+Tomato,Bangarapet,Kolar,1819,2020-01-01,2026-11-21,2516,True,Naive,False,BASELINE_ONLY,0,0,23
+Tomato,Belagavi,Belagavi,58,2026-04-06,2026-12-12,250,False,,,,242,115,2
+Tomato,Binny Mill (F&V) Bengaluru,Bengaluru,1758,2020-01-01,2026-11-21,2516,True,Naive,False,BASELINE_ONLY,0,0,23
+Tomato,Chamarajanagar,Chamarajanagar,1,2026-12-12,2026-12-12,0,False,,,,299,365,2
+Tomato,Channapatna,Bengaluru,1485,2020-01-01,2026-11-21,2516,True,XGBoost,False,POOR,0,0,23
+Tomato,Chikkaballapur,Chikkaballapur,1562,2020-01-01,2026-11-07,2502,True,XGBoost,False,POOR,0,0,37
+Tomato,Chintamani,Chikkaballapur,2125,2020-01-01,2026-11-21,2516,True,Naive,False,BASELINE_ONLY,0,0,23
+Tomato,Davangere,Davanagere,1451,2020-01-01,2026-11-21,2516,True,XGBoost,False,GOOD,0,0,23
+Tomato,Doddaballapur,Bengaluru,1295,2020-01-01,2026-11-13,2508,True,Naive,False,BASELINE_ONLY,0,0,31
+Tomato,Gauribidanur,Chikkaballapur,1291,2020-01-02,2026-11-21,2515,True,XGBoost,False,MODERATE,0,0,23
+Tomato,Haveri,Haveri,59,2020-04-01,2026-09-05,2348,False,,,,241,0,100
+Tomato,Honnali,Davanagere,146,2020-03-04,2021-07-06,489,False,,,,154,0,1987
+Tomato,Hunsur,Mysuru,505,2020-08-25,2026-11-14,2272,True,XGBoost,False,GOOD,0,0,30
+Tomato,K.R. Nagar,Mysuru,202,2020-01-15,2026-09-04,2424,False,,,,98,0,101
+Tomato,Kanakapura,Bengaluru,1379,2020-01-07,2026-11-19,2508,True,XGBoost,False,MODERATE,0,0,25
+Tomato,Kolar,Kolar,2319,2020-01-01,2026-11-21,2516,True,Naive,False,BASELINE_ONLY,0,0,23
+Tomato,Malur,Kolar,198,2020-01-01,2026-09-11,2445,False,,,,102,0,94
+Tomato,Mulbagal,Kolar,1974,2020-01-01,2026-11-21,2516,True,Naive,False,BASELINE_ONLY,0,0,23
+Tomato,Nanjangud,Mysuru,504,2020-04-02,2026-11-17,2420,True,Naive,False,BASELINE_ONLY,0,0,27
+Tomato,Ramanagara,Bengaluru,2347,2020-01-01,2026-12-13,2538,True,Naive,True,BASELINE_ONLY,0,0,1
+Tomato,Ranebennur,Haveri,484,2020-04-01,2026-11-21,2425,True,Naive,False,BASELINE_ONLY,0,0,23
+Tomato,Santhesargur,Mysuru,511,2021-01-01,2026-09-25,2093,True,Naive,False,BASELINE_ONLY,0,0,80
+Tomato,Shivamogga,Shivamogga,1555,2020-04-08,2026-11-20,2417,True,Naive,False,BASELINE_ONLY,0,0,24
+Tomato,Srinivasapur,Kolar,1800,2020-01-01,2026-11-21,2516,True,XGBoost,False,MODERATE,0,0,23
+Tomato,T. Narasipura,Mysuru,1094,2020-04-02,2026-11-16,2419,True,Naive,False,BASELINE_ONLY,0,0,28

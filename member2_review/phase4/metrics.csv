@@ -1,0 +1,225 @@
+Crop,Market,Partition,Model,Quotes,MAE,RMSE,MAPE pct
+Beans,Bangarapet,validation,Naive,29,779.31,967.756,14.921
+Beans,Bangarapet,validation,Original,29,657.95,935.717,11.723
+Beans,Bangarapet,validation,Expanded,29,742.79,1009.68,13.393
+Beans,Bangarapet,validation,RandomForest,29,657.739,855.419,12.137
+Beans,Bangarapet,validation,ExtraTrees,29,644.746,847.87,11.867
+Beans,Bangarapet,validation,ETS_ANN,29,637.017,838.225,11.928
+Beans,Bangarapet,validation,ARIMA_110,29,673.387,878.858,12.564
+Beans,Bangarapet,test,Naive,17,717.647,865.006,18.368
+Beans,Bangarapet,test,Original,17,664.738,793.733,16.608
+Beans,Bangarapet,test,Expanded,17,741.589,856.169,17.534
+Beans,Bangarapet,test,RandomForest,17,565.627,751.062,14.746
+Beans,Bangarapet,test,ExtraTrees,17,526.641,688.979,13.631
+Beans,Bangarapet,test,ETS_ANN,17,549.899,682.143,13.857
+Beans,Bangarapet,test,ARIMA_110,17,581.892,705.163,14.658
+Beans,Gauribidanur,validation,Naive,21,390.476,527.347,10.339
+Beans,Gauribidanur,validation,Original,21,508.505,655.959,12.974
+Beans,Gauribidanur,validation,Expanded,21,571.625,714.298,14.672
+Beans,Gauribidanur,validation,RandomForest,21,454.55,559.779,11.613
+Beans,Gauribidanur,validation,ExtraTrees,21,414.453,540.816,10.551
+Beans,Gauribidanur,validation,ETS_ANN,21,392.533,515.664,10.259
+Beans,Gauribidanur,validation,ARIMA_110,21,397.096,522.228,10.464
+Beans,Gauribidanur,test,Naive,13,346.154,468.221,9.067
+Beans,Gauribidanur,test,Original,13,371.813,468.842,9.605
+Beans,Gauribidanur,test,Expanded,13,271.78,379.522,6.983
+Beans,Gauribidanur,test,RandomForest,13,317.005,398.426,8.294
+Beans,Gauribidanur,test,ExtraTrees,13,260.005,346.264,6.682
+Beans,Gauribidanur,test,ETS_ANN,13,273.725,359.858,7.178
+Beans,Gauribidanur,test,ARIMA_110,13,291.459,397.734,7.598
+Bengal Gram(Gram)(Whole),Laxmeshwar,validation,Naive,31,918.839,1138.51,15.204
+Bengal Gram(Gram)(Whole),Laxmeshwar,validation,Original,31,521.147,682.646,8.281
+Bengal Gram(Gram)(Whole),Laxmeshwar,validation,Expanded,31,528.457,642.28,8.487
+Bengal Gram(Gram)(Whole),Laxmeshwar,validation,RandomForest,31,558.994,741.977,8.815
+Bengal Gram(Gram)(Whole),Laxmeshwar,validation,ExtraTrees,31,542.631,723.235,8.57
+Bengal Gram(Gram)(Whole),Laxmeshwar,validation,ETS_ANN,31,511.589,659.185,8.111
+Bengal Gram(Gram)(Whole),Laxmeshwar,validation,ARIMA_110,31,768.386,967.197,12.531
+Bengal Gram(Gram)(Whole),Laxmeshwar,test,Naive,17,385.882,440.293,5.405
+Bengal Gram(Gram)(Whole),Laxmeshwar,test,Original,17,745.022,823.945,10.283
+Bengal Gram(Gram)(Whole),Laxmeshwar,test,Expanded,17,639.284,726.775,8.783
+Bengal Gram(Gram)(Whole),Laxmeshwar,test,RandomForest,17,635.797,702.417,8.769
+Bengal Gram(Gram)(Whole),Laxmeshwar,test,ExtraTrees,17,605.211,672.79,8.34
+Bengal Gram(Gram)(Whole),Laxmeshwar,test,ETS_ANN,17,424.437,482.368,5.918
+Bengal Gram(Gram)(Whole),Laxmeshwar,test,ARIMA_110,17,319.862,388.228,4.508
+Cauliflower,Kolar,validation,Naive,27,166.667,244.192,10.984
+Cauliflower,Kolar,validation,Original,27,221.74,259.109,15.409
+Cauliflower,Kolar,validation,Expanded,27,212.155,252.472,14.804
+Cauliflower,Kolar,validation,RandomForest,27,245.29,270.807,17.776
+Cauliflower,Kolar,validation,ExtraTrees,27,230.181,266.911,16.456
+Cauliflower,Kolar,validation,ETS_ANN,27,189.183,255.505,12.153
+Cauliflower,Kolar,validation,ARIMA_110,27,178.945,252.705,11.533
+Cauliflower,Kolar,test,Naive,16,218.75,298.957,17.823
+Cauliflower,Kolar,test,Original,16,248.86,323.146,21.311
+Cauliflower,Kolar,test,Expanded,16,263.166,326.731,22.041
+Cauliflower,Kolar,test,RandomForest,16,310.409,395.936,25.636
+Cauliflower,Kolar,test,ExtraTrees,16,245.504,321.535,21.183
+Cauliflower,Kolar,test,ETS_ANN,16,247.797,307.734,20.86
+Cauliflower,Kolar,test,ARIMA_110,16,225.328,284.241,18.819
+Garlic,Bandipalya,validation,Naive,12,800.417,905.678,9.34
+Garlic,Bandipalya,validation,Original,12,461.279,559.644,5.82
+Garlic,Bandipalya,validation,Expanded,12,407.42,546.935,5.191
+Garlic,Bandipalya,validation,RandomForest,12,416.549,488.307,4.901
+Garlic,Bandipalya,validation,ExtraTrees,12,286.09,366.64,3.529
+Garlic,Bandipalya,validation,ETS_ANN,12,394.491,537.149,4.511
+Garlic,Bandipalya,validation,ARIMA_110,12,588.076,701.647,6.951
+Garlic,Bandipalya,test,Naive,6,1342.833,1512.492,19.325
+Garlic,Bandipalya,test,Original,6,2201.7,2271.314,29.468
+Garlic,Bandipalya,test,Expanded,6,1810.124,1859.293,24.445
+Garlic,Bandipalya,test,RandomForest,6,1226.982,1393.374,17.991
+Garlic,Bandipalya,test,ExtraTrees,6,1271.02,1537.839,19.663
+Garlic,Bandipalya,test,ETS_ANN,6,1328.218,1452.508,19.061
+Garlic,Bandipalya,test,ARIMA_110,6,1345.52,1555.616,19.867
+Maize,Amaragol,validation,Naive,15,417.267,493.363,18.541
+Maize,Amaragol,validation,Original,15,284.666,308.351,12.358
+Maize,Amaragol,validation,Expanded,15,310.603,339.25,13.506
+Maize,Amaragol,validation,RandomForest,15,313.323,341.388,13.443
+Maize,Amaragol,validation,ExtraTrees,15,283.075,317.794,12.247
+Maize,Amaragol,validation,ETS_ANN,15,236.522,261.669,10.461
+Maize,Amaragol,validation,ARIMA_110,15,341.915,396.053,15.148
+Maize,Amaragol,test,Naive,15,88.533,123.43,2.945
+Maize,Amaragol,test,Original,15,383.777,492.073,12.608
+Maize,Amaragol,test,Expanded,15,488.48,583.723,16.149
+Maize,Amaragol,test,RandomForest,15,271.672,393.904,9.128
+Maize,Amaragol,test,ExtraTrees,15,237.897,341.377,8.009
+Maize,Amaragol,test,ETS_ANN,15,134.166,164.658,4.451
+Maize,Amaragol,test,ARIMA_110,15,83.805,114.163,2.767
+Maize,Dharwad,validation,Naive,13,249.692,318.471,10.083
+Maize,Dharwad,validation,Original,13,282.852,339.883,11.254
+Maize,Dharwad,validation,Expanded,13,289.193,342.426,11.669
+Maize,Dharwad,validation,RandomForest,13,226.53,276.678,9.063
+Maize,Dharwad,validation,ExtraTrees,13,240.32,297.991,9.573
+Maize,Dharwad,validation,ETS_ANN,13,188.99,242.598,7.56
+Maize,Dharwad,validation,ARIMA_110,13,189.354,247.362,7.586
+Maize,Dharwad,test,Naive,11,245.636,336.941,9.96
+Maize,Dharwad,test,Original,11,273.017,300.499,10.266
+Maize,Dharwad,test,Expanded,11,280.673,333.972,10.084
+Maize,Dharwad,test,RandomForest,11,267.96,299.272,10.18
+Maize,Dharwad,test,ExtraTrees,11,272.484,302.052,10.256
+Maize,Dharwad,test,ETS_ANN,11,256.547,304.267,10.004
+Maize,Dharwad,test,ARIMA_110,11,246.001,328.894,9.878
+Maize,Harihara,validation,Naive,12,151.333,183.5,6.523
+Maize,Harihara,validation,Original,12,188.267,244.115,7.9
+Maize,Harihara,validation,Expanded,12,200.36,258.531,8.455
+Maize,Harihara,validation,RandomForest,12,189.231,242.499,7.964
+Maize,Harihara,validation,ExtraTrees,12,177.506,232.601,7.391
+Maize,Harihara,validation,ETS_ANN,12,158.214,182.71,6.844
+Maize,Harihara,validation,ARIMA_110,12,148.3,174.145,6.39
+Maize,Harihara,test,Naive,9,395.778,431.961,13.888
+Maize,Harihara,test,Original,9,417.823,457.539,14.636
+Maize,Harihara,test,Expanded,9,366.551,414.284,12.812
+Maize,Harihara,test,RandomForest,9,379.259,433.802,13.252
+Maize,Harihara,test,ExtraTrees,9,384.061,430.299,13.404
+Maize,Harihara,test,ETS_ANN,9,355.197,394.098,12.422
+Maize,Harihara,test,ARIMA_110,9,388.103,425.203,13.615
+Maize,Haveri,validation,Naive,34,98.206,157.112,3.434
+Maize,Haveri,validation,Original,34,137.61,213.882,4.818
+Maize,Haveri,validation,Expanded,34,148.103,204.51,5.28
+Maize,Haveri,validation,RandomForest,34,117.239,182.311,4.103
+Maize,Haveri,validation,ExtraTrees,34,112.486,177.427,3.931
+Maize,Haveri,validation,ETS_ANN,34,99.727,160.281,3.483
+Maize,Haveri,validation,ARIMA_110,34,97.175,156.417,3.395
+Maize,Haveri,test,Naive,19,134.474,184.822,4.47
+Maize,Haveri,test,Original,19,94.783,127.12,3.179
+Maize,Haveri,test,Expanded,19,93.133,118.085,3.118
+Maize,Haveri,test,RandomForest,19,93.683,115.922,3.134
+Maize,Haveri,test,ExtraTrees,19,88.611,115.67,2.989
+Maize,Haveri,test,ETS_ANN,19,106.575,146.818,3.578
+Maize,Haveri,test,ARIMA_110,19,123.579,168.366,4.127
+Maize,Kalaghatagi,validation,Naive,32,63.375,83.734,2.458
+Maize,Kalaghatagi,validation,Original,32,71.374,93.535,2.768
+Maize,Kalaghatagi,validation,Expanded,32,70.488,89.795,2.739
+Maize,Kalaghatagi,validation,RandomForest,32,74.077,93.663,2.895
+Maize,Kalaghatagi,validation,ExtraTrees,32,74.831,98.068,2.91
+Maize,Kalaghatagi,validation,ETS_ANN,32,61.931,80.817,2.41
+Maize,Kalaghatagi,validation,ARIMA_110,32,62.934,80.929,2.45
+Maize,Kalaghatagi,test,Naive,19,92.526,128.688,3.086
+Maize,Kalaghatagi,test,Original,19,222.577,272.739,7.403
+Maize,Kalaghatagi,test,Expanded,19,146.008,188.465,4.87
+Maize,Kalaghatagi,test,RandomForest,19,186.663,251.58,6.245
+Maize,Kalaghatagi,test,ExtraTrees,19,166.58,228.371,5.574
+Maize,Kalaghatagi,test,ETS_ANN,19,103.277,150.835,3.453
+Maize,Kalaghatagi,test,ARIMA_110,19,96.145,138.154,3.212
+Onion,Chintamani,validation,Naive,8,125.0,158.114,7.812
+Onion,Chintamani,validation,Original,8,185.227,211.4,11.427
+Onion,Chintamani,validation,Expanded,8,243.165,273.561,14.947
+Onion,Chintamani,validation,RandomForest,8,155.611,180.077,9.615
+Onion,Chintamani,validation,ExtraTrees,8,139.154,169.554,8.63
+Onion,Chintamani,validation,ETS_ANN,8,117.081,144.815,7.292
+Onion,Chintamani,validation,ARIMA_110,8,115.27,147.869,7.204
+Onion,Chintamani,test,Naive,0,,,
+Onion,Chintamani,test,Original,0,,,
+Onion,Chintamani,test,Expanded,0,,,
+Onion,Chintamani,test,RandomForest,0,,,
+Onion,Chintamani,test,ExtraTrees,0,,,
+Onion,Chintamani,test,ETS_ANN,0,,,
+Onion,Chintamani,test,ARIMA_110,0,,,
+Onion,Davangere,validation,Naive,32,193.75,276.134,4.516
+Onion,Davangere,validation,Original,32,280.753,343.115,6.313
+Onion,Davangere,validation,Expanded,32,266.716,337.565,5.861
+Onion,Davangere,validation,RandomForest,32,286.557,356.75,6.496
+Onion,Davangere,validation,ExtraTrees,32,229.779,292.724,5.241
+Onion,Davangere,validation,ETS_ANN,32,227.752,292.463,5.122
+Onion,Davangere,validation,ARIMA_110,32,199.042,254.821,4.559
+Onion,Davangere,test,Naive,17,388.235,519.049,7.936
+Onion,Davangere,test,Original,17,393.592,534.152,8.019
+Onion,Davangere,test,Expanded,17,422.178,589.005,8.534
+Onion,Davangere,test,RandomForest,17,406.004,542.683,8.28
+Onion,Davangere,test,ExtraTrees,17,407.625,540.553,8.325
+Onion,Davangere,test,ETS_ANN,17,351.471,509.641,7.066
+Onion,Davangere,test,ARIMA_110,17,346.766,509.78,6.959
+Onion,Shivamogga,validation,Naive,29,439.655,549.059,8.808
+Onion,Shivamogga,validation,Original,29,425.797,552.254,8.249
+Onion,Shivamogga,validation,Expanded,29,424.014,550.163,8.309
+Onion,Shivamogga,validation,RandomForest,29,461.646,547.724,9.017
+Onion,Shivamogga,validation,ExtraTrees,29,354.676,459.123,6.924
+Onion,Shivamogga,validation,ETS_ANN,29,496.326,615.195,9.905
+Onion,Shivamogga,validation,ARIMA_110,29,435.067,539.457,8.709
+Onion,Shivamogga,test,Naive,16,468.75,673.146,9.842
+Onion,Shivamogga,test,Original,16,544.752,620.992,11.129
+Onion,Shivamogga,test,Expanded,16,509.769,600.239,10.327
+Onion,Shivamogga,test,RandomForest,16,592.976,649.76,12.132
+Onion,Shivamogga,test,ExtraTrees,16,518.83,595.82,10.579
+Onion,Shivamogga,test,ETS_ANN,16,425.297,529.636,8.736
+Onion,Shivamogga,test,ARIMA_110,16,468.75,673.146,9.842
+Onion,T. Narasipura,validation,Naive,20,1475.0,2027.93,34.0
+Onion,T. Narasipura,validation,Original,20,1606.955,1929.548,32.478
+Onion,T. Narasipura,validation,Expanded,20,1647.252,1979.471,34.493
+Onion,T. Narasipura,validation,RandomForest,20,1600.794,1906.571,32.975
+Onion,T. Narasipura,validation,ExtraTrees,20,1460.207,1705.22,30.459
+Onion,T. Narasipura,validation,ETS_ANN,20,1094.966,1283.826,24.068
+Onion,T. Narasipura,validation,ARIMA_110,20,1293.788,1608.131,27.828
+Onion,T. Narasipura,test,Naive,10,900.0,1449.138,29.0
+Onion,T. Narasipura,test,Original,10,1082.596,1481.757,29.877
+Onion,T. Narasipura,test,Expanded,10,1278.424,1580.431,33.013
+Onion,T. Narasipura,test,RandomForest,10,741.573,1025.49,20.817
+Onion,T. Narasipura,test,ExtraTrees,10,984.468,1351.246,27.719
+Onion,T. Narasipura,test,ETS_ANN,10,986.72,1410.465,30.807
+Onion,T. Narasipura,test,ARIMA_110,10,883.942,1397.698,29.051
+Tomato,Channapatna,validation,Naive,34,689.706,919.279,33.94
+Tomato,Channapatna,validation,Original,34,557.762,759.876,27.167
+Tomato,Channapatna,validation,Expanded,34,606.385,812.356,29.534
+Tomato,Channapatna,validation,RandomForest,34,655.306,850.592,33.156
+Tomato,Channapatna,validation,ExtraTrees,34,607.491,767.446,31.063
+Tomato,Channapatna,validation,ETS_ANN,34,667.993,895.164,32.492
+Tomato,Channapatna,validation,ARIMA_110,34,679.282,908.126,33.191
+Tomato,Channapatna,test,Naive,17,485.294,683.309,23.817
+Tomato,Channapatna,test,Original,17,420.325,572.313,19.785
+Tomato,Channapatna,test,Expanded,17,464.309,623.708,22.381
+Tomato,Channapatna,test,RandomForest,17,522.992,680.019,24.464
+Tomato,Channapatna,test,ExtraTrees,17,495.917,672.732,23.759
+Tomato,Channapatna,test,ETS_ANN,17,484.377,658.041,23.34
+Tomato,Channapatna,test,ARIMA_110,17,489.3,673.394,23.73
+Tomato,Chikkaballapur,validation,Naive,35,211.086,296.38,17.642
+Tomato,Chikkaballapur,validation,Original,35,254.158,342.541,22.399
+Tomato,Chikkaballapur,validation,Expanded,35,242.904,332.487,21.177
+Tomato,Chikkaballapur,validation,RandomForest,35,285.478,393.515,25.001
+Tomato,Chikkaballapur,validation,ExtraTrees,35,294.281,409.878,26.868
+Tomato,Chikkaballapur,validation,ETS_ANN,35,222.518,308.304,18.685
+Tomato,Chikkaballapur,validation,ARIMA_110,35,219.556,305.169,18.415
+Tomato,Chikkaballapur,test,Naive,20,53.1,77.916,4.892
+Tomato,Chikkaballapur,test,Original,20,99.986,121.912,9.42
+Tomato,Chikkaballapur,test,Expanded,20,78.988,101.662,7.311
+Tomato,Chikkaballapur,test,RandomForest,20,139.676,163.741,13.053
+Tomato,Chikkaballapur,test,ExtraTrees,20,122.896,147.353,11.5
+Tomato,Chikkaballapur,test,ETS_ANN,20,51.556,76.798,4.754
+Tomato,Chikkaballapur,test,ARIMA_110,20,51.974,76.959,4.793

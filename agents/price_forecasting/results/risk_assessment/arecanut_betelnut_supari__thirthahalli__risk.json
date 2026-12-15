@@ -1,0 +1,91 @@
+{
+    "status": "SUCCESS",
+    "agent": "Risk Assessment Agent",
+    "commodity": "Arecanut(Betelnut/Supari)",
+    "market": "Thirthahalli",
+    "generated_on": "2026-12-14",
+    "observation_count": 515,
+    "price_risk": "HIGH",
+    "data_risk": "LOW",
+    "forecast_risk": "GOOD",
+    "overall_risk": "HIGH",
+    "volatility": {
+        "mean_price": 37677.1,
+        "standard_deviation": 11630.71,
+        "coefficient_of_variation": 0.3087,
+        "p90_daily_absolute_log_return": 0.6014,
+        "volatility_level": "HIGH",
+        "observations_used": 60
+    },
+    "historical_volatility": {
+        "mean_price": 41244.7,
+        "standard_deviation": 14204.73,
+        "coefficient_of_variation": 0.3444,
+        "p90_daily_absolute_log_return": 0.5948,
+        "volatility_level": "HIGH"
+    },
+    "risk_policy": "max_60",
+    "trend": {
+        "trend": "INCREASING",
+        "recent_median_price": 36111.5,
+        "previous_median_price": 32170.5,
+        "percentage_change": 12.25
+    },
+    "data_reliability": {
+        "latest_observation_date": "2026-12-12",
+        "data_staleness_days": 2,
+        "expected_trade_sessions_since_latest": 1,
+        "maximum_observation_gap_days": 199,
+        "maximum_expected_trade_session_gap": 27,
+        "one_day_interval_percentage": 40.27,
+        "complete_trade_session_interval_percentage": 78.4,
+        "unchanged_price_percentage": 4.86,
+        "longest_repeated_price_run": 4,
+        "maximum_absolute_price_change_percentage": 455.99,
+        "price_changes_over_100_percent": 40,
+        "calendar_status": "PROVISIONAL",
+        "reliability_level": "GOOD",
+        "warning_flags": [
+            "Long gaps exist across expected mandi selling sessions."
+        ]
+    },
+    "forecast_reliability": {
+        "status": "AVAILABLE",
+        "evaluation_file": "multi_series_holdout_predictions.csv",
+        "evaluated_model": "XGBoost",
+        "evaluated_metrics": {
+            "observations": 103,
+            "mae": 10940.1925,
+            "rmse": 13265.5874,
+            "mape": 42.5812
+        },
+        "holdout_observations": 103,
+        "model_metrics": {
+            "XGBoost": {
+                "observations": 103,
+                "mae": 10940.1925,
+                "rmse": 13265.5874,
+                "mape": 42.5812
+            },
+            "Naive": {
+                "observations": 103,
+                "mae": 12991.7379,
+                "rmse": 18076.2369,
+                "mape": 30.0691
+            }
+        },
+        "best_model_by_mae": "XGBoost",
+        "best_model_mae": 10940.1925,
+        "best_model_rmse": 13265.5874,
+        "best_model_mape": 42.5812,
+        "naive_baseline_model": "Naive",
+        "mae_improvement_over_naive_percentage": 15.79,
+        "reliability_level": "GOOD",
+        "interpretation": "Selected model outperforms the Naive baseline."
+    },
+    "warning_flags": [
+        "Long gaps exist across expected mandi selling sessions.",
+        "Mandi operating calendar is provisional; session-based freshness and gap metrics are estimates."
+    ],
+    "disclaimer": "This is a rule-based decision-support assessment, not a guarantee of future market prices. Holdout metrics describe historical test performance and do not guarantee future forecast accuracy. Price units and the provisional mandi operating calendar must be independently verified. Session-based data quality metrics are estimates until the calendar is confirmed."
+}

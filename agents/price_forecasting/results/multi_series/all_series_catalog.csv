@@ -1,0 +1,246 @@
+Commodity,Market,Observations,Start_Date,End_Date,Span_Days,Eligible
+Arecanut(Betelnut/Supari),Shivamogga,1046,2021-11-08,2026-05-26,1660,True
+Arecanut(Betelnut/Supari),Chitradurga,856,2020-01-04,2026-11-19,2511,True
+Arecanut(Betelnut/Supari),Channagiri,823,2020-01-02,2026-11-21,2515,True
+Arecanut(Betelnut/Supari),Sagar,651,2021-11-08,2026-05-27,1661,True
+Arecanut(Betelnut/Supari),Holalkere,518,2020-01-09,2026-11-21,2508,True
+Arecanut(Betelnut/Supari),Thirthahalli,514,2021-11-07,2026-05-27,1662,True
+Arecanut(Betelnut/Supari),Davangere,493,2020-01-03,2026-11-21,2514,True
+Arecanut(Betelnut/Supari),Bhadravathi,480,2021-11-09,2026-05-26,1659,True
+Arecanut(Betelnut/Supari),Honnali,438,2020-01-20,2026-11-21,2497,True
+Arecanut(Betelnut/Supari),Sorabha,151,2022-06-07,2026-03-23,1385,False
+Arecanut(Betelnut/Supari),Hosanagar,139,2021-11-12,2026-05-22,1652,False
+Arecanut(Betelnut/Supari),Shikaripura,73,2021-11-15,2026-05-25,1652,False
+Arecanut(Betelnut/Supari),Hiriyur,64,2020-10-19,2026-11-20,2223,False
+Arecanut(Betelnut/Supari),Byadagi,40,2025-01-07,2026-11-20,682,False
+Arecanut(Betelnut/Supari),Hangal,11,2020-01-24,2026-11-12,2484,False
+Arecanut(Betelnut/Supari),Hosadurga,11,2026-04-08,2026-10-29,204,False
+Arecanut(Betelnut/Supari),Challakere,3,2026-04-02,2026-05-03,31,False
+Arecanut(Betelnut/Supari),Ranebennur,2,2020-01-24,2020-06-29,157,False
+Arecanut(Betelnut/Supari),Haveri,1,2026-05-05,2026-05-05,0,False
+Arecanut(Betelnut/Supari),Rampura,1,2026-09-16,2026-09-16,0,False
+Beans,Ramanagara,1885,2020-11-17,2026-05-28,2018,True
+Beans,Kolar,1716,2020-11-17,2026-11-24,2198,True
+Beans,Bangarapet,1610,2020-11-17,2026-11-24,2198,True
+Beans,Malur,1442,2020-11-17,2026-11-24,2198,True
+Beans,Chikkaballapur,1415,2020-11-17,2026-11-18,2192,True
+Beans,Bandipalya,1414,2020-11-17,2026-05-26,2016,True
+Beans,Binny Mill (F&V) Bengaluru,1395,2020-11-17,2026-05-27,2017,True
+Beans,Chintamani,1254,2020-11-20,2026-11-23,2194,True
+Beans,Gauribidanur,1003,2020-11-18,2026-11-21,2194,True
+Beans,T. Narasipura,808,2020-11-17,2026-04-16,1976,True
+Beans,Doddaballapur,799,2020-11-17,2026-05-26,2016,True
+Beans,Mulbagal,285,2020-11-30,2026-11-23,2184,False
+Beans,Bagepalli,181,2026-04-18,2026-11-22,218,False
+Beans,Nanjangud,180,2020-11-17,2026-05-16,2006,False
+Beans,Hoskote,73,2024-06-27,2026-05-25,697,False
+Beans,Santhesargur,67,2021-02-08,2025-01-18,1440,False
+Beans,Hunsur,61,2020-12-01,2024-12-30,1490,False
+Beans,Channapatna,1,2020-12-02,2020-12-02,0,False
+Beans,K.R. Nagar,1,2024-02-13,2024-02-13,0,False
+Bengal Gram(Gram)(Whole),Gadag,1408,2020-01-01,2026-11-21,2516,True
+Bengal Gram(Gram)(Whole),Laxmeshwar,1279,2020-01-03,2026-11-21,2514,True
+Bengal Gram(Gram)(Whole),Ron,450,2020-01-06,2026-11-21,2511,True
+Bengal Gram(Gram)(Whole),Nargund,448,2020-01-01,2026-11-18,2513,True
+Bengal Gram(Gram)(Whole),Mundargi,396,2020-01-13,2026-11-11,2494,True
+Bengal Gram(Gram)(Whole),Vijayapura,205,2026-04-01,2026-11-22,235,False
+Bengal Gram(Gram)(Whole),Talikot,96,2026-04-01,2026-11-17,230,False
+Bengal Gram(Gram)(Whole),Indi,17,2026-04-08,2026-07-28,111,False
+Bengal Gram(Gram)(Whole),Sindagi,16,2026-04-05,2026-10-08,186,False
+Cauliflower,Kolar,1961,2020-01-01,2026-11-20,2515,True
+Cauliflower,Chikkaballapur,1437,2020-01-01,2026-05-26,2337,True
+Cauliflower,Bandipalya,1417,2020-11-12,2026-05-26,2021,True
+Cauliflower,Binny Mill (F&V) Bengaluru,1402,2020-11-12,2026-05-27,2022,True
+Cauliflower,Bangarapet,957,2020-01-06,2026-11-21,2511,True
+Cauliflower,Ramanagara,917,2020-11-12,2026-05-28,2023,True
+Cauliflower,Gauribidanur,904,2020-04-03,2026-05-27,2245,True
+Cauliflower,Doddaballapur,862,2020-11-13,2026-05-26,2020,True
+Cauliflower,Chintamani,627,2020-03-31,2025-05-23,1879,True
+Cauliflower,Bagepalli,37,2025-11-06,2026-05-27,202,False
+Cauliflower,Malur,31,2020-02-15,2026-11-02,2452,False
+Cauliflower,Nanjangud,30,2020-11-13,2021-01-14,62,False
+Cauliflower,Hoskote,25,2024-10-16,2026-05-13,574,False
+Cauliflower,Hunsur,14,2021-01-20,2024-08-14,1302,False
+Cauliflower,Santhesargur,11,2021-01-04,2024-08-06,1310,False
+Cauliflower,T. Narasipura,2,2022-05-24,2022-06-07,14,False
+Cauliflower,K.R. Nagar,1,2024-06-10,2024-06-10,0,False
+Coconut,Yeshwanthpur,1009,2020-11-12,2026-05-06,2001,True
+Coconut,Chikkaballapur,375,2020-11-14,2026-05-02,1995,True
+Coconut,Ramanagara,353,2020-11-12,2026-05-02,1997,True
+Coconut,Bandipalya,205,2020-01-18,2026-11-19,2497,False
+Coconut,Doddaballapur,201,2020-12-19,2026-05-04,1962,False
+Coconut,Hunsur,179,2020-01-01,2026-11-20,2515,False
+Coconut,Bangarapet,175,2022-05-31,2026-10-29,1612,False
+Coconut,Santhesargur,169,2020-01-21,2026-11-17,2492,False
+Coconut,K.R. Nagar,139,2020-01-01,2026-11-16,2511,False
+Coconut,Channapatna,99,2020-12-17,2025-09-25,1743,False
+Coconut,Chintamani,72,2021-02-22,2026-04-23,1886,False
+Coconut,T. Narasipura,43,2020-06-03,2026-11-19,2360,False
+Coconut,Malur,39,2021-01-30,2026-11-07,2107,False
+Coconut,Kolar,13,2020-12-11,2025-11-19,1804,False
+Coconut,Nanjangud,12,2020-05-28,2025-01-13,1691,False
+Coconut,Kanakapura,4,2020-11-12,2020-12-29,47,False
+Coconut,Periyapatna,4,2025-09-19,2026-06-20,274,False
+Cotton,Chitradurga,777,2020-01-02,2026-11-21,2515,True
+Cotton,Nargund,587,2020-01-01,2026-11-19,2514,True
+Cotton,Annigeri,499,2020-01-01,2026-11-23,2518,True
+Cotton,Gadag,344,2020-01-01,2026-11-16,2511,True
+Cotton,Dharwad,306,2020-01-03,2026-11-23,2516,True
+Cotton,Amaragol,250,2020-01-02,2026-11-21,2515,False
+Cotton,Vijayapura,157,2026-04-01,2026-11-23,236,False
+Cotton,Savadatti,152,2026-04-02,2026-11-23,235,False
+Cotton,Talikot,85,2026-04-01,2026-11-21,234,False
+Cotton,Kundagol,55,2020-04-06,2026-11-16,2415,False
+Cotton,Bailahongal,47,2026-04-02,2026-11-23,235,False
+Cotton,Gokak,45,2026-04-01,2026-11-20,233,False
+Cotton,Sindagi,35,2026-05-02,2026-11-22,204,False
+Cotton,Ron,27,2020-05-23,2026-11-21,2373,False
+Cotton,Ramdurg,10,2026-07-22,2026-09-02,42,False
+Cotton,Indi,8,2026-10-15,2026-11-21,37,False
+Cotton,Sankeshwar,3,2026-10-03,2026-11-24,52,False
+Cotton,Kudchi,2,2026-10-12,2026-10-13,1,False
+Dry Chillies,Amaragol,1368,2020-01-01,2026-11-21,2516,True
+Dry Chillies,Byadagi,946,2020-01-02,2026-11-23,2517,True
+Dry Chillies,Shiggaon,39,2020-02-20,2026-11-09,2454,False
+Dry Chillies,Kundagol,21,2020-04-18,2026-10-15,2371,False
+Dry Chillies,Savanur,7,2020-03-24,2026-08-29,2349,False
+Dry Chillies,Ranebennur,2,2026-04-01,2026-11-12,225,False
+Dry Chillies,Annigeri,1,2022-01-20,2022-01-20,0,False
+Garlic,Yeshwanthpur,1381,2020-01-01,2026-11-21,2516,True
+Garlic,Bandipalya,645,2021-07-01,2026-05-18,1782,True
+Garlic,Chintamani,617,2020-11-13,2026-04-16,1980,True
+Garlic,Bangarapet,614,2021-08-14,2026-11-24,1928,True
+Garlic,Doddaballapur,378,2020-04-16,2026-11-06,2395,True
+Garlic,Chikkaballapur,333,2021-02-27,2026-05-24,1912,True
+Garlic,T. Narasipura,33,2021-01-09,2026-04-16,1923,False
+Garlic,Kolar,28,2021-01-15,2023-09-26,984,False
+Garlic,Nanjangud,19,2020-11-12,2020-12-22,40,False
+Garlic,Hunsur,6,2020-12-07,2022-01-14,403,False
+Garlic,Gauribidanur,2,2021-06-29,2021-07-15,16,False
+Maize,Davangere,1491,2020-01-01,2026-11-23,2518,True
+Maize,Yeshwanthpur,1263,2020-01-02,2026-11-21,2515,True
+Maize,Mundargi,1113,2020-01-01,2026-11-13,2508,True
+Maize,Amaragol,1107,2020-01-01,2026-11-21,2516,True
+Maize,Gadag,1103,2020-01-01,2026-11-23,2518,True
+Maize,Harappanahalli,887,2020-01-01,2026-11-23,2518,True
+Maize,Chitradurga,858,2020-01-01,2026-11-20,2515,True
+Maize,Shivamogga,832,2020-01-02,2026-11-21,2515,True
+Maize,Kalaghatagi,800,2020-01-01,2026-11-20,2515,True
+Maize,Haveri,785,2020-01-01,2026-11-23,2518,True
+Maize,Bandipalya,774,2020-01-08,2026-11-22,2510,True
+Maize,Ron,766,2020-01-01,2026-11-21,2516,True
+Maize,Ranebennur,727,2020-01-01,2026-11-22,2517,True
+Maize,Nargund,592,2020-01-01,2026-11-19,2514,True
+Maize,Challakere,571,2020-01-03,2026-11-20,2513,True
+Maize,Shiggaon,567,2020-01-01,2026-11-22,2517,True
+Maize,Honnali,566,2020-01-01,2026-11-23,2518,True
+Maize,Laxmeshwar,495,2020-01-06,2026-11-20,2510,True
+Maize,Dharwad,491,2020-01-01,2026-11-20,2515,True
+Maize,Hangal,460,2020-01-01,2026-11-21,2516,True
+Maize,Hirekerur,451,2020-01-01,2026-11-21,2516,True
+Maize,Sorabha,449,2020-01-07,2026-11-21,2510,True
+Maize,Shikaripura,366,2020-01-01,2026-11-21,2516,True
+Maize,Savanur,352,2020-01-01,2026-11-22,2517,True
+Maize,Harihara,315,2020-01-01,2026-11-21,2516,True
+Maize,Periyapatna,308,2020-01-01,2026-11-21,2516,True
+Maize,Bhadravathi,303,2020-01-02,2026-11-23,2517,True
+Maize,Channagiri,283,2020-01-02,2026-11-21,2515,False
+Maize,Holalkere,278,2020-01-04,2026-11-21,2513,False
+Maize,Hunsur,233,2020-01-01,2026-11-16,2511,False
+Maize,Vijayapura,226,2026-04-01,2026-11-21,234,False
+Maize,Chikkaballapur,217,2021-07-07,2026-11-17,1959,False
+Maize,K.R. Nagar,213,2020-01-06,2026-11-17,2507,False
+Maize,Jagalur,208,2020-04-09,2026-11-20,2416,False
+Maize,Santhesargur,204,2020-01-23,2026-11-23,2496,False
+Maize,Gauribidanur,170,2020-01-01,2026-10-27,2491,False
+Maize,Kundagol,155,2020-04-01,2026-11-19,2423,False
+Maize,Gokak,150,2026-04-01,2026-11-17,230,False
+Maize,Ramdurg,125,2026-04-01,2026-11-22,235,False
+Maize,Annigeri,122,2020-01-22,2026-11-20,2494,False
+Maize,Hiriyur,116,2020-01-09,2026-11-14,2501,False
+Maize,Sankeshwar,111,2026-04-01,2026-11-17,230,False
+Maize,Bangarapet,108,2020-01-10,2026-09-30,2455,False
+Maize,Doddaballapur,105,2020-01-02,2026-11-16,2510,False
+Maize,Savadatti,103,2026-04-01,2026-11-20,233,False
+Maize,Byadagi,101,2024-12-20,2026-11-22,702,False
+Maize,Hosadurga,101,2020-01-02,2026-11-19,2513,False
+Maize,Chintamani,90,2020-01-21,2026-10-22,2466,False
+Maize,Kudchi,86,2026-04-02,2026-11-18,230,False
+Maize,T. Narasipura,68,2020-02-19,2026-11-15,2461,False
+Maize,Talikot,63,2026-04-04,2026-11-23,233,False
+Maize,Rampura,55,2025-12-12,2026-11-17,340,False
+Maize,Bailahongal,51,2026-04-01,2026-11-16,229,False
+Maize,Athani,38,2026-05-06,2026-11-16,194,False
+Maize,Malur,33,2020-02-06,2026-10-31,2459,False
+Maize,Nandagada,30,2026-09-23,2026-11-21,59,False
+Maize,Kolar,27,2020-01-03,2026-03-25,2273,False
+Maize,Indi,22,2026-04-13,2026-11-21,222,False
+Maize,Yaragatti,21,2026-07-17,2026-11-15,121,False
+Maize,Hoskote,20,2020-01-31,2026-08-13,2386,False
+Maize,Mulbagal,14,2021-03-31,2023-03-31,730,False
+Maize,Nippani,13,2026-04-23,2026-08-28,127,False
+Maize,Thirthahalli,12,2026-06-08,2026-10-27,141,False
+Maize,Nanjangud,7,2023-09-29,2024-12-07,435,False
+Maize,Ramanagara,4,2024-10-23,2024-12-05,43,False
+Maize,Hosanagar,3,2020-01-18,2020-03-09,51,False
+Maize,Srinivasapur,2,2026-03-06,2026-03-27,21,False
+Maize,Sindagi,1,2026-04-09,2026-04-09,0,False
+Onion,Amaragol,1848,2020-01-01,2026-11-21,2516,True
+Onion,Davangere,1703,2020-01-01,2026-11-21,2516,True
+Onion,Shivamogga,1570,2020-04-08,2026-11-20,2417,True
+Onion,Yeshwanthpur,1558,2020-01-01,2026-11-23,2518,True
+Onion,Doddaballapur,1286,2020-01-01,2026-11-13,2508,True
+Onion,Gauribidanur,1207,2020-01-04,2026-11-21,2513,True
+Onion,Bandipalya,1128,2020-01-01,2026-11-17,2512,True
+Onion,Chintamani,1000,2020-01-05,2026-10-15,2475,True
+Onion,Bangarapet,994,2020-01-01,2026-11-21,2516,True
+Onion,Chikkaballapur,840,2020-01-07,2026-11-18,2507,True
+Onion,T. Narasipura,695,2020-04-03,2026-11-16,2418,True
+Onion,Ramanagara,514,2020-04-07,2026-11-14,2412,True
+Onion,Ranebennur,303,2020-01-01,2026-11-22,2517,True
+Onion,Gadag,296,2020-01-01,2026-11-21,2516,False
+Onion,Nanjangud,213,2020-04-02,2020-12-23,265,False
+Onion,Malur,202,2020-01-06,2026-10-27,2486,False
+Onion,Kolar,154,2020-01-02,2024-06-27,1638,False
+Onion,Belagavi,149,2026-04-01,2026-11-21,234,False
+Onion,Dharwad,106,2020-04-02,2020-08-26,146,False
+Onion,Vijayapura,68,2026-04-01,2026-11-16,229,False
+Onion,Haveri,54,2020-04-01,2026-09-05,2348,False
+Onion,K.R. Nagar,44,2023-09-27,2026-02-18,875,False
+Onion,Hunsur,37,2020-08-25,2026-11-13,2271,False
+Onion,Hoskote,29,2026-06-17,2026-11-17,153,False
+Onion,Bhadravathi,8,2020-01-06,2022-09-14,982,False
+Onion,Bagepalli,4,2025-11-12,2025-11-27,15,False
+Onion,Channapatna,1,2020-04-21,2020-04-21,0,False
+Onion,Gokak,1,2026-08-04,2026-08-04,0,False
+Onion,Mulbagal,1,2020-10-30,2020-10-30,0,False
+Onion,Srinivasapur,1,2020-07-02,2020-07-02,0,False
+Potato,Amaragol,1823,2020-01-01,2026-11-21,2516,True
+Potato,Dharwad,96,2020-04-02,2020-08-26,146,False
+Sweet Potato,Belagavi,146,2026-04-01,2026-11-21,234,False
+Tomato,Ramanagara,2345,2020-01-01,2026-11-21,2516,True
+Tomato,Kolar,2319,2020-01-01,2026-11-21,2516,True
+Tomato,Chintamani,2125,2020-01-01,2026-11-21,2516,True
+Tomato,Mulbagal,1974,2020-01-01,2026-11-21,2516,True
+Tomato,Bandipalya,1822,2020-01-01,2026-11-16,2511,True
+Tomato,Bangarapet,1819,2020-01-01,2026-11-21,2516,True
+Tomato,Srinivasapur,1800,2020-01-01,2026-11-21,2516,True
+Tomato,Binny Mill (F&V) Bengaluru,1758,2020-01-01,2026-11-21,2516,True
+Tomato,Chikkaballapur,1562,2020-01-01,2026-11-07,2502,True
+Tomato,Shivamogga,1555,2020-04-08,2026-11-20,2417,True
+Tomato,Channapatna,1485,2020-01-01,2026-11-21,2516,True
+Tomato,Davangere,1451,2020-01-01,2026-11-21,2516,True
+Tomato,Kanakapura,1379,2020-01-07,2026-11-19,2508,True
+Tomato,Doddaballapur,1295,2020-01-01,2026-11-13,2508,True
+Tomato,Gauribidanur,1291,2020-01-02,2026-11-21,2515,True
+Tomato,T. Narasipura,1094,2020-04-02,2026-11-16,2419,True
+Tomato,Santhesargur,511,2021-01-01,2026-09-25,2093,True
+Tomato,Hunsur,505,2020-08-25,2026-11-14,2272,True
+Tomato,Nanjangud,504,2020-04-02,2026-11-17,2420,True
+Tomato,Ranebennur,484,2020-04-01,2026-11-21,2425,True
+Tomato,Bagepalli,319,2025-11-06,2026-11-21,380,True
+Tomato,K.R. Nagar,202,2020-01-15,2026-09-04,2424,False
+Tomato,Malur,198,2020-01-01,2026-09-11,2445,False
+Tomato,Honnali,146,2020-03-04,2021-07-06,489,False
+Tomato,Haveri,59,2020-04-01,2026-09-05,2348,False
+Tomato,Belagavi,57,2026-04-06,2026-11-21,229,False

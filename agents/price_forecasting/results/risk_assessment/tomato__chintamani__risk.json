@@ -1,0 +1,94 @@
+{
+    "status": "SUCCESS",
+    "agent": "Risk Assessment Agent",
+    "commodity": "Tomato",
+    "market": "Chintamani",
+    "generated_on": "2026-12-14",
+    "observation_count": 2125,
+    "price_risk": "HIGH",
+    "data_risk": "MEDIUM",
+    "forecast_risk": "BASELINE_ONLY",
+    "overall_risk": "HIGH",
+    "volatility": {
+        "mean_price": 1273.88,
+        "standard_deviation": 189.84,
+        "coefficient_of_variation": 0.149,
+        "p90_daily_absolute_log_return": 0.223,
+        "volatility_level": "HIGH",
+        "observations_used": 60
+    },
+    "historical_volatility": {
+        "mean_price": 1335.38,
+        "standard_deviation": 1043.62,
+        "coefficient_of_variation": 0.7815,
+        "p90_daily_absolute_log_return": 0.2854,
+        "volatility_level": "HIGH"
+    },
+    "risk_policy": "max_60",
+    "trend": {
+        "trend": "STABLE",
+        "recent_median_price": 1200.0,
+        "previous_median_price": 1330.0,
+        "percentage_change": -9.77
+    },
+    "data_reliability": {
+        "latest_observation_date": "2026-11-21",
+        "data_staleness_days": 23,
+        "expected_trade_sessions_since_latest": 4,
+        "maximum_observation_gap_days": 13,
+        "maximum_expected_trade_session_gap": 2,
+        "one_day_interval_percentage": 89.78,
+        "complete_trade_session_interval_percentage": 96.28,
+        "unchanged_price_percentage": 37.66,
+        "longest_repeated_price_run": 13,
+        "maximum_absolute_price_change_percentage": 1654.39,
+        "price_changes_over_100_percent": 21,
+        "calendar_status": "PROVISIONAL",
+        "reliability_level": "MODERATE",
+        "warning_flags": [
+            "Several expected selling sessions have passed without new data.",
+            "Extreme percentage price changes require source verification."
+        ]
+    },
+    "forecast_reliability": {
+        "status": "AVAILABLE",
+        "evaluation_file": "multi_series_holdout_predictions.csv",
+        "evaluated_model": "Naive",
+        "evaluated_metrics": {
+            "observations": 425,
+            "mae": 295.9129,
+            "rmse": 470.7483,
+            "mape": 28.7302
+        },
+        "holdout_observations": 425,
+        "model_metrics": {
+            "XGBoost": {
+                "observations": 425,
+                "mae": 286.6191,
+                "rmse": 427.7741,
+                "mape": 26.2733
+            },
+            "Naive": {
+                "observations": 425,
+                "mae": 295.9129,
+                "rmse": 470.7483,
+                "mape": 28.7302
+            }
+        },
+        "best_model_by_mae": "XGBoost",
+        "best_model_mae": 286.6191,
+        "best_model_rmse": 427.7741,
+        "best_model_mape": 26.2733,
+        "naive_baseline_model": "Naive",
+        "mae_improvement_over_naive_percentage": null,
+        "reliability_level": "BASELINE_ONLY",
+        "interpretation": "The deployed model is the Naive baseline."
+    },
+    "warning_flags": [
+        "Several expected selling sessions have passed without new data.",
+        "Extreme percentage price changes require source verification.",
+        "Mandi operating calendar is provisional; session-based freshness and gap metrics are estimates.",
+        "The deployed model is the Naive baseline."
+    ],
+    "disclaimer": "This is a rule-based decision-support assessment, not a guarantee of future market prices. Holdout metrics describe historical test performance and do not guarantee future forecast accuracy. Price units and the provisional mandi operating calendar must be independently verified. Session-based data quality metrics are estimates until the calendar is confirmed."
+}

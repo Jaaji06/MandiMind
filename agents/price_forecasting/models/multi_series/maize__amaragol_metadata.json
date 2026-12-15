@@ -1,0 +1,50 @@
+{
+    "commodity": "Maize",
+    "market": "Amaragol",
+    "observations": 1107,
+    "start_date": "2020-01-01 00:00:00",
+    "end_date": "2026-11-21 00:00:00",
+    "selected_model": "XGBoost",
+    "development_cv": {
+        "XGBoost_Development_MAE": 276.8335530598958,
+        "Naive_Development_MAE": 322.4222222222222,
+        "Selected_Model": "XGBoost"
+    },
+    "holdout_xgboost": {
+        "MAE": 279.0080555408924,
+        "RMSE": 385.8959627410206,
+        "MAPE": 12.650527635830642
+    },
+    "holdout_naive": {
+        "MAE": 227.018018018018,
+        "RMSE": 311.9545473937504,
+        "MAPE": 10.931597038135154
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\maize__amaragol.joblib"
+}

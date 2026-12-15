@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Maize,Haveri,1,2026-12-15,3049.84,XGBoost,3000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Maize,Haveri,2,2026-12-16,3055.41,XGBoost,3000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Maize,Haveri,3,2026-12-17,3058.22,XGBoost,3000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Maize,Haveri,4,2026-12-18,3053.98,XGBoost,3000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Maize,Haveri,5,2026-12-19,3052.84,XGBoost,3000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Maize,Haveri,6,2026-12-21,3054.63,XGBoost,3000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Maize,Haveri,7,2026-12-22,3056.35,XGBoost,3000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT

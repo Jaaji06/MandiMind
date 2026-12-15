@@ -1,0 +1,50 @@
+{
+    "commodity": "Arecanut(Betelnut/Supari)",
+    "market": "Sagar",
+    "observations": 651,
+    "start_date": "2021-11-08 00:00:00",
+    "end_date": "2026-05-27 00:00:00",
+    "selected_model": "Naive",
+    "development_cv": {
+        "XGBoost_Development_MAE": 3381.2449869791667,
+        "Naive_Development_MAE": 2610.2055555555557,
+        "Selected_Model": "Naive"
+    },
+    "holdout_xgboost": {
+        "MAE": 5041.009049976145,
+        "RMSE": 6169.504091206215,
+        "MAPE": 17.210588943868515
+    },
+    "holdout_naive": {
+        "MAE": 3726.3664122137407,
+        "RMSE": 5510.051107395182,
+        "MAPE": 15.037807044337518
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\arecanut_betelnut_supari__sagar.joblib"
+}

@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Beans,Kolar,1,2026-12-15,4659.15,XGBoost,4200.0,2026-11-24,1,True,2026-12-14,20,20,20,PROVISIONAL,AFTER_TODAY,STALE
+Beans,Kolar,2,2026-12-16,5115.12,XGBoost,4200.0,2026-11-24,1,True,2026-12-14,20,20,20,PROVISIONAL,AFTER_TODAY,STALE
+Beans,Kolar,3,2026-12-17,4876.49,XGBoost,4200.0,2026-11-24,1,True,2026-12-14,20,20,20,PROVISIONAL,AFTER_TODAY,STALE
+Beans,Kolar,4,2026-12-18,4903.27,XGBoost,4200.0,2026-11-24,1,True,2026-12-14,20,20,20,PROVISIONAL,AFTER_TODAY,STALE
+Beans,Kolar,5,2026-12-19,4805.33,XGBoost,4200.0,2026-11-24,1,True,2026-12-14,20,20,20,PROVISIONAL,AFTER_TODAY,STALE
+Beans,Kolar,6,2026-12-20,4949.01,XGBoost,4200.0,2026-11-24,1,True,2026-12-14,20,20,20,PROVISIONAL,AFTER_TODAY,STALE
+Beans,Kolar,7,2026-12-21,4831.23,XGBoost,4200.0,2026-11-24,1,True,2026-12-14,20,20,20,PROVISIONAL,AFTER_TODAY,STALE

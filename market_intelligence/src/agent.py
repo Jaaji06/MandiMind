@@ -3,9 +3,9 @@ import json
 import pandas as pd
 
 try:
-    from live_prices import get_current_prices
+    from live_prices import validated_csv
 except ImportError:
-    from market_intelligence.src.live_prices import get_current_prices
+    from market_intelligence.src.live_prices import validated_csv
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MASTER_CSV = os.path.join(BASE_DIR, "data", "combined_mandi_master.csv")
@@ -42,6 +42,7 @@ def run_market_intelligence(crop: str, farmer_location: str) -> dict:
     hist_df = pd.read_csv(MASTER_CSV)
     crop_hist = hist_df[hist_df["Commodity"].str.lower() == crop_clean.lower()].copy()
 
+    crop_hist = validated_csv(crop_hist)
     if crop_hist.empty:
         return {"error": f"No historical records found for crop: {crop_clean}"}
 
@@ -59,33 +60,18 @@ def run_market_intelligence(crop: str, farmer_location: str) -> dict:
         backup_counts = backup_hist.groupby(["District", "Market"]).size()
         active_markets = backup_counts[backup_counts >= 10].index.tolist()
 
-    # 2. Fetch latest prices (LIVE_API with HISTORICAL_FALLBACK)
-    current_df = get_current_prices(crop_clean, hist_df=hist_df)
-
     mandi_results = []
     for dist, mkt in active_markets:
         m_hist = crop_hist[
             (crop_hist["District"] == dist) & (crop_hist["Market"] == mkt)
         ].sort_values("Arrival_Date")
 
-        m_curr = current_df[
-            (current_df["District"] == dist) & (current_df["Market"] == mkt)
-        ]
-
-        if not m_curr.empty:
-            curr_row = m_curr.iloc[-1]
-            modal_price = float(curr_row["Modal_Price"])
-            min_price = float(curr_row["Min_Price"])
-            max_price = float(curr_row["Max_Price"])
-            latest_date = str(curr_row["Arrival_Date"])
-            data_source = str(curr_row["Data_Source"])
-        else:
-            last_row = m_hist.iloc[-1]
-            modal_price = float(last_row["Modal_Price"])
-            min_price = float(last_row["Min_Price"])
-            max_price = float(last_row["Max_Price"])
-            latest_date = str(last_row["Arrival_Date"])
-            data_source = "HISTORICAL_FALLBACK"
+        curr_row = m_hist.iloc[-1]
+        modal_price = float(curr_row["Modal_Price"])
+        min_price = float(curr_row["Min_Price"])
+        max_price = float(curr_row["Max_Price"])
+        latest_date = str(curr_row["Arrival_Date"])
+        data_source = str(curr_row["Data_Source"])
 
         recent_7 = m_hist.tail(7)["Modal_Price"]
         prev_avg = float(recent_7.mean()) if not recent_7.empty else modal_price

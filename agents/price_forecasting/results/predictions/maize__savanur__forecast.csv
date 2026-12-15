@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Maize,Savanur,1,2026-12-15,3000.0,Naive,3000.0,2026-11-22,1,True,2026-12-14,22,16,16,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Savanur,2,2026-12-16,3000.0,Naive,3000.0,2026-11-22,1,True,2026-12-14,22,16,16,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Savanur,3,2026-12-17,3000.0,Naive,3000.0,2026-11-22,1,True,2026-12-14,22,16,16,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Savanur,4,2026-12-19,3000.0,Naive,3000.0,2026-11-22,1,True,2026-12-14,22,16,16,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Savanur,5,2026-12-21,3000.0,Naive,3000.0,2026-11-22,1,True,2026-12-14,22,16,16,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Savanur,6,2026-12-22,3000.0,Naive,3000.0,2026-11-22,1,True,2026-12-14,22,16,16,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Savanur,7,2026-12-23,3000.0,Naive,3000.0,2026-11-22,1,True,2026-12-14,22,16,16,PROVISIONAL,AFTER_TODAY,STALE

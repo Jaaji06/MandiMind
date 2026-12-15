@@ -1,4 +1,5 @@
 import os
+from functools import lru_cache
 from datetime import date, datetime, timedelta
 from typing import Dict, List, Union
 import holidays
@@ -23,6 +24,29 @@ ALL_DAYS = list(SHORT_TO_FULL.values())
 KA_GOVT_HOLIDAYS = holidays.country_holidays("IN", subdiv="KA")
 
 
+@lru_cache(maxsize=1)
+def _load_operating_days():
+    """Load operating-day data once per process."""
+    return pd.read_csv(OPERATING_DAYS_CSV, dtype=str)
+
+
+@lru_cache(maxsize=1)
+def _load_holidays():
+    """Load holidays once and parse the CSV's dd/mm/yyyy dates correctly."""
+    if not os.path.exists(HOLIDAYS_CSV):
+        return pd.DataFrame(
+            columns=["date", "district", "mandi_name", "occasion",
+                    "is_closed", "source", "verification_status", "date_str"]
+        )
+
+    df = pd.read_csv(HOLIDAYS_CSV, dtype=str)
+    parsed = pd.to_datetime(
+        df["date"], dayfirst=True, errors="coerce"
+    )
+    df["date_str"] = parsed.dt.strftime("%Y-%m-%d")
+    return df
+
+
 def _parse_date(d: Union[str, date, datetime]) -> date:
     if isinstance(d, datetime):
         return d.date()
@@ -33,7 +57,7 @@ def _parse_date(d: Union[str, date, datetime]) -> date:
 
 def get_mandi_operating_days(district: str, mandi_name: str) -> List[str]:
     """Returns the list of active selling/operating weekdays for a mandi."""
-    df = pd.read_csv(OPERATING_DAYS_CSV)
+    df = _load_operating_days()
     match = df[
         (df["district"].astype(str).str.strip().str.lower() == district.strip().lower())
         & (df["mandi_name"].astype(str).str.strip().str.lower() == mandi_name.strip().lower())
@@ -65,10 +89,9 @@ def get_mandi_operating_days(district: str, mandi_name: str) -> List[str]:
 
 def _get_apmc_closure_reason(district: str, mandi_name: str, target_date: date) -> str:
     """Returns the occasion name if mandi_holidays.csv marks the mandi closed, else ''."""
-    if not os.path.exists(HOLIDAYS_CSV):
+    holidays_df = _load_holidays()
+    if holidays_df.empty:
         return ""
-    holidays_df = pd.read_csv(HOLIDAYS_CSV)
-    holidays_df["date_str"] = pd.to_datetime(holidays_df["date"]).dt.strftime("%Y-%m-%d")
     target_str = target_date.strftime("%Y-%m-%d")
 
     closed_rows = holidays_df[

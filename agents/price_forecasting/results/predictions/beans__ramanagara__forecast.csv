@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Beans,Ramanagara,1,2026-12-15,5000.0,Naive,5000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Beans,Ramanagara,2,2026-12-16,5000.0,Naive,5000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Beans,Ramanagara,3,2026-12-17,5000.0,Naive,5000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Beans,Ramanagara,4,2026-12-21,5000.0,Naive,5000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Beans,Ramanagara,5,2026-12-22,5000.0,Naive,5000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Beans,Ramanagara,6,2026-12-23,5000.0,Naive,5000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT
+Beans,Ramanagara,7,2026-12-24,5000.0,Naive,5000.0,2026-12-13,1,True,2026-12-14,1,1,1,PROVISIONAL,AFTER_TODAY,RECENT

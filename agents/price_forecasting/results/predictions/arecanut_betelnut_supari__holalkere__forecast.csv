@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Arecanut(Betelnut/Supari),Holalkere,1,2026-12-16,31049.65,XGBoost,24586.0,2026-11-21,2,True,2026-12-14,23,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Holalkere,2,2026-12-21,31265.28,XGBoost,24586.0,2026-11-21,2,True,2026-12-14,23,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Holalkere,3,2026-12-23,30562.2,XGBoost,24586.0,2026-11-21,2,True,2026-12-14,23,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Holalkere,4,2026-12-28,30434.58,XGBoost,24586.0,2026-11-21,2,True,2026-12-14,23,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Holalkere,5,2026-12-30,30562.2,XGBoost,24586.0,2026-11-21,2,True,2026-12-14,23,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Holalkere,6,2027-01-04,31620.82,XGBoost,24586.0,2026-11-21,2,True,2026-12-14,23,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Arecanut(Betelnut/Supari),Holalkere,7,2027-01-06,31748.44,XGBoost,24586.0,2026-11-21,2,True,2026-12-14,23,7,7,PROVISIONAL,AFTER_TODAY,STALE

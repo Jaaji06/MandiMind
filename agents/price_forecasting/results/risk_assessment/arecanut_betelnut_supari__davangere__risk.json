@@ -1,0 +1,98 @@
+{
+    "status": "SUCCESS",
+    "agent": "Risk Assessment Agent",
+    "commodity": "Arecanut(Betelnut/Supari)",
+    "market": "Davangere",
+    "generated_on": "2026-12-14",
+    "observation_count": 493,
+    "price_risk": "HIGH",
+    "data_risk": "MEDIUM",
+    "forecast_risk": "BASELINE_ONLY",
+    "overall_risk": "HIGH",
+    "volatility": {
+        "mean_price": 25330.72,
+        "standard_deviation": 15358.92,
+        "coefficient_of_variation": 0.6063,
+        "p90_daily_absolute_log_return": 0.872,
+        "volatility_level": "HIGH",
+        "observations_used": 60
+    },
+    "historical_volatility": {
+        "mean_price": 31453.13,
+        "standard_deviation": 14952.45,
+        "coefficient_of_variation": 0.4754,
+        "p90_daily_absolute_log_return": 0.8209,
+        "volatility_level": "HIGH"
+    },
+    "risk_policy": "max_60",
+    "trend": {
+        "trend": "INCREASING",
+        "recent_median_price": 24111.75,
+        "previous_median_price": 13400.0,
+        "percentage_change": 79.94
+    },
+    "data_reliability": {
+        "latest_observation_date": "2026-11-21",
+        "data_staleness_days": 23,
+        "expected_trade_sessions_since_latest": 19,
+        "maximum_observation_gap_days": 67,
+        "maximum_expected_trade_session_gap": 56,
+        "one_day_interval_percentage": 26.22,
+        "complete_trade_session_interval_percentage": 31.71,
+        "unchanged_price_percentage": 3.05,
+        "longest_repeated_price_run": 3,
+        "maximum_absolute_price_change_percentage": 896.59,
+        "price_changes_over_100_percent": 64,
+        "calendar_status": "PROVISIONAL",
+        "reliability_level": "MODERATE",
+        "warning_flags": [
+            "Several expected selling sessions have passed without new data.",
+            "Long gaps exist across expected mandi selling sessions.",
+            "Low coverage of configured open selling sessions.",
+            "Extreme percentage price changes require source verification."
+        ]
+    },
+    "forecast_reliability": {
+        "status": "AVAILABLE",
+        "evaluation_file": "multi_series_holdout_predictions.csv",
+        "evaluated_model": "Naive",
+        "evaluated_metrics": {
+            "observations": 99,
+            "mae": 22685.3737,
+            "rmse": 28070.9451,
+            "mape": 133.2358
+        },
+        "holdout_observations": 99,
+        "model_metrics": {
+            "XGBoost": {
+                "observations": 99,
+                "mae": 14618.7985,
+                "rmse": 16404.6062,
+                "mape": 88.4995
+            },
+            "Naive": {
+                "observations": 99,
+                "mae": 22685.3737,
+                "rmse": 28070.9451,
+                "mape": 133.2358
+            }
+        },
+        "best_model_by_mae": "XGBoost",
+        "best_model_mae": 14618.7985,
+        "best_model_rmse": 16404.6062,
+        "best_model_mape": 88.4995,
+        "naive_baseline_model": "Naive",
+        "mae_improvement_over_naive_percentage": null,
+        "reliability_level": "BASELINE_ONLY",
+        "interpretation": "The deployed model is the Naive baseline."
+    },
+    "warning_flags": [
+        "Several expected selling sessions have passed without new data.",
+        "Long gaps exist across expected mandi selling sessions.",
+        "Low coverage of configured open selling sessions.",
+        "Extreme percentage price changes require source verification.",
+        "Mandi operating calendar is provisional; session-based freshness and gap metrics are estimates.",
+        "The deployed model is the Naive baseline."
+    ],
+    "disclaimer": "This is a rule-based decision-support assessment, not a guarantee of future market prices. Holdout metrics describe historical test performance and do not guarantee future forecast accuracy. Price units and the provisional mandi operating calendar must be independently verified. Session-based data quality metrics are estimates until the calendar is confirmed."
+}

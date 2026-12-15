@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Tomato,Davangere,1,2026-12-15,1266.21,XGBoost,1200.0,2026-11-21,1,True,2026-12-14,23,19,19,PROVISIONAL,AFTER_TODAY,STALE
+Tomato,Davangere,2,2026-12-16,1258.02,XGBoost,1200.0,2026-11-21,1,True,2026-12-14,23,19,19,PROVISIONAL,AFTER_TODAY,STALE
+Tomato,Davangere,3,2026-12-17,1258.78,XGBoost,1200.0,2026-11-21,1,True,2026-12-14,23,19,19,PROVISIONAL,AFTER_TODAY,STALE
+Tomato,Davangere,4,2026-12-18,1258.78,XGBoost,1200.0,2026-11-21,1,True,2026-12-14,23,19,19,PROVISIONAL,AFTER_TODAY,STALE
+Tomato,Davangere,5,2026-12-19,1253.77,XGBoost,1200.0,2026-11-21,1,True,2026-12-14,23,19,19,PROVISIONAL,AFTER_TODAY,STALE
+Tomato,Davangere,6,2026-12-21,1266.21,XGBoost,1200.0,2026-11-21,1,True,2026-12-14,23,19,19,PROVISIONAL,AFTER_TODAY,STALE
+Tomato,Davangere,7,2026-12-22,1266.21,XGBoost,1200.0,2026-11-21,1,True,2026-12-14,23,19,19,PROVISIONAL,AFTER_TODAY,STALE

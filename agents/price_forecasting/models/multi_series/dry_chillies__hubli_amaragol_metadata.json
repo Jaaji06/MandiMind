@@ -1,0 +1,50 @@
+{
+    "commodity": "Dry Chillies",
+    "market": "Hubli (Amaragol)",
+    "observations": 1278,
+    "start_date": "2020-01-01 00:00:00",
+    "end_date": "2026-05-27 00:00:00",
+    "selected_model": "XGBoost",
+    "development_cv": {
+        "XGBoost_Development_MAE": 4216.769444444445,
+        "Naive_Development_MAE": 4430.5888888888885,
+        "Selected_Model": "XGBoost"
+    },
+    "holdout_xgboost": {
+        "MAE": 5696.179862976074,
+        "RMSE": 7917.1090087346865,
+        "MAPE": 32.61870437956905
+    },
+    "holdout_naive": {
+        "MAE": 9763.98828125,
+        "RMSE": 12507.354478575171,
+        "MAPE": 56.327078549672336
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\dry_chillies__hubli_amaragol.joblib"
+}

@@ -1,0 +1,153 @@
+﻿Crop,District,Market,Days,Span,Latest,Age,Days_short,Span_short,Training_eligible,Calendar,Missed,Fresh,Stage_ready,Reason,Matched,Naive_MAE,Median7_MAE
+Onion,Gadag,Gadag,297,2537,2026-12-12,2,3,0,False,PROVISIONAL,2.0,True,False,Insufficient training history,30.0,185.83,421.67
+Beans,Kolar,Mulbagal,285,2184,2026-11-23,21,15,0,False,PROVISIONAL,21.0,False,False,Insufficient training history,40.0,300.0,312.5
+Maize,Davanagere,Channagiri,283,2515,2026-11-21,23,17,0,False,PROVISIONAL,6.0,False,False,Insufficient training history,10.0,85.0,180.0
+Maize,Chitradurga,Holalkere,278,2513,2026-11-21,23,22,0,False,PROVISIONAL,7.0,False,False,Insufficient training history,18.0,225.06,279.33
+Cotton,Hubballi,Amaragol,250,2515,2026-11-21,23,50,0,False,PROVISIONAL,19.0,False,False,Insufficient training history,12.0,889.58,911.75
+Maize,Mysuru,Hunsur,233,2511,2026-11-16,28,67,0,False,PROVISIONAL,4.0,False,False,Insufficient training history,10.0,100.0,100.0
+Maize,Vijayapura,Vijayapura,226,234,2026-11-21,23,74,131,False,PROVISIONAL,4.0,False,False,Insufficient training history,0.0,,
+Maize,Chikkaballapur,Chikkaballapur,217,1959,2026-11-17,27,83,0,False,PROVISIONAL,23.0,False,False,Insufficient training history,39.0,210.26,246.15
+Maize,Mysuru,K.R. Nagar,213,2507,2026-11-17,27,87,0,False,PROVISIONAL,4.0,False,False,Insufficient training history,13.0,275.0,313.77
+Onion,Mysuru,Nanjangud,213,265,2020-12-23,2182,87,100,False,PROVISIONAL,1860.0,False,False,Insufficient training history,0.0,,
+Maize,Davanagere,Jagalur,208,2416,2026-11-20,24,92,0,False,PROVISIONAL,11.0,False,False,Insufficient training history,17.0,154.71,157.65
+Coconut,Mysuru,Bandipalya,205,2497,2026-11-19,25,95,0,False,PROVISIONAL,21.0,False,False,Insufficient training history,19.0,5789.47,4315.79
+Bengal Gram(Gram)(Whole),Vijayapura,Vijayapura,205,235,2026-11-22,22,95,130,False,PROVISIONAL,3.0,False,False,Insufficient training history,0.0,,
+Maize,Mysuru,Santhesargur,204,2496,2026-11-23,21,96,0,False,PROVISIONAL,18.0,False,False,Insufficient training history,13.0,129.54,135.15
+Onion,Kolar,Malur,202,2486,2026-10-27,48,98,0,False,PROVISIONAL,40.0,False,False,Insufficient training history,4.0,106.25,793.75
+Tomato,Mysuru,K.R. Nagar,202,2424,2026-09-04,101,98,0,False,PROVISIONAL,13.0,False,False,Insufficient training history,8.0,1343.5,1062.5
+Coconut,Bengaluru,Doddaballapur,201,1962,2026-05-04,224,99,0,False,PROVISIONAL,217.0,False,False,Insufficient training history,7.0,657.14,800.0
+Tomato,Kolar,Malur,198,2445,2026-09-11,94,102,0,False,PROVISIONAL,75.0,False,False,Insufficient training history,8.0,215.0,315.0
+Beans,Chikkaballapur,Bagepalli,181,218,2026-11-22,22,119,147,False,PROVISIONAL,22.0,False,False,Insufficient training history,0.0,,
+Beans,Mysuru,Nanjangud,180,2006,2026-05-16,212,120,0,False,PROVISIONAL,175.0,False,False,Insufficient training history,38.0,458.5,562.08
+Coconut,Mysuru,Hunsur,179,2515,2026-11-20,24,121,0,False,PROVISIONAL,4.0,False,False,Insufficient training history,11.0,7090.91,5454.55
+Coconut,Kolar,Bangarapet,175,1612,2026-10-29,46,125,0,False,PROVISIONAL,44.0,False,False,Insufficient training history,13.0,1261.54,1261.54
+Maize,Chikkaballapur,Gauribidanur,170,2491,2026-10-27,48,130,0,False,PROVISIONAL,13.0,False,False,Insufficient training history,3.0,16.67,76.67
+Coconut,Mysuru,Santhesargur,169,2492,2026-11-17,27,131,0,False,PROVISIONAL,23.0,False,False,Insufficient training history,20.0,150.0,1074.5
+Cotton,Vijayapura,Vijayapura,157,236,2026-11-23,21,143,129,False,PROVISIONAL,3.0,False,False,Insufficient training history,0.0,,
+Maize,Hubballi,Kundagol,155,2423,2026-11-19,25,145,0,False,PROVISIONAL,17.0,False,False,Insufficient training history,8.0,296.75,291.25
+Onion,Kolar,Kolar,154,1638,2024-06-27,900,146,0,False,PROVISIONAL,889.0,False,False,Insufficient training history,4.0,350.0,350.0
+Cotton,Belagavi,Savadatti,152,235,2026-11-23,21,148,130,False,PROVISIONAL,12.0,False,False,Insufficient training history,0.0,,
+Arecanut(Betelnut/Supari),Shivamogga,Sorabha,151,1385,2026-03-23,266,149,0,False,PROVISIONAL,221.0,False,False,Insufficient training history,2.0,3703.25,2006.5
+Onion,Belagavi,Belagavi,150,255,2026-12-12,2,150,110,False,PROVISIONAL,0.0,True,False,Insufficient training history,0.0,,
+Maize,Belagavi,Gokak,150,230,2026-11-17,27,150,135,False,PROVISIONAL,8.0,False,False,Insufficient training history,0.0,,
+Sweet Potato,Belagavi,Belagavi,147,255,2026-12-12,2,153,110,False,PROVISIONAL,0.0,True,False,Insufficient training history,0.0,,
+Tomato,Davanagere,Honnali,146,489,2021-07-06,1987,154,0,False,PROVISIONAL,846.0,False,False,Insufficient training history,32.0,75.31,78.44
+Coconut,Mysuru,K.R. Nagar,139,2511,2026-11-16,28,161,0,False,PROVISIONAL,4.0,False,False,Insufficient training history,7.0,10991.43,11418.29
+Arecanut(Betelnut/Supari),Shivamogga,Hosanagar,139,1652,2026-05-22,206,161,0,False,PROVISIONAL,29.0,False,False,Insufficient training history,3.0,2760.0,5158.0
+Maize,Belagavi,Ramdurg,127,256,2026-12-13,1,173,109,False,PROVISIONAL,0.0,True,False,Insufficient training history,0.0,,
+Maize,Hubballi,Annigeri,122,2494,2026-11-20,24,178,0,False,PROVISIONAL,3.0,False,False,Insufficient training history,12.0,268.08,254.25
+Maize,Chitradurga,Hiriyur,116,2501,2026-11-14,30,184,0,False,PROVISIONAL,4.0,False,False,Insufficient training history,21.0,145.71,169.52
+Maize,Belagavi,Sankeshwar,111,230,2026-11-17,27,189,135,False,PROVISIONAL,4.0,False,False,Insufficient training history,0.0,,
+Maize,Kolar,Bangarapet,108,2455,2026-09-30,75,192,0,False,PROVISIONAL,70.0,False,False,Insufficient training history,5.0,240.0,180.0
+Onion,Hubballi,Dharwad,106,146,2020-08-26,2301,194,219,False,PROVISIONAL,654.0,False,False,Insufficient training history,0.0,,
+Maize,Bengaluru,Doddaballapur,105,2510,2026-11-16,28,195,0,False,PROVISIONAL,28.0,False,False,Insufficient training history,16.0,277.5,163.12
+Maize,Belagavi,Savadatti,103,233,2026-11-20,24,197,132,False,PROVISIONAL,14.0,False,False,Insufficient training history,0.0,,
+Maize,Haveri,Byadagi,101,702,2026-11-22,22,199,0,False,PROVISIONAL,13.0,False,False,Insufficient training history,21.0,239.52,282.38
+Maize,Chitradurga,Hosadurga,101,2513,2026-11-19,25,199,0,False,PROVISIONAL,11.0,False,False,Insufficient training history,9.0,61.11,163.33
+Coconut,Bengaluru,Channapatna,99,1743,2025-09-25,445,201,0,False,PROVISIONAL,371.0,False,False,Insufficient training history,27.0,407.41,611.11
+Bengal Gram(Gram)(Whole),Vijayapura,Talikot,96,230,2026-11-17,27,204,135,False,PROVISIONAL,27.0,False,False,Insufficient training history,0.0,,
+Potato,Hubballi,Dharwad,96,146,2020-08-26,2301,204,219,False,PROVISIONAL,654.0,False,False,Insufficient training history,0.0,,
+Maize,Chikkaballapur,Chintamani,90,2466,2026-10-22,53,210,0,False,PROVISIONAL,7.0,False,False,Insufficient training history,2.0,75.0,75.0
+Cotton,Vijayapura,Talikot,86,255,2026-12-12,2,214,110,False,PROVISIONAL,2.0,True,False,Insufficient training history,0.0,,
+Maize,Belagavi,Kudchi,86,230,2026-11-18,26,214,135,False,PROVISIONAL,11.0,False,False,Insufficient training history,0.0,,
+Arecanut(Betelnut/Supari),Shivamogga,Shikaripura,73,1652,2026-05-25,203,227,0,False,PROVISIONAL,56.0,False,False,Insufficient training history,1.0,1425.0,2696.0
+Beans,Bengaluru,Hoskote,73,697,2026-05-25,203,227,0,False,PROVISIONAL,28.0,False,False,Insufficient training history,0.0,,
+Coconut,Chikkaballapur,Chintamani,72,1886,2026-04-23,235,228,0,False,PROVISIONAL,33.0,False,False,Insufficient training history,1.0,1000.0,1000.0
+Maize,Mysuru,T. Narasipura,68,2461,2026-11-15,29,232,0,False,PROVISIONAL,29.0,False,False,Insufficient training history,14.0,284.29,394.29
+Onion,Vijayapura,Vijayapura,68,229,2026-11-16,28,232,136,False,PROVISIONAL,4.0,False,False,Insufficient training history,0.0,,
+Beans,Mysuru,Santhesargur,67,1440,2025-01-18,695,233,0,False,PROVISIONAL,585.0,False,False,Insufficient training history,18.0,107.72,107.72
+Arecanut(Betelnut/Supari),Chitradurga,Hiriyur,65,2245,2026-12-12,2,235,0,False,PROVISIONAL,0.0,True,False,Insufficient training history,8.0,7337.75,3936.5
+Maize,Vijayapura,Talikot,64,252,2026-12-12,2,236,113,False,PROVISIONAL,2.0,True,False,Insufficient training history,0.0,,
+Beans,Mysuru,Hunsur,61,1490,2024-12-30,714,239,0,False,PROVISIONAL,101.0,False,False,Insufficient training history,0.0,,
+Tomato,Haveri,Haveri,59,2348,2026-09-05,100,241,0,False,PROVISIONAL,80.0,False,False,Insufficient training history,0.0,,
+Tomato,Belagavi,Belagavi,58,250,2026-12-12,2,242,115,False,PROVISIONAL,0.0,True,False,Insufficient training history,0.0,,
+Cotton,Hubballi,Kundagol,55,2415,2026-11-16,28,245,0,False,PROVISIONAL,20.0,False,False,Insufficient training history,0.0,,
+Maize,Chitradurga,Rampura,55,340,2026-11-17,27,245,25,False,PROVISIONAL,23.0,False,False,Insufficient training history,0.0,,
+Onion,Haveri,Haveri,54,2348,2026-09-05,100,246,0,False,PROVISIONAL,80.0,False,False,Insufficient training history,0.0,,
+Maize,Belagavi,Bailahongal,51,229,2026-11-16,28,249,136,False,PROVISIONAL,16.0,False,False,Insufficient training history,0.0,,
+Cotton,Belagavi,Bailahongal,47,235,2026-11-23,21,253,130,False,PROVISIONAL,12.0,False,False,Insufficient training history,0.0,,
+Cotton,Belagavi,Gokak,45,233,2026-11-20,24,255,132,False,PROVISIONAL,7.0,False,False,Insufficient training history,0.0,,
+Onion,Mysuru,K.R. Nagar,44,875,2026-02-18,299,256,0,False,PROVISIONAL,41.0,False,False,Insufficient training history,0.0,,
+Coconut,Mysuru,T. Narasipura,43,2360,2026-11-19,25,257,0,False,PROVISIONAL,25.0,False,False,Insufficient training history,0.0,,
+Arecanut(Betelnut/Supari),Haveri,Byadagi,40,682,2026-11-20,24,260,0,False,PROVISIONAL,13.0,False,False,Insufficient training history,0.0,,
+Dry Chillies,Haveri,Shiggaon,39,2454,2026-11-09,35,261,0,False,PROVISIONAL,29.0,False,False,Insufficient training history,0.0,,
+Coconut,Kolar,Malur,39,2107,2026-11-07,37,261,0,False,PROVISIONAL,30.0,False,False,Insufficient training history,0.0,,
+Maize,Belagavi,Athani,38,194,2026-11-16,28,262,171,False,PROVISIONAL,8.0,False,False,Insufficient training history,0.0,,
+Onion,Mysuru,Hunsur,37,2271,2026-11-13,31,263,0,False,PROVISIONAL,5.0,False,False,Insufficient training history,0.0,,
+Cauliflower,Chikkaballapur,Bagepalli,37,202,2026-05-27,201,263,163,False,PROVISIONAL,194.0,False,False,Insufficient training history,0.0,,
+Cotton,Vijayapura,Sindagi,35,204,2026-11-22,22,265,161,False,PROVISIONAL,3.0,False,False,Insufficient training history,0.0,,
+Maize,Kolar,Malur,33,2459,2026-10-31,44,267,0,False,PROVISIONAL,36.0,False,False,Insufficient training history,0.0,,
+Garlic,Mysuru,T. Narasipura,33,1923,2026-04-16,242,267,0,False,PROVISIONAL,234.0,False,False,Insufficient training history,0.0,,
+Cauliflower,Kolar,Malur,31,2452,2026-11-02,42,269,0,False,PROVISIONAL,35.0,False,False,Insufficient training history,0.0,,
+Cauliflower,Mysuru,Nanjangud,30,62,2021-01-14,2160,270,303,False,PROVISIONAL,1841.0,False,False,Insufficient training history,0.0,,
+Maize,Belagavi,Nandagada,30,59,2026-11-21,23,270,306,False,PROVISIONAL,19.0,False,False,Insufficient training history,0.0,,
+Onion,Bengaluru,Hoskote,29,153,2026-11-17,27,271,212,False,PROVISIONAL,4.0,False,False,Insufficient training history,0.0,,
+Garlic,Kolar,Kolar,28,984,2023-09-26,1175,272,0,False,PROVISIONAL,1164.0,False,False,Insufficient training history,0.0,,
+Cotton,Gadag,Ron,27,2373,2026-11-21,23,273,0,False,PROVISIONAL,19.0,False,False,Insufficient training history,0.0,,
+Maize,Kolar,Kolar,27,2273,2026-03-25,264,273,0,False,PROVISIONAL,256.0,False,False,Insufficient training history,0.0,,
+Cauliflower,Bengaluru,Hoskote,25,574,2026-05-13,215,275,0,False,PROVISIONAL,30.0,False,False,Insufficient training history,0.0,,
+Maize,Vijayapura,Indi,22,222,2026-11-21,23,278,143,False,PROVISIONAL,6.0,False,False,Insufficient training history,0.0,,
+Dry Chillies,Hubballi,Kundagol,21,2371,2026-10-15,60,279,0,False,PROVISIONAL,39.0,False,False,Insufficient training history,0.0,,
+Maize,Belagavi,Yaragatti,21,121,2026-11-15,29,279,244,False,PROVISIONAL,17.0,False,False,Insufficient training history,0.0,,
+Maize,Bengaluru,Hoskote,20,2386,2026-08-13,123,280,0,False,PROVISIONAL,17.0,False,False,Insufficient training history,0.0,,
+Garlic,Mysuru,Nanjangud,19,40,2020-12-22,2183,281,325,False,PROVISIONAL,1861.0,False,False,Insufficient training history,0.0,,
+Bengal Gram(Gram)(Whole),Vijayapura,Indi,17,111,2026-07-28,139,283,254,False,PROVISIONAL,36.0,False,False,Insufficient training history,0.0,,
+Bengal Gram(Gram)(Whole),Vijayapura,Sindagi,16,186,2026-10-08,67,284,179,False,PROVISIONAL,9.0,False,False,Insufficient training history,0.0,,
+Cauliflower,Mysuru,Hunsur,14,1302,2024-08-14,852,286,0,False,PROVISIONAL,121.0,False,False,Insufficient training history,0.0,,
+Maize,Kolar,Mulbagal,14,730,2023-03-31,1354,286,0,False,PROVISIONAL,1343.0,False,False,Insufficient training history,0.0,,
+Coconut,Kolar,Kolar,13,1804,2025-11-19,390,287,0,False,PROVISIONAL,379.0,False,False,Insufficient training history,0.0,,
+Maize,Belagavi,Nippani,13,127,2026-08-28,108,287,238,False,PROVISIONAL,15.0,False,False,Insufficient training history,0.0,,
+Coconut,Mysuru,Nanjangud,12,1691,2025-01-13,700,288,0,False,PROVISIONAL,590.0,False,False,Insufficient training history,0.0,,
+Maize,Shivamogga,Thirthahalli,12,141,2026-10-27,48,288,224,False,PROVISIONAL,6.0,False,False,Insufficient training history,0.0,,
+Arecanut(Betelnut/Supari),Haveri,Hangal,11,2484,2026-11-12,32,289,0,False,PROVISIONAL,27.0,False,False,Insufficient training history,0.0,,
+Cauliflower,Mysuru,Santhesargur,11,1310,2024-08-06,860,289,0,False,PROVISIONAL,727.0,False,False,Insufficient training history,0.0,,
+Arecanut(Betelnut/Supari),Chitradurga,Hosadurga,11,204,2026-10-29,46,289,161,False,PROVISIONAL,20.0,False,False,Insufficient training history,0.0,,
+Cotton,Belagavi,Ramdurg,11,144,2026-12-13,1,289,221,False,PROVISIONAL,0.0,True,False,Insufficient training history,0.0,,
+Onion,Shivamogga,Bhadravathi,8,982,2022-09-14,1552,292,0,False,PROVISIONAL,439.0,False,False,Insufficient training history,0.0,,
+Cotton,Vijayapura,Indi,8,37,2026-11-21,23,292,328,False,PROVISIONAL,6.0,False,False,Insufficient training history,0.0,,
+Dry Chillies,Haveri,Savanur,7,2349,2026-08-29,107,293,0,False,PROVISIONAL,72.0,False,False,Insufficient training history,0.0,,
+Maize,Mysuru,Nanjangud,7,435,2024-12-07,737,293,0,False,PROVISIONAL,621.0,False,False,Insufficient training history,0.0,,
+Garlic,Mysuru,Hunsur,6,403,2022-01-14,1795,294,0,False,PROVISIONAL,256.0,False,False,Insufficient training history,0.0,,
+Coconut,Mysuru,Periyapatna,4,274,2026-06-20,177,296,91,False,PROVISIONAL,25.0,False,False,Insufficient training history,0.0,,
+Coconut,Bengaluru,Kanakapura,4,47,2020-12-29,2176,296,318,False,PROVISIONAL,2165.0,False,False,Insufficient training history,0.0,,
+Maize,Bengaluru,Ramanagara,4,43,2024-12-05,739,296,322,False,PROVISIONAL,414.0,False,False,Insufficient training history,0.0,,
+Onion,Chikkaballapur,Bagepalli,4,15,2025-11-27,382,296,350,False,PROVISIONAL,371.0,False,False,Insufficient training history,0.0,,
+Cotton,Belagavi,Sankeshwar,3,52,2026-11-24,20,297,313,False,PROVISIONAL,3.0,False,False,Insufficient training history,0.0,,
+Maize,Shivamogga,Hosanagar,3,51,2020-03-09,2471,297,314,False,PROVISIONAL,352.0,False,False,Insufficient training history,0.0,,
+Arecanut(Betelnut/Supari),Chitradurga,Challakere,3,31,2026-05-03,225,297,334,False,PROVISIONAL,218.0,False,False,Insufficient training history,0.0,,
+Dry Chillies,Haveri,Ranebennur,2,225,2026-11-12,32,298,140,False,PROVISIONAL,32.0,False,False,Insufficient training history,0.0,,
+Arecanut(Betelnut/Supari),Haveri,Ranebennur,2,157,2020-06-29,2359,298,208,False,PROVISIONAL,2348.0,False,False,Insufficient training history,0.0,,
+Maize,Kolar,Srinivasapur,2,21,2026-03-27,262,298,344,False,PROVISIONAL,254.0,False,False,Insufficient training history,0.0,,
+Garlic,Chikkaballapur,Gauribidanur,2,16,2021-07-15,1978,298,349,False,PROVISIONAL,563.0,False,False,Insufficient training history,0.0,,
+Cauliflower,Mysuru,T. Narasipura,2,14,2022-06-07,1651,298,351,False,PROVISIONAL,1640.0,False,False,Insufficient training history,0.0,,
+Cotton,Belagavi,Kudchi,2,1,2026-10-13,62,298,364,False,PROVISIONAL,26.0,False,False,Insufficient training history,0.0,,
+Beans,Vijayanagara,Hospet,1,0,2026-12-13,1,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Hospet',,,
+Bengal Gram(Gram)(Whole),Vijayanagara,Hospet,1,0,2026-12-13,1,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Hospet',,,
+Maize,Koppal,Kustagi,1,0,2026-12-13,1,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Kustagi',,,
+Arecanut(Betelnut/Supari),Chamarajanagar,Chamarajanagar,1,0,2026-12-12,2,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Chamarajanagar',,,
+Arecanut(Betelnut/Supari),Udupi,Kundapura,1,0,2026-12-12,2,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Kundapura',,,
+Beans,Belagavi,Belagavi,1,0,2026-12-12,2,299,365,False,PROVISIONAL,0.0,True,False,Insufficient training history,0.0,,
+Beans,Chamarajanagar,Chamarajanagar,1,0,2026-12-12,2,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Chamarajanagar',,,
+Bengal Gram(Gram)(Whole),Bidar,Bidar,1,0,2026-12-12,2,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Bidar',,,
+Bengal Gram(Gram)(Whole),Hubballi,Amaragol,1,0,2026-12-12,2,299,365,False,PROVISIONAL,1.0,True,False,Insufficient training history,0.0,,
+Bengal Gram(Gram)(Whole),Raichur,Raichur,1,0,2026-12-12,2,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Raichur',,,
+Cauliflower,Belagavi,Belagavi,1,0,2026-12-12,2,299,365,False,PROVISIONAL,0.0,True,False,Insufficient training history,0.0,,
+Coconut,Chamarajanagar,Chamarajanagar,1,0,2026-12-12,2,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Chamarajanagar',,,
+Coconut,Udupi,Kundapura,1,0,2026-12-12,2,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Kundapura',,,
+Cotton,Raichur,Raichur,1,0,2026-12-12,2,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Raichur',,,
+Dry Chillies,Gadag,Gadag,1,0,2026-12-12,2,299,365,False,PROVISIONAL,2.0,True,False,Insufficient training history,0.0,,
+Maize,Bagalkot,Bagalkot,1,0,2026-12-12,2,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Bagalkot',,,
+Potato,Belagavi,Belagavi,1,0,2026-12-12,2,299,365,False,PROVISIONAL,0.0,True,False,Insufficient training history,0.0,,
+Potato,Haveri,Ranebennur,1,0,2026-12-12,2,299,365,False,PROVISIONAL,2.0,True,False,Insufficient training history,0.0,,
+Tomato,Chamarajanagar,Chamarajanagar,1,0,2026-12-12,2,299,365,False,Unavailable,,False,False,Missing or ambiguous calendar for 'Chamarajanagar',,,
+Arecanut(Betelnut/Supari),Chitradurga,Rampura,1,0,2026-09-16,89,299,365,False,PROVISIONAL,72.0,False,False,Insufficient training history,0.0,,
+Onion,Belagavi,Gokak,1,0,2026-08-04,132,299,365,False,PROVISIONAL,36.0,False,False,Insufficient training history,0.0,,
+Arecanut(Betelnut/Supari),Haveri,Haveri,1,0,2026-05-05,223,299,365,False,PROVISIONAL,185.0,False,False,Insufficient training history,0.0,,
+Maize,Vijayapura,Sindagi,1,0,2026-04-09,249,299,365,False,PROVISIONAL,35.0,False,False,Insufficient training history,0.0,,
+Cauliflower,Mysuru,K.R. Nagar,1,0,2024-06-10,917,299,365,False,PROVISIONAL,129.0,False,False,Insufficient training history,0.0,,
+Beans,Mysuru,K.R. Nagar,1,0,2024-02-13,1035,299,365,False,PROVISIONAL,146.0,False,False,Insufficient training history,0.0,,
+Dry Chillies,Hubballi,Annigeri,1,0,2022-01-20,1789,299,365,False,PROVISIONAL,254.0,False,False,Insufficient training history,0.0,,
+Beans,Bengaluru,Channapatna,1,0,2020-12-02,2203,299,365,False,PROVISIONAL,1878.0,False,False,Insufficient training history,0.0,,
+Onion,Kolar,Mulbagal,1,0,2020-10-30,2236,299,365,False,PROVISIONAL,2225.0,False,False,Insufficient training history,0.0,,
+Onion,Kolar,Srinivasapur,1,0,2020-07-02,2356,299,365,False,PROVISIONAL,2345.0,False,False,Insufficient training history,0.0,,
+Onion,Bengaluru,Channapatna,1,0,2020-04-21,2428,299,365,False,PROVISIONAL,2071.0,False,False,Insufficient training history,0.0,,

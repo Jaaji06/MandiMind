@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Cotton,Annigeri,1,2026-12-18,9458.0,Naive,9458.0,2026-11-23,1,True,2026-12-14,21,3,3,PROVISIONAL,AFTER_TODAY,STALE
+Cotton,Annigeri,2,2026-12-25,9458.0,Naive,9458.0,2026-11-23,1,True,2026-12-14,21,3,3,PROVISIONAL,AFTER_TODAY,STALE
+Cotton,Annigeri,3,2027-01-01,9458.0,Naive,9458.0,2026-11-23,1,True,2026-12-14,21,3,3,PROVISIONAL,AFTER_TODAY,STALE
+Cotton,Annigeri,4,2027-01-08,9458.0,Naive,9458.0,2026-11-23,1,True,2026-12-14,21,3,3,PROVISIONAL,AFTER_TODAY,STALE
+Cotton,Annigeri,5,2027-01-22,9458.0,Naive,9458.0,2026-11-23,1,True,2026-12-14,21,3,3,PROVISIONAL,AFTER_TODAY,STALE
+Cotton,Annigeri,6,2027-01-29,9458.0,Naive,9458.0,2026-11-23,1,True,2026-12-14,21,3,3,PROVISIONAL,AFTER_TODAY,STALE
+Cotton,Annigeri,7,2027-02-05,9458.0,Naive,9458.0,2026-11-23,1,True,2026-12-14,21,3,3,PROVISIONAL,AFTER_TODAY,STALE

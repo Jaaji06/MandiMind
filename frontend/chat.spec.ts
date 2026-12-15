@@ -1,0 +1,24 @@
+import {test,expect} from "@playwright/test";
+test("floating assistant follows tabs and preserves a draft in this result",async({page})=>{
+ await page.goto("/#/demo");
+ await page.getByText(/Lower-risk alternative/).click();
+ const launcher=page.locator(".mm-launch"), panel=page.locator("#mm-panel");
+ await expect(launcher).toBeVisible({timeout:20000});
+ await expect(panel).toBeHidden();
+ await page.getByRole("button",{name:"Risk",exact:true}).click();
+ await launcher.click();
+ const input=panel.getByRole("textbox");
+ await input.fill("Why should I wait?");
+ await input.press("Enter");
+ await expect(panel.getByRole("log")).toContainText("₹");
+ await input.fill("Transport cost?");
+ await page.keyboard.press("Escape");
+ await expect(panel).toBeHidden();
+ await page.setViewportSize({width:375,height:812});
+ await launcher.click();
+ await expect(input).toHaveValue("Transport cost?");
+ await expect(panel.locator(".mine")).toHaveText("Why should I wait?");
+ await panel.getByRole("button",{name:"Clear chat"}).click();
+ await expect(input).toHaveValue("");
+ await expect(panel.locator(".mine")).toHaveCount(0);
+});

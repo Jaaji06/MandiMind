@@ -1,0 +1,95 @@
+{
+    "status": "SUCCESS",
+    "agent": "Risk Assessment Agent",
+    "commodity": "Maize",
+    "market": "Bandipalya",
+    "generated_on": "2026-12-14",
+    "observation_count": 774,
+    "price_risk": "HIGH",
+    "data_risk": "HIGH",
+    "forecast_risk": "BASELINE_ONLY",
+    "overall_risk": "HIGH",
+    "volatility": {
+        "mean_price": 2503.32,
+        "standard_deviation": 704.23,
+        "coefficient_of_variation": 0.2813,
+        "p90_daily_absolute_log_return": 0.584,
+        "volatility_level": "HIGH",
+        "observations_used": 60
+    },
+    "historical_volatility": {
+        "mean_price": 1856.09,
+        "standard_deviation": 517.64,
+        "coefficient_of_variation": 0.2789,
+        "p90_daily_absolute_log_return": 0.1786,
+        "volatility_level": "HIGH"
+    },
+    "risk_policy": "max_60",
+    "trend": {
+        "trend": "INCREASING",
+        "recent_median_price": 3175.0,
+        "previous_median_price": 2114.5,
+        "percentage_change": 50.15
+    },
+    "data_reliability": {
+        "latest_observation_date": "2026-11-22",
+        "data_staleness_days": 22,
+        "expected_trade_sessions_since_latest": 19,
+        "maximum_observation_gap_days": 251,
+        "maximum_expected_trade_session_gap": 214,
+        "one_day_interval_percentage": 50.32,
+        "complete_trade_session_interval_percentage": 59.51,
+        "unchanged_price_percentage": 3.1,
+        "longest_repeated_price_run": 4,
+        "maximum_absolute_price_change_percentage": 168.6,
+        "price_changes_over_100_percent": 7,
+        "calendar_status": "PROVISIONAL",
+        "reliability_level": "POOR",
+        "warning_flags": [
+            "Several expected selling sessions have passed without new data.",
+            "Long gaps exist across expected mandi selling sessions."
+        ]
+    },
+    "forecast_reliability": {
+        "status": "AVAILABLE",
+        "evaluation_file": "multi_series_holdout_predictions.csv",
+        "evaluated_model": "Naive",
+        "evaluated_metrics": {
+            "observations": 155,
+            "mae": 453.2194,
+            "rmse": 640.5823,
+            "mape": 21.6155
+        },
+        "holdout_observations": 155,
+        "model_metrics": {
+            "XGBoost": {
+                "observations": 155,
+                "mae": 498.2159,
+                "rmse": 639.9145,
+                "mape": 23.5167
+            },
+            "Naive": {
+                "observations": 155,
+                "mae": 453.2194,
+                "rmse": 640.5823,
+                "mape": 21.6155
+            }
+        },
+        "best_model_by_mae": "Naive",
+        "best_model_mae": 453.2194,
+        "best_model_rmse": 640.5823,
+        "best_model_mape": 21.6155,
+        "naive_baseline_model": "Naive",
+        "mae_improvement_over_naive_percentage": null,
+        "reliability_level": "BASELINE_ONLY",
+        "interpretation": "The deployed model is the Naive baseline."
+    },
+    "warning_flags": [
+        "Several expected selling sessions have passed without new data.",
+        "Long gaps exist across expected mandi selling sessions.",
+        "Mandi operating calendar is provisional; session-based freshness and gap metrics are estimates.",
+        "The deployed model is the Naive baseline.",
+        "Poor data reliability reduces confidence in the assessment."
+    ],
+    "disclaimer": "This is a rule-based decision-support assessment, not a guarantee of future market prices. Holdout metrics describe historical test performance and do not guarantee future forecast accuracy. Price units and the provisional mandi operating calendar must be independently verified. Session-based data quality metrics are estimates until the calendar is confirmed."
+}

@@ -1,0 +1,50 @@
+{
+    "commodity": "Maize",
+    "market": "Bangalore",
+    "observations": 1141,
+    "start_date": "2020-01-02 00:00:00",
+    "end_date": "2026-05-27 00:00:00",
+    "selected_model": "XGBoost",
+    "development_cv": {
+        "XGBoost_Development_MAE": 97.48728027343749,
+        "Naive_Development_MAE": 143.33333333333334,
+        "Selected_Model": "XGBoost"
+    },
+    "holdout_xgboost": {
+        "MAE": 188.09663277838428,
+        "RMSE": 390.9372653666125,
+        "MAPE": 6.551564039655922
+    },
+    "holdout_naive": {
+        "MAE": 152.7292576419214,
+        "RMSE": 320.63749954354546,
+        "MAPE": 5.55874570607685
+    },
+    "xgboost_parameters": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "objective": "reg:squarederror",
+        "random_state": 42,
+        "n_jobs": -1,
+        "verbosity": 0
+    },
+    "feature_names": [
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_7",
+        "lag_14",
+        "rolling_mean_7",
+        "rolling_mean_14",
+        "rolling_std_7",
+        "rolling_std_14",
+        "pct_change_1",
+        "pct_change_7",
+        "day_of_week",
+        "month"
+    ],
+    "model_file": "C:\\Users\\User\\Desktop\\MandiMind\\agents\\price_forecasting\\models\\multi_series\\maize__bangalore.joblib"
+}

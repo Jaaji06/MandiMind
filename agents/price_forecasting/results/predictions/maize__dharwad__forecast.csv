@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Maize,Dharwad,1,2026-12-15,2818.43,XGBoost,2500.0,2026-11-20,2,True,2026-12-14,24,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Dharwad,2,2026-12-19,2627.85,XGBoost,2500.0,2026-11-20,2,True,2026-12-14,24,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Dharwad,3,2026-12-22,2525.9,XGBoost,2500.0,2026-11-20,2,True,2026-12-14,24,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Dharwad,4,2026-12-26,2600.82,XGBoost,2500.0,2026-11-20,2,True,2026-12-14,24,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Dharwad,5,2026-12-29,2744.51,XGBoost,2500.0,2026-11-20,2,True,2026-12-14,24,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Dharwad,6,2027-01-02,2677.81,XGBoost,2500.0,2026-11-20,2,True,2026-12-14,24,7,7,PROVISIONAL,AFTER_TODAY,STALE
+Maize,Dharwad,7,2027-01-05,2764.29,XGBoost,2500.0,2026-11-20,2,True,2026-12-14,24,7,7,PROVISIONAL,AFTER_TODAY,STALE

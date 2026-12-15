@@ -1,0 +1,17 @@
+Crop,Market,Naive,Original,Expanded,Best MAE,Gain percent
+Beans,Bangarapet,778.571,625.403,727.99,Original,-16.403
+Beans,Gauribidanur,367.857,351.053,347.602,Expanded,0.983
+Bengal Gram(Gram)(Whole),Laxmeshwar,724.75,595.295,585.554,Expanded,1.636
+Cauliflower,Kolar,183.929,229.031,223.135,Naive,2.574
+Garlic,Bandipalya,1573.125,1790.648,1574.135,Naive,12.091
+Maize,Amaragol,242.482,366.249,395.88,Naive,-8.09
+Maize,Dharwad,213.821,226.045,250.242,Naive,-10.705
+Maize,Harihara,199.375,226.845,225.361,Naive,0.654
+Maize,Haveri,104.223,115.455,121.863,Naive,-5.55
+Maize,Kalaghatagi,72.714,121.075,94.46,Naive,21.982
+Onion,Chintamani,242.857,353.856,480.748,Naive,-35.86
+Onion,Davangere,251.786,302.276,302.814,Naive,-0.178
+Onion,Shivamogga,400.893,484.104,487.506,Naive,-0.703
+Onion,T. Narasipura,1223.214,1414.218,1408.231,Naive,0.423
+Tomato,Channapatna,680.357,565.741,611.711,Original,-8.126
+Tomato,Chikkaballapur,159.5,201.624,187.303,Naive,7.103

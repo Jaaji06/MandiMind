@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Cauliflower,Bandipalya,1,2026-05-27,2200.0,Naive,2200.0,2026-05-26,1,True,2026-12-14,202,167,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Cauliflower,Bandipalya,2,2026-05-28,2200.0,Naive,2200.0,2026-05-26,1,True,2026-12-14,202,167,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Cauliflower,Bandipalya,3,2026-05-29,2200.0,Naive,2200.0,2026-05-26,1,True,2026-12-14,202,167,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Cauliflower,Bandipalya,4,2026-05-30,2200.0,Naive,2200.0,2026-05-26,1,True,2026-12-14,202,167,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Cauliflower,Bandipalya,5,2026-06-01,2200.0,Naive,2200.0,2026-05-26,1,True,2026-12-14,202,167,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Cauliflower,Bandipalya,6,2026-06-02,2200.0,Naive,2200.0,2026-05-26,1,True,2026-12-14,202,167,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Cauliflower,Bandipalya,7,2026-06-03,2200.0,Naive,2200.0,2026-05-26,1,True,2026-12-14,202,167,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE

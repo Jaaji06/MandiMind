@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Garlic,Chikkaballapur,1,2026-05-25,8500.0,Naive,8500.0,2026-05-24,4,True,2026-12-14,204,168,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Garlic,Chikkaballapur,2,2026-05-26,8500.0,Naive,8500.0,2026-05-24,4,True,2026-12-14,204,168,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Garlic,Chikkaballapur,3,2026-05-27,8500.0,Naive,8500.0,2026-05-24,4,True,2026-12-14,204,168,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Garlic,Chikkaballapur,4,2026-05-29,8500.0,Naive,8500.0,2026-05-24,4,True,2026-12-14,204,168,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Garlic,Chikkaballapur,5,2026-05-30,8500.0,Naive,8500.0,2026-05-24,4,True,2026-12-14,204,168,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Garlic,Chikkaballapur,6,2026-05-31,8500.0,Naive,8500.0,2026-05-24,4,True,2026-12-14,204,168,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE
+Garlic,Chikkaballapur,7,2026-06-01,8500.0,Naive,8500.0,2026-05-24,4,True,2026-12-14,204,168,0,PROVISIONAL,AFTER_LAST_OBSERVATION,STALE

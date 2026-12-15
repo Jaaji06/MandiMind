@@ -1,0 +1,75 @@
+﻿District,Market,Status,Enabled,Listed,Missing_listing,Count_mismatch,Weekday_mismatch
+Belagavi,Athani APMC,provisional,mon tue wed thu sat sun,"Tue,Sun",False,True,True
+Belagavi,Bailahongal APMC,provisional,mon tue thu sat,"Mon,Tue,Thu,Sat",False,False,False
+Belagavi,Belagavi APMC,provisional,mon tue wed thu fri sat,"Wed,Sat",False,True,True
+Belagavi,Gokak APMC,provisional,mon tue wed thu fri sat,"Mon,Fri",False,True,True
+Belagavi,Kudchi APMC,provisional,mon tue wed thu fri sat,"Mon,Wed,Fri",False,True,True
+Belagavi,Nandagada APMC,provisional,mon tue wed thu fri sat,Not Available,True,,
+Belagavi,Nippani APMC,provisional,mon tue wed thu fri sat,Thu,False,True,True
+Belagavi,Ramdurg APMC,provisional,mon wed thu fri sat sun,Sun,False,True,True
+Belagavi,Sankeshwar APMC,provisional,mon tue wed thu fri sat,Fri,False,True,True
+Belagavi,Savadatti APMC,provisional,mon tue wed thu fri sat,"Mon,Thu,Fri,Sat",False,True,True
+Belagavi,Yaragatti APMC,provisional,mon tue wed thu fri sat,"Mon,Thu,Fri,Sat",False,True,True
+Bengaluru,Binny Mill (F&V) Bengaluru APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Bengaluru,Channapatna APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Bengaluru,Doddaballapur APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Bengaluru,Hoskote APMC,provisional,mon tue wed thu fri sat,Sun,False,True,True
+Bengaluru,Kanakapura APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Bengaluru,Ramanagara APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu",False,True,True
+Bengaluru,Yeshwanthpur APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Chikkaballapur,Bagepalli APMC,provisional,mon tue wed fri sat sun,Daily,False,True,True
+Chikkaballapur,Chikkaballapur APMC,provisional,mon tue wed fri sat sun,"Mon,Tue,Wed,Fri,Sat,Sun",False,False,False
+Chikkaballapur,Chintamani APMC,provisional,mon tue wed thu fri sat,Sun,False,True,True
+Chikkaballapur,Gauribidanur APMC,provisional,mon tue wed thu fri sat,"Wed,Sun",False,True,True
+Chitradurga,Challakere APMC,provisional,mon tue wed fri sat sun,Daily,False,True,True
+Chitradurga,Chitradurga APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Chitradurga,Hiriyur APMC,provisional,mon wed thu fri sat sun,Sat,False,True,True
+Chitradurga,Holalkere APMC,provisional,mon tue wed thu fri sat,"Mon,Wed",False,True,True
+Chitradurga,Hosadurga APMC,provisional,mon tue wed thu fri sat,"Mon,Wed,Fri",False,True,True
+Chitradurga,Rampura APMC,provisional,mon tue wed thu fri sat,Not Available,True,,
+Davanagere,Channagiri APMC,provisional,mon tue wed thu fri sat,"Wed,Sat",False,True,True
+Davanagere,Davangere APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Davanagere,Harappanahalli APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Davanagere,Harihara APMC,provisional,mon tue wed thu fri sat,Mon,False,True,True
+Davanagere,Honnali APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed",False,True,True
+Davanagere,Jagalur APMC,provisional,mon tue wed thu fri sat,"Mon,Wed,Sat",False,True,True
+Gadag,Gadag APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Gadag,Laxmeshwar APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Gadag,Mundargi APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Gadag,Nargund APMC,provisional,mon tue wed thu fri sat,"Mon,Thu",False,True,True
+Gadag,Ron APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Haveri,Byadagi APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Thu,Fri",False,True,True
+Haveri,Hangal APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Haveri,Haveri APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Haveri,Hirekerur APMC,provisional,mon tue wed thu fri sat,"Mon,Wed,Fri",False,True,True
+Haveri,Ranebennur APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Haveri,Savanur APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Sat",False,True,True
+Haveri,Shiggaon APMC,provisional,mon tue wed thu fri sun,"Mon,Tue,Wed,Thu,Fri,Sun",False,False,False
+Hubballi,Amaragol APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Hubballi,Annigeri APMC,provisional,mon tue wed thu fri sat,Fri,False,True,True
+Hubballi,Dharwad APMC,provisional,mon tue wed thu fri sat,"Tue,Sat",False,True,True
+Hubballi,Kalaghatagi APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Hubballi,Kundagol APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri",False,True,True
+Kolar,Bangarapet APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Kolar,Kolar APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Kolar,Malur APMC,provisional,mon tue wed thu fri sat,Not Available,True,,
+Kolar,Mulbagal APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Kolar,Srinivasapur APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Mysuru,Bandipalya APMC,provisional,mon tue wed thu fri sat,"Mon,Tue,Wed,Thu,Fri,Sat",False,False,False
+Mysuru,Hunsur APMC,provisional,mon tue wed thu fri sat,Sun,False,True,True
+Mysuru,K.R. Nagar APMC,provisional,mon tue wed thu fri sat,Fri,False,True,True
+Mysuru,Nanjangud APMC,provisional,mon tue wed thu fri sat,Not Available,True,,
+Mysuru,Periyapatna APMC,provisional,mon tue wed thu fri sat,Sun,False,True,True
+Mysuru,Santhesargur APMC,provisional,mon tue wed thu fri sat,Not Available,True,,
+Mysuru,T. Narasipura APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Shivamogga,Bhadravathi APMC,provisional,mon tue wed thu fri sat,"Tue,Fri",False,True,True
+Shivamogga,Hosanagar APMC,provisional,mon tue wed thu fri sat,Sat,False,True,True
+Shivamogga,Sagar APMC,provisional,mon tue wed thu fri sat,"Mon,Thu",False,True,True
+Shivamogga,Shikaripura APMC,provisional,mon tue wed thu fri sat,"Sat,Sun",False,True,True
+Shivamogga,Shivamogga APMC,provisional,mon tue wed thu fri sat,"Mon,Fri",False,True,True
+Shivamogga,Sorabha APMC,provisional,mon tue wed thu fri sat,Not Available,True,,
+Shivamogga,Thirthahalli APMC,provisional,mon tue wed thu fri sat,Sun,False,True,True
+Vijayapura,Indi APMC,provisional,mon tue wed thu fri sat,"Tue,Sat",False,True,True
+Vijayapura,Sindagi APMC,provisional,mon tue wed thu fri sat,Sun,False,True,True
+Vijayapura,Talikot APMC,provisional,mon tue wed thu fri sat,Daily,False,True,True
+Vijayapura,Vijayapura APMC,provisional,mon tue wed thu fri sat,Sun,False,True,True

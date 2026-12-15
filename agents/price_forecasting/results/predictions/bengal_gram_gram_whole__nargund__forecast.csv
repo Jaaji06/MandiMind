@@ -1,0 +1,8 @@
+Commodity,Market,Forecast_Step,Estimated_Date,Predicted_Modal_Price,Selected_Model,Last_Observed_Price,Latest_Historical_Date,Median_Observation_Interval_Days,Date_Is_Estimated,Forecast_Generated_On,Data_Staleness_Days,Expected_Trade_Sessions_Since_Last_Observation,Forecast_Bridged_Sessions,Calendar_Status,Forecast_Date_Basis,Data_Status
+Bengal Gram(Gram)(Whole),Nargund,1,2026-12-17,7000.0,Naive,7000.0,2026-11-18,1,True,2026-12-14,26,8,8,PROVISIONAL,AFTER_TODAY,STALE
+Bengal Gram(Gram)(Whole),Nargund,2,2026-12-21,7000.0,Naive,7000.0,2026-11-18,1,True,2026-12-14,26,8,8,PROVISIONAL,AFTER_TODAY,STALE
+Bengal Gram(Gram)(Whole),Nargund,3,2026-12-24,7000.0,Naive,7000.0,2026-11-18,1,True,2026-12-14,26,8,8,PROVISIONAL,AFTER_TODAY,STALE
+Bengal Gram(Gram)(Whole),Nargund,4,2026-12-28,7000.0,Naive,7000.0,2026-11-18,1,True,2026-12-14,26,8,8,PROVISIONAL,AFTER_TODAY,STALE
+Bengal Gram(Gram)(Whole),Nargund,5,2026-12-31,7000.0,Naive,7000.0,2026-11-18,1,True,2026-12-14,26,8,8,PROVISIONAL,AFTER_TODAY,STALE
+Bengal Gram(Gram)(Whole),Nargund,6,2027-01-04,7000.0,Naive,7000.0,2026-11-18,1,True,2026-12-14,26,8,8,PROVISIONAL,AFTER_TODAY,STALE
+Bengal Gram(Gram)(Whole),Nargund,7,2027-01-07,7000.0,Naive,7000.0,2026-11-18,1,True,2026-12-14,26,8,8,PROVISIONAL,AFTER_TODAY,STALE
