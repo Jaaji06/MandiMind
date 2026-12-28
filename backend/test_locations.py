@@ -42,8 +42,8 @@ class Location(TestCase):
         for e in [httpx.ReadTimeout("timeout"), httpx.ConnectError("offline")]:
             geo.next_request = 0
             with patch("httpx.get", side_effect=e):
-                self.assertEqual(client.get(url).status_code, 503)
-                self.assertEqual(client.get(url).status_code, 429)
+                self.assertEqual(client.get(url.replace("Bidadi", "MissingTestTown")).status_code, 503)
+                self.assertEqual(client.get(url.replace("Bidadi", "MissingTestTown")).status_code, 429)
         self.assertEqual(client.get(url[:-5]).status_code, 422)
 
     def test_markets(self):
@@ -94,3 +94,26 @@ class Location(TestCase):
         self.assertNotIn("fixture", data.text)
         self.assertEqual(data.json()[0]["name"], "Bidadi")
         self.assertEqual(get.call_args.kwargs["params"]["filter"], "countrycode:in")
+
+    @patch.dict(os.environ, GEOCODING_PROVIDER="photon")
+    @patch("httpx.get")
+    def test_local_towns(self, get):
+        get.return_value.raise_for_status.return_value.json.return_value = {"features": []}
+        for d, q, expected in [
+            ("Shivamogga", "Bhadravathi", "Bhadravathi"),
+            ("Davanagere", "Channagiri", "Channagiri"),
+            ("Chikkaballapur", "Gowribidanur", "Gauribidanur"),
+            ("Shivamogga", "ಭದ್ರಾವತಿ", "Bhadravathi"),
+            ("Davanagere", "ಚನ್ನಗಿರಿ", "Channagiri"),
+            ("Chikkaballapur", "ಗೌರಿಬಿದನೂರು", "Gauribidanur"),
+        ]:
+            geo.next_request = 0
+            rows = geo.search(q, d)
+            self.assertEqual(rows[0]["name"], expected)
+            self.assertEqual(geo.resolve(rows[0]["id"], d), rows[0])
+            with self.assertRaises(geo.HTTPException):
+                geo.resolve(rows[0]["id"], "Mysuru")
+        geo.next_request = 0
+        get.side_effect = httpx.ReadTimeout("offline")
+        self.assertEqual(geo.search("Bhadravati", "Shivamogga")[0]["name"], "Bhadravathi")
+        self.assertEqual(geo.search("Chan", "Davanagere")[0]["district"], "Davanagere")

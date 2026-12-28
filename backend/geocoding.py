@@ -5,6 +5,8 @@ from hashlib import sha256
 from threading import Lock
 from time import monotonic
 from urllib.parse import urlencode, quote
+from functools import lru_cache
+from pathlib import Path
 import os
 import re
 import httpx
@@ -115,6 +117,67 @@ def parse(features, district):
     return sorted(items.values(), key=lambda x: not x["district"])[:6]
 
 
+# GeoNames town centres are suggestions only. Never substitute a mandi for a farm.
+SPELLINGS = {
+    "bhadravathi": "bhadravati", "ಭದ್ರಾವತಿ": "bhadravati",
+    "channagiri": "channagiri", "ಚನ್ನಗಿರಿ": "channagiri",
+    "gowribidanur": "gauribidanur", "gowribidanuru": "gauribidanur",
+    "gauribidanuru": "gauribidanur", "ಗೌರಿಬಿದನೂರು": "gauribidanur",
+    "davangere": "davanagere", "shimoga": "shivamogga",
+    "bangalore": "bengaluru", "mysore": "mysuru", "hubli": "hubballi",
+}
+
+
+def place_key(text):
+    raw = re.sub(r"[ .'-]", "", text.casefold())
+    return SPELLINGS.get(raw, raw)
+
+
+@lru_cache(maxsize=1)
+def local_index():
+    path = Path(__file__).resolve().parents[1] / "market_intelligence/data/karnataka_places.tsv"
+    index = {}
+    with path.open(encoding="utf-8") as file:
+        for line in file:
+            if line.startswith("#"):
+                continue
+            district, name, lat, lon, pop = line.strip().split("\t")
+            if inside(float(lat), float(lon)):
+                index.setdefault(district, []).append((place_key(name), -int(pop), name, lat, lon))
+    return index
+
+
+def nearby_names(q, district):
+    key = place_key(q)
+    if len(key) < 3:
+        return []
+    try:
+        places = local_index().get(district, ())
+    except (OSError, ValueError):
+        return []
+    matches = sorted((k != key, pop, name, lat, lon)
+                     for k, pop, name, lat, lon in places if k.startswith(key))
+    result = []
+    for _, _, name, lat, lon in matches[:6]:
+        if name == "Bhadravati":
+            name = "Bhadravathi"
+        label = f"{name}, {district}, Karnataka ({lat}, {lon}) · GeoNames"
+        result.append(dict(id=sha256(label.encode()).hexdigest(), name=name,
+                           display_name=label, district=district, state="Karnataka",
+                           country="India", latitude=float(lat), longitude=float(lon)))
+    return result
+
+
+def remember(key, rows):
+    if rows:
+        with lock:
+            cache[key] = (monotonic() + int(os.getenv("GEOCODING_CACHE_TTL_SECONDS", "900")), rows)
+            cache.move_to_end(key)
+            if len(cache) > 256:
+                cache.popitem(last=False)
+    return rows
+
+
 def search(q, district):
     global next_request
     provider = os.getenv("GEOCODING_PROVIDER", "photon").lower()
@@ -123,11 +186,15 @@ def search(q, district):
         now = monotonic()
         if key in cache and cache[key][0] > now:
             return cache[key][1]
-        if now < next_request:
-            raise HTTPException(429, "Retry search")
-        next_request = now + max(
-            0.2, float(os.getenv("GEOCODING_INTERVAL_SECONDS", "1"))
-        )
+        limited = now < next_request
+        if not limited:
+            next_request = now + max(0.2, float(os.getenv("GEOCODING_INTERVAL_SECONDS", "1")))
+    local = nearby_names(q, district)
+    if limited:
+        if local:
+            return remember(key, local)
+        raise HTTPException(429, "Retry search")
+
     try:
         url, params = providers[provider].request(f"{q}, {district}, Karnataka, India")
         if not url.startswith("https://"):
@@ -144,13 +211,13 @@ def search(q, district):
         )
         rows = parse(response.raise_for_status().json()["features"], district)
     except (httpx.HTTPError, KeyError, ValueError, TypeError):
+        if local:
+            return remember(key, local)
         raise HTTPException(503, "Location search unavailable") from None
-    with lock:
-        cache[key] = (now + int(os.getenv("GEOCODING_CACHE_TTL_SECONDS", "900")), rows)
-        cache.move_to_end(key)
-        if len(cache) > 256:
-            cache.popitem(last=False)
-    return rows
+    if local and not any(place_key(row["name"]) == place_key(q) for row in rows):
+        if place_key(local[0]["name"]) == place_key(q):
+            rows = local[:1] + rows[:5] if rows else local
+    return remember(key, rows or local)
 
 
 def resolve(uid, district):

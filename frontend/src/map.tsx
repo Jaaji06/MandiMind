@@ -1,9 +1,15 @@
+import { divIcon } from "leaflet";
+const farmIcon = divIcon({
+  className: "farm-drag-pin",
+  iconSize: [40,40], iconAnchor: [20,20],
+  html: '<span style="display:block;margin:8px;width:24px;height:24px;border-radius:50%;background:#255ed7;border:3px solid white;box-shadow:0 1px 6px #0008;box-sizing:border-box"></span>',
+});
 import { catalogLabel } from "./catalogLabels";
 import { useEffect, useLayoutEffect, useState } from "react";
 import {
   MapContainer,
   TileLayer,
-  CircleMarker,
+  CircleMarker, Marker,
   Popup,
   useMapEvents,
 } from "react-leaflet";
@@ -106,7 +112,7 @@ export function FarmMap({
               }}
             >
               <Popup>
-                {m.mandi_name} · {catalogLabel(t, m.district)}
+                {catalogLabel(t, m.mandi_name)} · {catalogLabel(t, m.district)}
                 <br />
                 {m.road_distance_km != null
                   ? t("distance") + " · " + m.road_distance_km + " " + t("km")
@@ -114,7 +120,17 @@ export function FarmMap({
               </Popup>
             </CircleMarker>
           ))}
-        {point && (
+        {point && select && (
+          <Marker position={point} draggable icon={farmIcon}
+            title={t("Drag to move the farm pin", "ಹೊಲದ ಗುರುತನ್ನು ಎಳೆದು ಸರಿಸಿ")}
+            eventHandlers={{ dragend: (event) => {
+              const { lat, lng } = event.target.getLatLng();
+              event.target.setLatLng(point);
+              select([lat, lng]);
+            } }}
+          />
+        )}
+        {point && !select && (
           <CircleMarker
             center={point}
             radius={7}
