@@ -73,6 +73,7 @@ export function PlacePicker({
     }
     set({ ...v, point: p, source, village: name });
     msg("");
+    return true;
   }
   async function choose(id: string) {
     const current = ++gen.current;
@@ -81,8 +82,9 @@ export function PlacePicker({
       const x = await api(
         "locations/resolve?" + new URLSearchParams({ district, id }),
       );
-      if (current === gen.current)
-        pin([x.latitude, x.longitude], "village", x.name);
+      if (current === gen.current) {
+        return pin([x.latitude, x.longitude], "village", x.name);
+      }
     } catch {
       if (current === gen.current) msg("failed");
     }
@@ -165,13 +167,18 @@ export function PlacePicker({
           "ಕನಿಷ್ಠ 3 ಅಕ್ಷರ ನಮೂದಿಸಿ. ಸ್ಥಳದ ಹೆಸರು ಹುಡುಕಾಟ ಸೇವೆಗೆ ಹೋಗುತ್ತದೆ. ಗ್ರಾಮದ ಕೇಂದ್ರ ಅಂದಾಜು ಸ್ಥಳ ಮಾತ್ರ.",
         )}
       </small>
-      {status && <p role="status">{notes[status]}</p>}
+      {status && <p role="status" data-map-fallback={status === "none" || status === "failed" ? "yes" : undefined}>{notes[status]}</p>}
       {rows.map((x) => (
         <button
           className="suggest"
           type="button"
           key={x.id}
-          onClick={() => choose(x.id)}
+          onClick={async e => {
+            const form = e.currentTarget.form;
+            const keyboard = e.detail === 0;
+            const selected = await choose(x.id);
+            if (keyboard && selected) form?.querySelector<HTMLInputElement>('[name="max_storage_days"]')?.focus();
+          }}
         >
           <MapPin />
           {x.display_name}
@@ -206,10 +213,11 @@ export function PlacePicker({
       )}
       <p>
         {t(
-          "After entering the village, tap the map to refine your pin. With a keyboard, pan with arrows and press Enter at the centre.",
-          "ಗ್ರಾಮ ನಮೂದಿಸಿ, ನಕ್ಷೆಯಲ್ಲಿ ನಿಮ್ಮ ಹೊಲ ಗುರುತಿಸಿ. ಕೀಬೋರ್ಡ್‌ನಲ್ಲಿ ಬಾಣಗಳಿಂದ ಸರಿಸಿ, ಮಧ್ಯದಲ್ಲಿ Enter ಒತ್ತಿ.",
+          "Enter your district and village, then tap the map or drag the blue pin to your farm. With a keyboard, pan with arrows and press Enter at the centre.",
+          "ಜಿಲ್ಲೆ ಮತ್ತು ಗ್ರಾಮ ನಮೂದಿಸಿ. ನಕ್ಷೆಯಲ್ಲಿ ನಿಮ್ಮ ಹೊಲದ ಸ್ಥಳವನ್ನು ಸ್ಪರ್ಶಿಸಿ ಅಥವಾ ನೀಲಿ ಗುರುತನ್ನು ಅಲ್ಲಿಗೆ ಎಳೆಯಿರಿ. ಕೀಬೋರ್ಡ್‌ನಲ್ಲಿ ಬಾಣಗಳಿಂದ ಸರಿಸಿ, ಮಧ್ಯದಲ್ಲಿ Enter ಒತ್ತಿ.",
         )}
       </p>
+      {point && <output style={{display:"block"}}>{t("Selected coordinates", "ಆಯ್ದ ಸ್ಥಳದ ಅಕ್ಷಾಂಶ ಮತ್ತು ರೇಖಾಂಶ")} · {point[0].toFixed(6)}, {point[1].toFixed(6)}</output>}
       <FarmMap
         point={point}
         select={district && village.trim() ? (p) => pin(p, "pin") : undefined}

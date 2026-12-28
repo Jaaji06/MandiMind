@@ -190,7 +190,7 @@ function Forecast({ data: d }: { data: Row }) {
         {t("Mandi", "ಮಾರುಕಟ್ಟೆ")}
         <select value={name} onChange={(e) => set(e.target.value)}>
           {d.markets.map((x: Row) => (
-            <option key={x.mandi_name + x.district}>{x.mandi_name}</option>
+            <option key={x.mandi_name + x.district} value={x.mandi_name}>{catalogLabel(t, x.mandi_name)}</option>
           ))}
         </select>
       </label>
@@ -338,7 +338,7 @@ function Markets({ data: d }: { data: Row }) {
       {rows.map((m: Row) => (
         <article key={m.mandi_name + m.district}>
           <h3>
-            {m.mandi_name} · {catalogLabel(t, m.district)}
+            {catalogLabel(t, m.mandi_name)} · {catalogLabel(t, m.district)}
           </h3>
           {d.summary.mode === "real" ? label(m.data_source) : t("sim")} ·{" "}
           {d.summary.mode==="real" && m.price_provider && m.data_source==="LIVE_API" ? m.price_provider+" · " : ""}{m.latest_date || "—"}{" "}
@@ -380,7 +380,7 @@ function Risk({ option: o }: { option: Row }) {
   return (
     <article>
       <h3>
-        {o.mandi_name} · {label(v.overall_risk)}
+        {catalogLabel(t, o.mandi_name)} · {label(v.overall_risk)}
       </h3>
       <Metrics
         items={{
@@ -458,7 +458,7 @@ export default function Dashboard({
     return (
       <article key={i}>
         <h3>
-          {i + 1}. {v.mandi_name} · {catalogLabel(t, v.district)}
+          {i + 1}. {catalogLabel(t, v.mandi_name)} · {catalogLabel(t, v.district)}
         </h3>
         {v.selling_date} · {source(v)}
         <Metrics
@@ -489,7 +489,7 @@ export default function Dashboard({
     choice: b
       ? title +
         " · " +
-        b.mandi_name +
+        catalogLabel(t, b.mandi_name) +
         " · " +
         b.selling_date +
         " · " +
@@ -548,7 +548,7 @@ export default function Dashboard({
         </small>
         <h1>
           {title}
-          {b ? " · " + b.mandi_name : ""}
+          {b ? " · " + catalogLabel(t, b.mandi_name) : ""}
         </h1>
         {b ? (
           <>
@@ -669,7 +669,7 @@ export default function Dashboard({
             {lower && (
               <>
                 <h3>{t("Lower-risk alternative", "ಕಡಿಮೆ ಅಪಾಯದ ಆಯ್ಕೆ")}</h3>
-                {lower.mandi_name} · {lower.selling_date} ·{" "}
+                {catalogLabel(t, lower.mandi_name)} · {lower.selling_date} ·{" "}
                 {money(lower.net_profit)}
                 <p>
                   {t("Return given up", "ಬಿಟ್ಟುಕೊಡುವ ಆದಾಯ")} ·{" "}
@@ -712,7 +712,7 @@ export default function Dashboard({
               {r.excluded_options.map((e: Row, i: number) => (
                 <article key={i}>
                   <b>
-                    {e.mandi_name} {e.selling_date}
+                    {catalogLabel(t, e.mandi_name)} {e.selling_date}
                   </b>
                   <p>{label(e.reason)}</p>
                   {e.warning && <small>{label(e.warning)}</small>}
@@ -733,7 +733,7 @@ export default function Dashboard({
               <select value={index} onChange={(e) => choose(+e.target.value)}>
                 {opts.map((x, i) => (
                   <option key={i} value={i}>
-                    {x.mandi_name} · {x.selling_date} · {money(x.net_profit)}
+                    {catalogLabel(t, x.mandi_name)} · {x.selling_date} · {money(x.net_profit)}
                   </option>
                 ))}
               </select>
@@ -768,7 +768,7 @@ export default function Dashboard({
               <Chart
                 title={t("net")}
                 points={opts.map((x) => [
-                  x.mandi_name + " " + x.selling_date,
+                  catalogLabel(t, x.mandi_name) + " " + x.selling_date,
                   x.net_profit,
                 ])}
                 unit="₹"

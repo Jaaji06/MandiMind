@@ -1,3 +1,5 @@
+import { catalogLabel } from "./catalogLabels";
+import { localAddress, localHours } from "./directoryKn";
 import { createPortal } from "react-dom";
 import { X, MessageCircleMore } from "lucide-react";
 
@@ -100,12 +102,12 @@ export function Contact({
       </div>
       <div>
         <strong>{t("Address", "ವಿಳಾಸ")}</strong>
-        {c.address || t("unavailable")}
+        {localAddress(t, c.address) || t("unavailable")}
       </div>
       <small>
         {c.hours && (
           <>
-            {t("Listed hours", "ಪಟ್ಟಿಯಲ್ಲಿನ ಸಮಯ")} · {c.hours} ·{" "}
+            {t("Listed hours", "ಪಟ್ಟಿಯಲ್ಲಿನ ಸಮಯ")} · {localHours(t, c.hours)} ·{" "}
           </>
         )}
         {t(
@@ -183,8 +185,8 @@ export function answer(d: Row, topic: string, x: Row | undefined, t: T) {
     p = d.breakdown?.[n + x.selling_date],
     net = money(b.net_profit);
   const best = t(
-    `${b.mandi_name} on ${day(b)} had the highest estimated return. You could keep ${net} after costs.`,
-    `ಪರಿಶೀಲಿಸಿದ ಆಯ್ಕೆಗಳಲ್ಲಿ ${day(b)} ರಂದು ${b.mandi_name} ನಲ್ಲಿ ವೆಚ್ಚ ಕಳೆದ ಬಳಿಕ ಅತಿ ಹೆಚ್ಚು ಆದಾಯ ಸಿಗುವ ಅಂದಾಜಿದೆ. ಅದು ${net}.`,
+    `${catalogLabel(t, b.mandi_name)} on ${day(b)} had the highest estimated return. You could keep ${net} after costs.`,
+    `ಪರಿಶೀಲಿಸಿದ ಆಯ್ಕೆಗಳಲ್ಲಿ ${day(b)} ರಂದು ${catalogLabel(t, b.mandi_name)} ನಲ್ಲಿ ವೆಚ್ಚ ಕಳೆದ ಬಳಿಕ ಅತಿ ಹೆಚ್ಚು ಆದಾಯ ಸಿಗುವ ಅಂದಾಜಿದೆ. ಅದು ${net}.`,
   );
   const risk = (o: Row) => o.risk_assessment?.overall_risk;
   const level = (s: string) =>
@@ -267,20 +269,20 @@ export function answer(d: Row, topic: string, x: Row | undefined, t: T) {
         "\n\n" +
         (b.net_profit === alt.net_profit
           ? t(
-              `${alt.mandi_name} has the same estimated return.`,
-              `${alt.mandi_name} ನಲ್ಲೂ ಅಷ್ಟೇ ಆದಾಯದ ಅಂದಾಜಿದೆ.`,
+              `${catalogLabel(t, alt.mandi_name)} has the same estimated return.`,
+              `${catalogLabel(t, alt.mandi_name)} ನಲ್ಲೂ ಅಷ್ಟೇ ಆದಾಯದ ಅಂದಾಜಿದೆ.`,
             )
           : t(
-              `That’s ${delta} more than you’d keep at ${alt.mandi_name} on ${day(alt)} (${money(alt.net_profit)}).`,
-              `${day(alt)} ರಂದು ${alt.mandi_name} ನಲ್ಲಿ ಸಿಗುವ ${money(alt.net_profit)} ಕ್ಕಿಂತ ಇದು ${delta} ಹೆಚ್ಚು.`,
+              `That’s ${delta} more than you’d keep at ${catalogLabel(t, alt.mandi_name)} on ${day(alt)} (${money(alt.net_profit)}).`,
+              `${day(alt)} ರಂದು ${catalogLabel(t, alt.mandi_name)} ನಲ್ಲಿ ಸಿಗುವ ${money(alt.net_profit)} ಕ್ಕಿಂತ ಇದು ${delta} ಹೆಚ್ಚು.`,
             ))
       );
     }
     case "expenses":
       return (
         t(
-          `For ${n}, your estimated costs come to ${money(x.total_expenses)}.`,
-          `${n} ಗೆ ನಿಮ್ಮ ಅಂದಾಜು ವೆಚ್ಚ ${money(x.total_expenses)}.`,
+          `For ${catalogLabel(t, n)}, your estimated costs come to ${money(x.total_expenses)}.`,
+          `${catalogLabel(t, n)} ಗೆ ನಿಮ್ಮ ಅಂದಾಜು ವೆಚ್ಚ ${money(x.total_expenses)}.`,
         ) +
         (p?.transport_cost != null
           ? t(
@@ -302,8 +304,8 @@ export function answer(d: Row, topic: string, x: Row | undefined, t: T) {
       );
     case "risk":
       return t(
-        `I’d treat the estimate for ${n} with some caution. The overall risk is ${level(risk(x))}. Price volatility risk is ${level(x.risk_assessment?.price_risk)} and data risk is ${level(x.risk_assessment?.data_risk)}. Call the mandi to check the rate for your grade before booking a vehicle.`,
-        `${n} ನಲ್ಲಿ ಒಟ್ಟು ಅಪಾಯ ${level(risk(x))}. ಬೆಲೆ ಏರಿಳಿತದ ಅಪಾಯ ${level(x.risk_assessment?.price_risk)}. ಮಾಹಿತಿಯ ಅಪಾಯ ${level(x.risk_assessment?.data_risk)}. ವಾಹನ ಬುಕ್ ಮಾಡುವ ಮೊದಲು ನಿಮ್ಮ ಬೆಳೆಯ ಗುಣಮಟ್ಟಕ್ಕೆ ಸಿಗುವ ದರ ಕೇಳಿ.`,
+        `I’d treat the estimate for ${catalogLabel(t, n)} with some caution. The overall risk is ${level(risk(x))}. Price volatility risk is ${level(x.risk_assessment?.price_risk)} and data risk is ${level(x.risk_assessment?.data_risk)}. Call the mandi to check the rate for your grade before booking a vehicle.`,
+        `${catalogLabel(t, n)} ನಲ್ಲಿ ಒಟ್ಟು ಅಪಾಯ ${level(risk(x))}. ಬೆಲೆ ಏರಿಳಿತದ ಅಪಾಯ ${level(x.risk_assessment?.price_risk)}. ಮಾಹಿತಿಯ ಅಪಾಯ ${level(x.risk_assessment?.data_risk)}. ವಾಹನ ಬುಕ್ ಮಾಡುವ ಮೊದಲು ನಿಮ್ಮ ಬೆಳೆಯ ಗುಣಮಟ್ಟಕ್ಕೆ ಸಿಗುವ ದರ ಕೇಳಿ.`,
       );
     case "safest": {
       const k = ["LOW", "MEDIUM", "HIGH"].find((v) =>
@@ -316,28 +318,28 @@ export function answer(d: Row, topic: string, x: Row | undefined, t: T) {
           "ಈ ಮಾರಾಟಗಳ ಅಪಾಯದ ಮಾಹಿತಿ ಇಲ್ಲ.",
         );
       return t(
-        `The lowest risk rating I found is ${level(k)}. Among sales with that rating, ${o.mandi_name} on ${day(o)} ranks first with an estimated ${money(o.net_profit)} after costs.`,
-        `ಅತ್ಯಂತ ಕಡಿಮೆ ಅಪಾಯದ ವರ್ಗ “${level(k)}”. ಅದರಲ್ಲಿ ${day(o)} ರಂದು ${o.mandi_name} ಮೊದಲ ಸ್ಥಾನದಲ್ಲಿದೆ. ವೆಚ್ಚ ಕಳೆದ ಬಳಿಕ ಅಂದಾಜು ಆದಾಯ ${money(o.net_profit)}.`,
+        `The lowest risk rating I found is ${level(k)}. Among sales with that rating, ${catalogLabel(t, o.mandi_name)} on ${day(o)} ranks first with an estimated ${money(o.net_profit)} after costs.`,
+        `ಅತ್ಯಂತ ಕಡಿಮೆ ಅಪಾಯದ ವರ್ಗ “${level(k)}”. ಅದರಲ್ಲಿ ${day(o)} ರಂದು ${catalogLabel(t, o.mandi_name)} ಮೊದಲ ಸ್ಥಾನದಲ್ಲಿದೆ. ವೆಚ್ಚ ಕಳೆದ ಬಳಿಕ ಅಂದಾಜು ಆದಾಯ ${money(o.net_profit)}.`,
       );
     }
     case "price":
       return x.data_source === "FORECAST"
         ? t(
-            `For ${day(x)}, the forecast at ${n} is ${money(x.selling_price_per_quintal)} per quintal. The auction price could change.`,
-            `${day(x)} ರಂದು ${n} ನಲ್ಲಿ ಪ್ರತಿ ಕ್ವಿಂಟಾಲ್‌ಗೆ ${money(x.selling_price_per_quintal)} ಮುನ್ಸೂಚನೆ ಇದೆ. ಹರಾಜಿನ ದರ ಬದಲಾಗಬಹುದು.`,
+            `For ${day(x)}, the forecast at ${catalogLabel(t, n)} is ${money(x.selling_price_per_quintal)} per quintal. The auction price could change.`,
+            `${day(x)} ರಂದು ${catalogLabel(t, n)} ನಲ್ಲಿ ಪ್ರತಿ ಕ್ವಿಂಟಾಲ್‌ಗೆ ${money(x.selling_price_per_quintal)} ಮುನ್ಸೂಚನೆ ಇದೆ. ಹರಾಜಿನ ದರ ಬದಲಾಗಬಹುದು.`,
           )
         : t(
-            `The analysis used ${money(x.selling_price_per_quintal)} per quintal for ${n} on ${day(x)}. Please confirm the current rate.`,
-            `${day(x)} ರಂದು ${n} ಗೆ ಪ್ರತಿ ಕ್ವಿಂಟಾಲ್‌ಗೆ ${money(x.selling_price_per_quintal)} ಬಳಸಲಾಗಿದೆ. ಈಗಿನ ದರ ಖಚಿತಪಡಿಸಿ.`,
+            `The analysis used ${money(x.selling_price_per_quintal)} per quintal for ${catalogLabel(t, n)} on ${day(x)}. Please confirm the current rate.`,
+            `${day(x)} ರಂದು ${catalogLabel(t, n)} ಗೆ ಪ್ರತಿ ಕ್ವಿಂಟಾಲ್‌ಗೆ ${money(x.selling_price_per_quintal)} ಬಳಸಲಾಗಿದೆ. ಈಗಿನ ದರ ಖಚಿತಪಡಿಸಿ.`,
           );
     case "contact": {
       const c = d.contacts?.[n];
       return c && d.summary.mode === "real"
         ? [
-            n,
+            catalogLabel(t, n),
             ...c.phones.map((v: Row) => v.label),
             c.email,
-            c.address,
+            localAddress(t, c.address),
             t(
               "Please verify these details before travelling.",
               "ಪ್ರಯಾಣಕ್ಕೂ ಮೊದಲು ವಿವರ ಪರಿಶೀಲಿಸಿ.",
@@ -527,7 +529,7 @@ export function Assistant({ data: d }: { data: Row }) {
                   onChange={(e) => setMarket(e.target.value)}
                 >
                   {choices.map((o) => (
-                    <option key={o.mandi_name}>{o.mandi_name}</option>
+                    <option key={o.mandi_name} value={o.mandi_name}>{catalogLabel(t, o.mandi_name)}</option>
                   ))}
                 </select>
                 <ChevronDown size={16} />

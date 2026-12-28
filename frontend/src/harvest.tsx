@@ -4,21 +4,57 @@ import { ArrowRight } from "lucide-react";
 import { initial, PlacePicker } from "./place";
 import { useT } from "./i18n";
 import type { Catalog, Profile } from "./services";
+export type HarvestDraft = {
+  fields: Record<string,string>;
+  place: import("./place").Place;
+  unit: string;
+  expanded: boolean;
+};
+
+function advance(e: React.KeyboardEvent<HTMLFormElement>, hasPin: boolean) {
+  if (e.key !== "Enter" || e.nativeEvent.isComposing || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  const current = e.target;
+  if (!(current instanceof HTMLInputElement || current instanceof HTMLSelectElement)) return;
+  e.preventDefault();
+  if (e.repeat || !current.reportValidity()) return;
+  const form = e.currentTarget;
+  if (current instanceof HTMLInputElement && current.type === "text" && !hasPin) {
+    // Let the user choose the right village. Never auto-select a geocoder match.
+    const suggestion = form.querySelector<HTMLButtonElement>("button.suggest");
+    if (suggestion) suggestion.focus();
+    else if (form.querySelector("[data-map-fallback]")) form.querySelector<HTMLElement>(".leaflet-container")?.focus();
+    return;
+  }
+  const controls = Array.from(form.querySelectorAll<HTMLElement>("input:enabled, select:enabled, button:not([type]):enabled, button[type=submit]:enabled"))
+    .filter(x => !x.closest(".leaflet-container"));
+  const i = controls.indexOf(current);
+  const next = controls[i+1];
+  if (i < 0 || !next) return;
+  const details = next.closest("details");
+  if (details) details.open = true;
+  next.focus();
+  if (next instanceof HTMLInputElement && next.type === "number") next.select();
+}
+
 export function Harvest({
+  draft,
+  save,
   catalog,
   profile,
   run,
   busy,
 }: {
+  draft?: HarvestDraft;
+  save: (draft: HarvestDraft) => void;
   catalog: Catalog;
   profile?: Profile;
   run: (body: any) => void;
   busy: boolean;
 }) {
   const t = useT(),
-    [place, set] = useState(initial(profile)),
+    [place, set] = useState(draft?.place ?? initial(profile)),
     [invalid, flag] = useState(false),
-    [unit, change] = useState("kg");
+    [unit, change] = useState(draft?.unit ?? "kg");
   function num(
     name: string,
     label: string,
@@ -38,7 +74,7 @@ export function Harvest({
           min={min}
           max={max}
           step={step}
-          defaultValue={value}
+          defaultValue={draft?.fields[name] ?? value}
         />
         <small className="validation">
           {t("Enter a valid number", "ಸರಿಯಾದ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ")} ({min}{" "}
@@ -73,10 +109,14 @@ export function Harvest({
     delete body.quantity;
     body.daily_spoilage_rate /= 100;
     body.existing_spoilage_rate /= 100;
+    const values: Record<string,string> = {};
+    fields.forEach((value, key) => { values[key] = String(value); });
+    save({fields: values, place, unit, expanded: !!e.currentTarget.querySelector("details")?.open});
     run(body);
   }
   return (
     <form
+      onKeyDown={e => advance(e, !!place.point)}
       onSubmit={submit}
       onInvalid={(e) => {
         e.preventDefault();
@@ -94,7 +134,7 @@ export function Harvest({
         <h2>01 · {t("Your harvest", "ನಿಮ್ಮ ಬೆಳೆ")}</h2>
         <label>
           {t("crop")}
-          <select name="crop" required aria-label={t("crop")}>
+          <select defaultValue={draft?.fields.crop} name="crop" required aria-label={t("crop")}>
             <option value="">{t("select")}</option>
             {catalog.crops.map((c) => (
               <option key={c} value={c}>{catalogLabel(t, c)}</option>
@@ -117,7 +157,7 @@ export function Harvest({
         <small>{t("1 quintal = 100 kg", "1 ಕ್ವಿಂಟಾಲ್ = 100 ಕೆಜಿ")}</small>
         <label>
           {t("Harvest date (optional)", "ಕೊಯ್ಲು ದಿನಾಂಕ (ಐಚ್ಛಿಕ)")}
-          <input type="date" name="harvest_date" />
+          <input type="date" name="harvest_date" defaultValue={draft?.fields.harvest_date} />
         </label>
         <small>
           {t(
@@ -182,7 +222,7 @@ export function Harvest({
             "2% ಎಂದರೆ 100 ಕೆಜಿಯಲ್ಲಿ 2 ಕೆಜಿ. ಈಗ ಮಾರಲಾಗದ ಭಾಗ ಮತ್ತು ದಿನವೂ ಹಾಳಾಗುವ ಅಂದಾಜು ಭಾಗ ನಮೂದಿಸಿ.",
           )}
         </small>
-        <details>
+        <details open={draft?.expanded}>
           <summary>
             {t("Travel limit & estimated expenses", "ಪ್ರಯಾಣ ಮಿತಿ ಮತ್ತು ಅಂದಾಜು ವೆಚ್ಚ")}
           </summary>
@@ -233,7 +273,7 @@ export function Harvest({
           </div>
         </details>
       </section>
-      <button disabled={busy}>
+      <button type="submit" disabled={busy}>
         {busy ? t("loading") : t("search")}
         <ArrowRight />
       </button>

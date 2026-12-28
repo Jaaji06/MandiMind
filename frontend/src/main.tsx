@@ -28,7 +28,7 @@ import "./style.css";
 import { Language, useT, type Lang } from "./i18n";
 import { api, sb, blank, type Profile, type Catalog } from "./services";
 import { money } from "./shared";
-import { Harvest } from "./harvest";
+import { Harvest, type HarvestDraft } from "./harvest";
 import { Login, ProfileForm } from "./account";
 import type { Session } from "@supabase/supabase-js";
 const Dashboard = lazy(() => import("./results"));
@@ -183,7 +183,7 @@ function Markets({ catalog }: { catalog: Catalog }) {
             : shown.map((m) => (
                 <article className="split" key={m.district + m.mandi}>
                   <div>
-                    <strong>{m.mandi}</strong>
+                    <strong>{catalogLabel(t, m.mandi)}</strong>
                     <br />
                     {catalogLabel(t, m.district)} · {m.date} · {m.source === "DAILY_CSV"
                       ? t("Today's CSV", "ಇಂದಿನ CSV") : t("Historical CSV", "ಹಿಂದಿನ CSV")}
@@ -194,13 +194,55 @@ function Markets({ catalog }: { catalog: Catalog }) {
     </>
   );
 }
-function Saved({ token }: { token?: string }) {
+type Snapshot = { data: any; draft?: HarvestDraft };
+const recent = new Map<string, Snapshot>();
+const localKey = "mmGuestDetailsV1";
+function guestDetails(): any[] {
+  try {
+    const rows = JSON.parse(sessionStorage.getItem(localKey) || "[]");
+    return Array.isArray(rows) ? rows : [];
+  } catch { return []; }
+}
+function rememberAnalysis(data: any, draft: HarvestDraft | undefined, account: boolean) {
+  const id = data.summary.analysis_id;
+  if (!id) return;
+  recent.set(id, { data, draft: data.summary.mode === "real" ? draft : undefined });
+  if (recent.size > 30) recent.delete(recent.keys().next().value!);
+  if (account) return;
+  // The exact farm pin and editable form stay in memory. Keep guest records tab-local.
+  const rows = [data, ...guestDetails().filter(row => row?.summary?.analysis_id !== id)].slice(0,30);
+  while (rows.length) {
+    try {
+      const json = JSON.stringify(rows, (key,value) =>
+        ["farmer_coordinates","farmer_location","farmer_lat","farmer_lon","farmer_latitude","farmer_longitude"].includes(key) ? undefined : value);
+      sessionStorage.setItem(localKey, json);
+      break;
+    } catch { rows.pop(); }
+  }
+}
+
+function Saved({ token, edit, fresh }: { token?: string; edit: (draft: HarvestDraft) => void; fresh: () => void }) {
+  const location = useLocation();
+  const selected = new URLSearchParams(location.search).get("id");
+  useEffect(() => { window.scrollTo(0,0); }, [selected]);
+  const localDetails = token ? [] : guestDetails();
+  const snapshots = new Map<string, Snapshot>();
+  for (const data of localDetails) {
+    if (data?.summary?.analysis_id && data.analytical_result)
+      snapshots.set(data.summary.analysis_id, {data});
+  }
+  recent.forEach((v,k) => snapshots.set(k,v));
   const t = useT(),
     [items, list] = useState<any[]>(),
     [status, msg] = useState("");
   useEffect(() => {
     let current = true;
-    const local = token ? [] : JSON.parse(sessionStorage.mmRows || "[]");
+    let previous: any[] = [];
+    try { previous = JSON.parse(sessionStorage.mmRows || "[]"); } catch {}
+    const local = Array.from(new Map([
+      ...Array.from(recent.values()).reverse().map(v => v.data.summary),
+      ...(token || !Array.isArray(previous) ? [] : previous)
+    ].map(row => [row.analysis_id, row])).values()).slice(0,30);
     api(token ? "account/history" : "history", undefined, token)
       .then((r) => {
         if (current) {
@@ -224,6 +266,32 @@ function Saved({ token }: { token?: string }) {
       current = false;
     };
   }, [token]);
+  if (selected) {
+    const snapshot = snapshots.get(selected);
+    const summary = snapshot?.data.summary || items?.find(x => x.analysis_id === selected);
+    const draft = snapshot?.draft;
+    return <>
+      <div style={{display:"flex", gap:16, alignItems:"center", flexWrap:"wrap"}}>
+        <Link to="/history">{t("← Analysis history", "← ವಿಶ್ಲೇಷಣೆ ಇತಿಹಾಸ")}</Link>
+        {draft && <button className="light" onClick={() => edit(draft)}>
+          {t("Edit inputs", "ವಿವರಗಳನ್ನು ಬದಲಿಸಿ")}
+        </button>}
+      </div>
+      {!summary ? <p>{items ? t("This record is unavailable.", "ಈ ದಾಖಲೆ ಲಭ್ಯವಿಲ್ಲ.") : t("loading")}</p> : <>
+        <p className="warn">{t("Saved analysis", "ಉಳಿಸಿದ ವಿಶ್ಲೇಷಣೆ")} · {new Date(summary.created_at).toLocaleString(document.documentElement.lang === "kn" ? "kn-IN" : "en-IN")} · {t("Prices may have changed.", "ಬೆಲೆಗಳು ಬದಲಾಗಿರಬಹುದು.")}</p>
+        {snapshot ? <Suspense fallback={t("loading")}>
+          <Dashboard key={selected} data={snapshot.data} busy={false} retry={fresh} />
+        </Suspense> : <article>
+          <h2>{catalogLabel(t,summary.crop)} · {catalogLabel(t,summary.district)}</h2>
+          <h3>{summary.mandi ? catalogLabel(t,summary.mandi) + " · " + money(summary.profit) : t(summary.status === "NO_PROFITABLE_SELLING_OPTIONS" ? "profitable" : "eligible")}</h3>
+          {summary.mode !== "real" && <p>{t("sim")}</p>}
+          {typeof summary.explanation === "string" && <p style={{whiteSpace:"pre-line"}}>{summary.explanation}</p>}
+          <p>{t("Only the summary is available for this record. Run a new analysis for current details.", "ಈ ದಾಖಲೆಯ ಸಾರಾಂಶ ಮಾತ್ರ ಲಭ್ಯವಿದೆ. ಇಂದಿನ ವಿವರಗಳಿಗೆ ಹೊಸ ವಿಶ್ಲೇಷಣೆ ಮಾಡಿ.")}</p>
+          <button onClick={fresh}>{t("New analysis","ಹೊಸ ವಿಶ್ಲೇಷಣೆ")}</button>
+        </article>}
+      </>}
+    </>;
+  }
   return (
     <>
       <h1>{t("Analysis history", "ವಿಶ್ಲೇಷಣೆ ಇತಿಹಾಸ")}</h1>
@@ -255,7 +323,10 @@ function Saved({ token }: { token?: string }) {
         <p>{t("empty")}</p>
       ) : (
         items.map((x) => (
-          <article key={x.analysis_id}>
+          <article key={x.analysis_id} style={{position:"relative"}}>
+            <Link to={"/history?id="+encodeURIComponent(x.analysis_id)}
+              aria-label={catalogLabel(t,x.crop)+" · "+catalogLabel(t,x.district)+" · "+x.created_at}
+              style={{position:"absolute", inset:0, borderRadius:"inherit"}} />
             <small>
               {new Date(x.created_at).toLocaleString(
                 document.documentElement.lang === "kn" ? "kn-IN" : "en-IN",
@@ -266,7 +337,7 @@ function Saved({ token }: { token?: string }) {
               {catalogLabel(t, x.crop)} · {catalogLabel(t, x.district)}
             </h3>
             {x.mandi
-              ? x.mandi + " · " + money(x.profit)
+              ? catalogLabel(t, x.mandi) + " · " + money(x.profit)
               : t(
                   x.status === "NO_PROFITABLE_SELLING_OPTIONS"
                     ? "profitable"
@@ -275,6 +346,9 @@ function Saved({ token }: { token?: string }) {
             {!!x.reliability?.historical && (
               <p>{t("Includes historical prices", "ಹಿಂದಿನ ಬೆಲೆಗಳನ್ನು ಒಳಗೊಂಡಿದೆ")}</p>
             )}
+            <strong style={{display:"block",color:"var(--deep)",marginTop:12}}>
+              {snapshots.has(x.analysis_id) ? t("View full analysis →","ಪೂರ್ಣ ವಿಶ್ಲೇಷಣೆ ನೋಡಿ →") : t("View summary →","ಸಾರಾಂಶ ನೋಡಿ →")}
+            </strong>
           </article>
         ))
       )}
@@ -300,6 +374,7 @@ function App({ lang, language }: { lang: Lang; language: (l: Lang) => void }) {
     epoch = useRef(0),
     running = useRef(false),
     active = useRef<string | undefined>(undefined),
+    lastHarvest = useRef<HarvestDraft | undefined>(undefined),
     lastRequest = useRef<any>(null);
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -324,8 +399,10 @@ function App({ lang, language }: { lang: Lang; language: (l: Lang) => void }) {
     if (!accounts || !sb) return;
     const { data } = sb.auth.onAuthStateChange((event, s) => {
       if (active.current !== s?.user.id) {
+        recent.clear();
         active.current = s?.user.id;
         epoch.current++;
+        lastHarvest.current = undefined;
         result(undefined);
         lastRequest.current = null;
         setProfile(undefined);
@@ -372,7 +449,9 @@ function App({ lang, language }: { lang: Lang; language: (l: Lang) => void }) {
   }
   async function logout() {
     epoch.current++;
+    recent.clear();
     login(null);
+    lastHarvest.current = undefined;
     result(undefined);
     setProfile(undefined);
     loaded(false);
@@ -406,6 +485,7 @@ function App({ lang, language }: { lang: Lang; language: (l: Lang) => void }) {
             ),
           );
         } catch {}
+      rememberAnalysis(d, lastHarvest.current, !!token);
       result(d);
       nav("/result");
     } catch (e) {
@@ -488,6 +568,8 @@ function App({ lang, language }: { lang: Lang; language: (l: Lang) => void }) {
           </section>
         ) : path === "/analyse" ? (
           <Harvest
+            draft={lastHarvest.current}
+            save={draft => { lastHarvest.current = draft; }}
             key={String(ready)}
             catalog={catalog!}
             profile={profile}
@@ -497,7 +579,9 @@ function App({ lang, language }: { lang: Lang; language: (l: Lang) => void }) {
         ) : path === "/markets" ? (
           <Markets catalog={catalog!} />
         ) : path === "/history" ? (
-          <Saved token={token} />
+          <Saved key={owner || "guest"} token={token}
+            edit={draft => {lastHarvest.current = draft; nav("/analyse");}}
+            fresh={() => {lastHarvest.current = undefined; nav("/analyse");}} />
         ) : path === "/farm" ? (
           <div className="sheet">
             <h1>{t("farm")}</h1>
@@ -552,12 +636,18 @@ function App({ lang, language }: { lang: Lang; language: (l: Lang) => void }) {
           </div>
         ) : path === "/result" && data ? (
           <Suspense fallback={t("loading")}>
+            {data.summary.mode === "real" && lastHarvest.current && (
+              <button type="button" className="light" onClick={() => nav("/analyse")}>
+                {t("← Edit inputs", "← ವಿವರಗಳನ್ನು ಬದಲಿಸಿ")}
+              </button>
+            )}
             <Dashboard
               data={data}
               busy={busy}
-              retry={() =>
-                nav(data.summary.mode === "real" ? "/analyse" : "/demo")
-              }
+              retry={() => {
+                if (data.summary.mode === "real") lastHarvest.current = undefined;
+                nav(data.summary.mode === "real" ? "/analyse" : "/demo");
+              }}
             />
           </Suspense>
         ) : (
